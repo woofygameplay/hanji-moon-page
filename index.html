@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>장승수호대 | 한국 설화 타워 디펜스</title>
+  <meta name="description" content="장승이 지키는 마을에 수호령을 불러 모으세요. 한국 설화 속 신수와 귀신이 만나는 타워 디펜스 장승수호대의 플레이 영상과 전장 음악을 만나 보세요.">
+  <meta name="theme-color" content="#102d2b">
+  <link rel="canonical" href="https://woofygameplay.github.io/jangseung-page/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="장승수호대 | Jangseung Guardians">
+  <meta property="og:description" content="청룡과 백호를 불러 마을의 마지막 길을 지켜라. 한국 설화 속 신수와 귀신이 만나는 타워 디펜스.">
+  <meta property="og:image" content="https://woofygameplay.github.io/jangseung-page/assets/social.jpg">
+  <meta property="og:url" content="https://woofygameplay.github.io/jangseung-page/">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
+  <link rel="preload" as="image" href="assets/cover.webp">
+  <link rel="preload" as="font" type="font/woff2" href="assets/serif.woff2" crossorigin>
+  <link rel="stylesheet" href="style.css">
+  <script src="site.js" defer></script>
+</head>
+<body>
+<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+  <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></symbol>
+  <symbol id="down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
+  <symbol id="next" viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></symbol>
+  <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
+  <symbol id="play" viewBox="0 0 24 24"><path d="M6 3v18l15-9Z" stroke="none" fill="currentColor"/></symbol>
+  <symbol id="pause" viewBox="0 0 24 24"><path d="M8 4v16M16 4v16" stroke-width="5"/></symbol>
+  <symbol id="bud" viewBox="0 0 40 40"><g fill="currentColor" stroke="none"><path id="petal" d="M20 17C7 6 17-1 20 4c3-5 13 2 0 13"/><use href="#petal" transform="rotate(72 20 20)"/><use href="#petal" transform="rotate(144 20 20)"/><use href="#petal" transform="rotate(216 20 20)"/><use href="#petal" transform="rotate(288 20 20)"/><circle cx="20" cy="20" r="2.5"/></g></symbol>
+  <symbol id="steam" viewBox="0 0 32 32"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M16 0a16 16 0 1 1-15 21l5 2a5.3 5.3 0 0 0 10.3-1.7l5.4-3.7a6.7 6.7 0 1 0-7.4-6.7l-3.7 5A5.4 5.4 0 0 0 8 17l-8-3.5A16 16 0 0 1 16 0Zm5 6.2a4.6 4.6 0 1 1 0 9.2 4.6 4.6 0 1 1 0-9.2Zm0 1.1a3.5 3.5 0 1 1 0 7 3.5 3.5 0 1 1 0-7ZM8.3 17.9a4.1 4.1 0 1 1-1.2 4.5l2.5 1.1c3.1 1.2 5.2-3.3 2-4.5Z"/></symbol>
+</svg>
+<a href="#main" class="skip" data-k="skip">본문 바로가기</a>
+<header>
+  <div class="nav-wrap">
+    <a href="#home" class="brand"><img src="assets/mark.svg" alt="" width="42" height="51"><b data-k="title">장승수호대</b></a>
+    <nav id="nav">
+      <a href="#home" class="active" data-k="navHome">게임 소개</a>
+      <a href="#guardians" data-k="navGuard">수호령</a>
+      <a href="#defense" data-k="navPlay">게임 특징</a>
+      <a href="#scenes" data-k="navScene">전장 갤러리</a>
+      <a href="#faq" data-k="navFaq">자주 묻는 질문</a>
+    </nav>
+    <div class="tools">
+      <button id="music" class="music" aria-pressed="false" aria-label="배경음악 켜기" title="배경음악 켜기"><span class="bars"><i></i><i></i><i></i><i></i><i></i></span></button>
+      <span class="divide"></span>
+      <div class="chooser">
+        <button id="language" aria-expanded="false" aria-controls="languages"><svg class="icon"><use href="#globe"/></svg><span>한국어</span><svg class="icon"><use href="#down"/></svg></button>
+        <div id="languages" hidden>
+          <button lang="ko">한국어</button><button lang="en">English</button><button lang="zh-Hans">简体中文</button><button lang="ja">日本語</button>
+        </div>
+      </div>
+      <button id="toggle" aria-expanded="false" aria-controls="nav" aria-label="메뉴"><i></i><i></i><i></i></button>
+    </div>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" id="home" aria-labelledby="game-title">
+    <img fetchpriority="high" class="cover" src="assets/cover.webp" alt="" width="1672" height="941">
+    <div class="hero-text">
+      <div class="eyebrow"><span></span><strong data-k="genre">한국 설화 타워 디펜스</strong><span></span></div>
+      <h1 id="game-title"><span data-k="title">장승수호대</span><span class="stamp" aria-hidden="true">守<br>護</span></h1>
+      <p data-k="pitch">전설 속 신수를 불러 모아<br>귀신들의 행렬에서 마을을 지켜내세요.</p>
+      <div class="actions">
+        <button class="watch" data-watch><svg class="icon"><use href="#play"/></svg><span data-k="watch">플레이 영상 보기</span></button>
+        <a href="#defense" class="learn"><span data-k="learn">게임 살펴보기</span><svg class="icon"><use href="#down"/></svg></a>
+      </div>
+      <div class="release"><svg class="icon"><use href="#steam"/></svg><span data-k="steam">Steam 출시 예정</span><i></i><span>Windows PC</span></div>
+    </div>
+    <a class="scroll" href="#guardians" aria-label="수호령"><svg class="icon"><use href="#down"/></svg></a>
+  </section>
+  <section class="dark spirits" id="guardians" aria-labelledby="spirits-title">
+    <div class="container">
+      <div class="heading">
+        <div class="ornament"><svg class="icon"><use href="#bud"/></svg></div>
+        <h2 id="spirits-title" data-k="spirits">마을을 지키는 수호령</h2>
+        <p data-k="spiritLead">네 방위를 지키는 사신부터 익살스러운 도깨비까지, 함께 싸울 수호령을 만나보세요.</p>
+      </div>
+      <div class="roster">
+        <div class="portrait"><div class="halo"></div><img id="heroArt" src="assets/dragon.webp" alt="" width="362" height="354" loading="lazy"></div>
+        <div class="profile">
+          <div aria-live="polite">
+            <div class="traits" id="traits"></div>
+            <h3 id="spiritName">청룡</h3>
+            <p class="description" id="story"></p>
+          </div>
+          <div class="thumbs" id="thumbs"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+  <section class="paper defense" id="defense" aria-labelledby="feature-title">
+    <div class="container">
+      <div class="heading">
+        <div class="ornament"><svg class="icon"><use href="#bud"/></svg></div>
+        <h2 id="feature-title" data-k="features">매번 달라지는 수호의 길</h2>
+      </div>
+      <div class="feature-grid">
+        <div class="feature-copy">
+          <div id="choices"></div>
+          <button class="text-link" data-watch><svg class="icon"><use href="#play"/></svg><span data-k="watch">플레이 영상 보기</span></button>
+        </div>
+        <div class="screen"><img id="example" loading="lazy" src="assets/ko-pick.webp" width="1280" height="720" alt="선택 소환 화면"></div>
+      </div>
+    </div>
+  </section>
+  <section class="dark gallery" id="scenes" aria-labelledby="scene-title">
+    <div class="container">
+      <div class="heading">
+        <div class="ornament"><svg class="icon"><use href="#bud"/></svg></div>
+        <h2 id="scene-title" data-k="scenes">전장의 풍경과 소리</h2>
+        <p data-k="sceneLead">전장마다 달라지는 길과 우리 악기의 선율을 감상하세요.</p>
+      </div>
+      <div class="slider">
+        <button class="arrow prev" aria-label="이전 전장"><svg class="icon"><use href="#next"/></svg></button>
+        <button class="enlarge" aria-label="크게 보기"><img id="view" src="assets/garden.webp" width="1280" height="720" loading="lazy" alt="매화 정원"><svg class="icon" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button>
+        <button class="arrow next" aria-label="다음 전장"><svg class="icon"><use href="#next"/></svg></button>
+      </div>
+      <div class="track">
+        <span class="count" id="count"></span>
+        <h3 id="map" aria-live="polite"></h3>
+        <button id="listen" aria-pressed="false"><svg class="icon"><use href="#play"/></svg><span id="song"></span></button>
+      </div>
+      <div id="dots"></div>
+    </div>
+  </section>
+  <section id="faq" class="paper faq" aria-labelledby="faq-title">
+    <div class="container">
+      <div class="heading">
+        <div class="ornament"><svg class="icon"><use href="#bud"/></svg></div>
+        <h2 id="faq-title" data-k="navFaq">자주 묻는 질문</h2>
+      </div>
+      <div id="questions"></div>
+    </div>
+  </section>
+</main>
+<footer><div class="container">
+  <a class="brand" href="#home"><img src="assets/mark.svg" alt="" width="34" height="40"><b data-k="title">장승수호대</b></a>
+  <small>© Woofy Gameplay</small>
+  <a class="top" href="#home" aria-label="맨 위로"><svg class="icon"><use href="#down"/></svg></a>
+</div></footer>
+<dialog id="viewer" aria-label="게임 미디어">
+  <button id="dismiss" aria-label="닫기" autofocus><svg class="icon"><use href="#close"/></svg></button>
+  <video controls playsinline preload="none" width="1280" height="720" hidden></video>
+  <img id="full" width="1280" height="720" hidden alt="">
+</dialog>
+<audio id="player" preload="none"></audio>
+<p id="notice" role="status"></p>
+</body>
+</html>
