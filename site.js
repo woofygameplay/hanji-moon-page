@@ -57,10 +57,10 @@ const strings = {
   "q2": ["친구와 함께 할 수 있나요?","Can I play with a friend?","能和朋友一起玩吗？","友達と一緒に遊べますか？","可以和朋友一起玩嗎？","Có thể chơi cùng bạn bè không?","Можно играть с другом?","Posso jogar com amigos?","Gibt es einen Koop-Modus?","Puis-je jouer à deux ?","¿Puedo jugar con otra persona?","Si può giocare in due?"],
   "a2": ["혼자서는 오프라인으로 플레이할 수 있습니다. 데모의 2인 협동은 같은 로컬 네트워크의 PC 두 대를 사용합니다. 수호대장은 편성과 장비를, 진법사는 수호진의 위치와 기술을 맡습니다.","Play solo offline or join a friend on two PCs on the same local network. In the demo, the captain manages the team and gear while the strategist positions wards and casts spells.","可以离线单人游玩。试玩版支持同一局域网内两台电脑进行双人合作。队长负责阵容和装备，阵法师负责布阵和施法。","ソロはオフラインで遊べます。体験版の2人協力では同じLAN上のPCを2台使い、隊長が編成と装備を、陣法師が陣の配置と技を担当します。","可離線單人遊玩，也可用同一區域網路上的兩台電腦合作。隊長管理陣容與裝備，陣法師布陣施法。","Chơi đơn ngoại tuyến hoặc chơi đôi trên hai PC cùng mạng LAN. Đội trưởng quản lý đội và trang bị, quân sư bố trí trận pháp và dùng phép.","Играйте в одиночку без сети или вдвоём на двух ПК в одной локальной сети. Командир отвечает за отряд и снаряжение, стратег ставит печати и колдует.","Jogue offline ou em dupla com dois PCs na mesma rede local. O capitão cuida do grupo e dos itens, e o estrategista posiciona proteções e usa magia.","Spiele offline allein oder zu zweit mit zwei PCs im selben LAN. Der Hauptmann verwaltet Truppe und Ausrüstung, der Stratege setzt Schutzzeichen und Zauber ein.","Jouez seul hors ligne ou à deux sur deux PC en réseau local. Le capitaine gère l’équipe et les objets, le stratège place les sceaux et lance des sorts.","Juega sin conexión o en dos PC en la misma red local. El capitán gestiona el grupo y el equipo, mientras el estratega coloca sellos y lanza hechizos.","Gioca offline o su due PC nella stessa rete locale. Il capitano gestisce squadra e oggetti, lo stratega piazza sigilli e lancia incantesimi."],
   "q3": ["어떤 언어를 지원하나요?","Which languages are supported?","支持哪些语言？","対応言語は何ですか？","支援哪些語言？","Hỗ trợ ngôn ngữ nào?","Какие языки доступны?","Quais idiomas estão disponíveis?","Welche Sprachen gibt es?","Quelles langues sont disponibles ?","¿Qué idiomas hay disponibles?","Quali lingue sono disponibili?"],
-  "a3": ["소개 페이지는 12개 언어를 제공합니다. 현재 데모는 한국어, 영어, 중국어 간체, 일본어를 지원합니다. 나머지 8개 언어의 화면과 영상은 번역 미리보기입니다. 데모에서 F2로 언어를 변경하세요.","The site has 12 language options. The demo supports Korean, English, Simplified Chinese and Japanese. Screenshots and videos in the other eight languages preview translations. Press F2 in the demo to change language.","官网提供12种语言。当前试玩版支持韩语、英语、简体中文和日语，其他八种语言的画面与视频为翻译预览。在试玩版中按 F2 切换语言。","このサイトは12言語に対応しています。現在の体験版は韓国語、英語、簡体字中国語、日本語で遊べます。ほかの8言語の画面と動画は翻訳プレビューです。体験版ではF2で言語を変更できます。","本頁提供12種語言版本。試玩版目前支援韓文、英文、簡體中文和日文。其他語言的遊戲畫面為翻譯預覽。","Trang này có 12 ngôn ngữ. Bản thử hiện hỗ trợ tiếng Hàn, Anh, Trung giản thể và Nhật. Các ngôn ngữ khác là bản xem trước.","На сайте 12 языков. В демоверсии доступны корейский, английский, упрощённый китайский и японский. Остальные переводы показаны для ознакомления.","O site tem 12 idiomas. A demo oferece coreano, inglês, chinês simplificado e japonês. Os demais idiomas exibem prévias da tradução.","Die Website bietet 12 Sprachen. Die Demo unterstützt Koreanisch, Englisch, vereinfachtes Chinesisch und Japanisch. Die übrigen Übersetzungen sind Vorschauen.","Le site propose 12 langues. La démo est disponible en coréen, anglais, chinois simplifié et japonais. Les autres traductions sont présentées en avant-première.","La web ofrece 12 idiomas. La demo admite coreano, inglés, chino simplificado y japonés. Las demás traducciones son preliminares.","Il sito è disponibile in 12 lingue. La demo offre coreano, inglese, cinese semplificato e giapponese. Le altre traduzioni sono anteprime."],
+  "a3": ["데모 0.19.1은 한국어, 영어, 중국어 간체·번체, 일본어, 베트남어, 러시아어, 브라질 포르투갈어, 독일어, 프랑스어, 스페인어, 이탈리아어를 지원합니다. 첫 화면에서 F2를 누르고 언어를 선택하세요. 다음 실행에도 설정이 유지됩니다. 협동 모드에서는 각자 방에 입장하기 전에 선택할 수 있습니다.","Demo 0.19.1 supports Korean, English, Simplified and Traditional Chinese, Japanese, Vietnamese, Russian, Brazilian Portuguese, German, French, Spanish and Italian. Press F2 on the title screen to choose a language. The game remembers your choice. In co-op, each player can choose before joining the room.","试玩版 0.19.1 支持韩语、英语、简体中文、繁体中文、日语、越南语、俄语、巴西葡萄牙语、德语、法语、西班牙语和意大利语。在标题画面按 F2 选择语言，游戏会记住你的选择。合作时，双方可在加入房间前分别设置语言。","体験版 0.19.1 は韓国語、英語、中国語（簡体字・繁体字）、日本語、ベトナム語、ロシア語、ポルトガル語（ブラジル）、ドイツ語、フランス語、スペイン語、イタリア語に対応しています。タイトル画面で F2 を押して言語を選ぶと、次回も設定が保持されます。協力プレイでは入室前に各自で選べます。","試玩版 0.19.1 支援韓文、英文、簡體中文、繁體中文、日文、越南文、俄文、巴西葡萄牙文、德文、法文、西班牙文和義大利文。在標題畫面按 F2 選擇語言，遊戲會記住你的選擇。合作時，雙方可在加入房間前各自設定語言。","Bản chơi thử 0.19.1 hỗ trợ tiếng Hàn, Anh, Trung giản thể và phồn thể, Nhật, Việt, Nga, Bồ Đào Nha (Brazil), Đức, Pháp, Tây Ban Nha và Ý. Nhấn F2 ở màn hình chính để chọn ngôn ngữ. Trò chơi sẽ ghi nhớ lựa chọn này. Khi chơi hợp tác, mỗi người có thể chọn riêng trước khi vào phòng.","Демо 0.19.1 доступно на корейском, английском, китайском (упрощённое и традиционное письмо), японском, вьетнамском, русском, бразильском португальском, немецком, французском, испанском и итальянском языках. Нажмите F2 на титульном экране. Игра запомнит ваш выбор. В совместной игре каждый выбирает язык до входа в комнату.","A demo 0.19.1 está disponível em coreano, inglês, chinês simplificado e tradicional, japonês, vietnamita, russo, português do Brasil, alemão, francês, espanhol e italiano. Pressione F2 na tela inicial para escolher o idioma. O jogo salva sua escolha. No modo cooperativo, cada pessoa pode escolher antes de entrar na sala.","Die Demo 0.19.1 unterstützt Koreanisch, Englisch, Chinesisch (vereinfacht und traditionell), Japanisch, Vietnamesisch, Russisch, brasilianisches Portugiesisch, Deutsch, Französisch, Spanisch und Italienisch. Drücke im Titelbild F2, um die Sprache auszuwählen. Das Spiel speichert deine Wahl. Im Koop-Modus wählt ihr die Sprache jeweils vor dem Beitritt zum Raum.","La démo 0.19.1 est disponible en coréen, anglais, chinois simplifié et traditionnel, japonais, vietnamien, russe, portugais du Brésil, allemand, français, espagnol et italien. Appuyez sur F2 à l’écran titre pour choisir votre langue. Le jeu mémorise votre choix. En coopération, chaque joueur peut choisir sa langue avant de rejoindre le salon.","La demo 0.19.1 está disponible en coreano, inglés, chino simplificado y tradicional, japonés, vietnamita, ruso, portugués de Brasil, alemán, francés, español e italiano. Pulsa F2 en la pantalla de título para elegir el idioma. El juego recuerda tu elección. En cooperativo, cada persona puede elegir su idioma antes de entrar en la sala.","La demo 0.19.1 è disponibile in coreano, inglese, cinese semplificato e tradizionale, giapponese, vietnamita, russo, portoghese brasiliano, tedesco, francese, spagnolo e italiano. Premi F2 nella schermata del titolo per scegliere la lingua. Il gioco ricorda la tua scelta. In cooperativa ogni giocatore può sceglierla prima di entrare nella stanza."],
   "stamp": ["수\n호","Ward","守\n護","守\n護","守\n護","Hộ","Щит","Guarda","Schutz","Garde","Guardia","Guardia"],
   "title": ["장승수호대","Jangseung Guardians","长栍守护队","チャンスン守護隊","長栍守護隊","Jangseung Guardians","Jangseung Guardians","Jangseung Guardians","Jangseung Guardians","Jangseung Guardians","Jangseung Guardians","Jangseung Guardians"],
-  "preview": ["번역 미리보기","Translation preview","翻译预览","翻訳プレビュー","介面翻譯預覽","Bản dịch giao diện thử nghiệm","Предварительный перевод интерфейса","Prévia da tradução da interface","Vorschau der Übersetzung","Aperçu de la traduction","Traducción preliminar de la interfaz","Anteprima della traduzione"]
+  "edition": ["데모 0.19.1","Demo 0.19.1","试玩版 0.19.1","体験版 0.19.1","試玩版 0.19.1","Bản chơi thử 0.19.1","Демо 0.19.1","Demo 0.19.1","Demo 0.19.1","Démo 0.19.1","Demo 0.19.1","Demo 0.19.1"]
 };
 const spirits = [
 {
@@ -152,28 +152,28 @@ const monsters = [
 {
   "art": "runner",
   "name": ["짚신 달음귀","Straw Runner","草鞋疾行鬼","草履の疾走鬼","草鞋疾行鬼","Ma Giày Rơm","Бегун в лаптях","Corredor de Palha","Strohläufer","Coureur de paille","Corredor de paja","Corridore di paglia"],
-  "rank": ["일반","Common","普通","通常","普通","Thường","Обычный","Comum","Normal","Commun","Común","Comune"],
+  "rank": ["일반","Common","普通","通常","普通","Thường","Обыч.","Comum","Normal","Commun","Común","Comune"],
   "story": ["짚신을 신고 튀어나와 첫 2초 동안 15% 더 빠르게 달립니다.","It sprints out in straw sandals, moving 15% faster for the first two seconds.","它脚踏草鞋飞奔而出，登场后前2秒移速提升15%。","草履で飛び出し、最初の2秒間は移動速度が15%上がります。","穿著草鞋衝出，前2秒移速提升15%。","Chạy nhanh hơn 15% trong 2 giây đầu.","В первые 2 с бежит на 15% быстрее.","Corre 15% mais rápido nos primeiros 2 s.","Läuft die ersten 2 s um 15% schneller.","Court 15% plus vite pendant les 2 premières secondes.","Corre un 15% más rápido durante los primeros 2 s.","Corre il 15% più veloce nei primi 2 s."],
   "resist": [8,36]
 },
 {
   "art": "echo",
   "name": ["논두렁 메아리","Paddy Echo","田埂回声","畦の残響","田埂回聲","Vọng Đồng","Эхо полей","Eco do Arrozal","Feldecho","Écho de la rizière","Eco del arrozal","Eco della risaia"],
-  "rank": ["일반","Common","普通","通常","普通","Thường","Обычный","Comum","Normal","Commun","Común","Comune"],
+  "rank": ["일반","Common","普通","通常","普通","Thường","Обыч.","Comum","Normal","Commun","Común","Comune"],
   "story": ["본체의 체력을 30%씩 지닌 메아리 둘이 0.4초 간격으로 뒤따릅니다.","Two echoes follow at 0.4-second intervals, each with 30% of the leader’s HP.","两个回声每隔0.4秒跟随出现，各自拥有本体30%的生命值。","本体のHPの30%を持つ残響が2体、0.4秒間隔で後に続きます。","兩個回聲以0.4秒的間隔跟隨，各有本體30%的生命。","Hai bóng theo sau cách nhau 0,4 giây, mỗi bóng có 30% máu của bản thể.","Следом с интервалом 0,4 с выходят две копии с 30% здоровья каждая.","Dois ecos seguem a intervalos de 0,4 s, cada um com 30% da vida do original.","Zwei Echos folgen im Abstand von 0,4 s mit je 30% der Lebenspunkte des Originals.","Deux échos suivent à 0,4 s d’intervalle, avec chacun 30% des PV de l’original.","Le siguen dos ecos a intervalos de 0,4 s, cada uno con el 30% de su vida.","Due echi seguono a intervalli di 0,4 s, ciascuno con il 30% dei PV dell’originale."],
   "resist": [40,4]
 },
 {
   "art": "shade",
   "name": ["초가집 그늘귀","Thatch Shade","茅屋影鬼","茅屋の影鬼","茅屋影鬼","Bóng Nhà Tranh","Тень хижины","Sombra da Cabana","Hüttenschatten","Ombre du chaume","Sombra de la choza","Ombra della capanna"],
-  "rank": ["일반","Common","普通","通常","普通","Thường","Обычный","Comum","Normal","Commun","Común","Comune"],
+  "rank": ["일반","Common","普通","通常","普通","Thường","Обыч.","Comum","Normal","Commun","Común","Comune"],
   "story": ["그림자 속에 몸을 숨겨 처음 받는 피해를 25% 줄입니다.","It hides in the shadows, taking 25% less damage from the first hit.","它藏身暗影，首次受到的伤害降低25%。","影に身を隠し、最初の一撃で受けるダメージを25%減らします。","躲進陰影，首次受擊傷害降低25%。","Ẩn trong bóng tối, giảm 25% sát thương đòn đầu.","Тень поглощает 25% урона от первого удара.","A sombra absorve 25% do primeiro golpe.","Der Schatten fängt 25% des ersten Treffers ab.","L’ombre absorbe 25% du premier coup.","La sombra absorbe el 25% del primer golpe.","L’ombra assorbe il 25% del primo colpo."],
   "resist": [4,50]
 },
 {
   "art": "goblin",
   "name": ["기왓장 도깨비","Tile Goblin","瓦片鬼怪","瓦のトッケビ","瓦片鬼怪","Quỷ Ngói","Черепичный бес","Duende da Telha","Ziegelkobold","Lutin des tuiles","Duende de teja","Folletto delle tegole"],
-  "rank": ["일반","Common","普通","通常","普通","Thường","Обычный","Comum","Normal","Commun","Común","Comune"],
+  "rank": ["일반","Common","普通","通常","普通","Thường","Обыч.","Comum","Normal","Commun","Común","Comune"],
   "story": ["머리에 인 기왓장으로 첫 일격의 피해를 35% 줄입니다.","The tile on its head absorbs 35% of the first hit.","它用头顶的瓦片挡下首次攻击35%的伤害。","頭に載せた瓦で最初の一撃のダメージを35%減らします。","頭上的瓦片擋下首次攻擊35%的傷害。","Viên ngói đỡ 35% sát thương đòn đầu.","Черепица поглощает 35% урона от первого удара.","A telha bloqueia 35% do primeiro golpe.","Der Ziegel fängt 35% des ersten Treffers ab.","La tuile absorbe 35% du premier coup.","La teja absorbe el 35% del primer golpe.","La tegola assorbe il 35% del primo colpo."],
   "resist": [50,4]
 },
@@ -210,7 +210,7 @@ const items = [
 {
   "art": "talisman",
   "name": ["청옥 부적","Jade Talisman","青玉符","青玉の札","青玉符","Bùa Ngọc","Нефритовый талисман","Talismã de Jade","Jadetalisman","Talisman de jade","Talismán de jade","Talismano di giada"],
-  "grade": ["일반","Common","普通","通常","普通","Thường","Обычный","Comum","Normal","Commun","Común","Comune"],
+  "grade": ["일반","Common","普通","通常","普通","Thường","Обыч.","Comum","Normal","Commun","Común","Comune"],
   "match": ["도술","Arts","道术","道術","道術","Phép","Магия","Magia","Magie","Magie","Magia","Magia"],
   "effect": ["공격력 +8%","ATK +8%","攻击+8%","攻撃力+8%","攻擊力 +8%","Công +8%","Атака +8%","ATQ +8%","Angriff +8%","ATQ +8%","ATQ +8%","ATT +8%"],
   "shred": 12,
@@ -219,16 +219,16 @@ const items = [
 {
   "art": "beads",
   "name": ["철목 염주","Ironwood Beads","铁木念珠","鉄木の数珠","鐵木念珠","Tràng hạt gỗ","Чётки","Contas de madeira","Holzperlen","Chapelet de bois","Cuentas de madera","Rosario di legno"],
-  "grade": ["일반","Common","普通","通常","普通","Thường","Обычный","Comum","Normal","Commun","Común","Comune"],
+  "grade": ["일반","Common","普通","通常","普通","Thường","Обыч.","Comum","Normal","Commun","Común","Comune"],
   "match": ["무예","Arms","武艺","武芸","武藝","Võ","Бой","Armas","Waffen","Armes","Armas","Armi"],
-  "effect": ["공격력 +6%, 보스 피해 +4%","ATK +6%, boss damage +4%","攻击+6%，首领伤害+4%","攻撃力+6%、ボスダメージ+4%","攻擊力 +6% · 首領傷害 +4%","Công +6% · Sát thương lên trùm +4%","Атака +6% · Урон по боссам +4%","ATQ +6% · Dano a chefes +4%","Angriff +6% · Bossschaden +4%","ATQ +6% · Dégâts aux boss +4%","ATQ +6% · Daño a jefes +4%","ATT +6% · Danni ai boss +4%"],
+  "effect": ["공격력 +6%, 보스 피해 +4%","ATK +6%, boss damage +4%","攻击+6%，首领伤害+4%","攻撃力+6%、ボスダメージ+4%","攻擊+6%，首領傷害+4%","Công +6%, sát thương lên trùm +4%","Атака +6%, урон по боссам +4%","ATQ +6%, dano a chefes +4%","Angriff +6%, Bossschaden +4%","ATQ +6%, dégâts aux boss +4%","ATQ +6%, daño a jefes +4%","ATT +6%, danni ai boss +4%"],
   "shred": 12,
   "parts": []
 },
 {
   "art": "insignia",
   "name": ["백호 문양패","Tiger Insignia","白虎纹牌","白虎の紋章","白虎紋牌","Thẻ Bạch Hổ","Знак тигра","Insígnia do Tigre","Tigerabzeichen","Insigne du tigre","Insignia del tigre","Emblema della tigre"],
-  "grade": ["일반","Common","普通","通常","普通","Thường","Обычный","Comum","Normal","Commun","Común","Comune"],
+  "grade": ["일반","Common","普通","通常","普通","Thường","Обыч.","Comum","Normal","Commun","Común","Comune"],
   "match": ["무예","Arms","武艺","武芸","武藝","Võ","Бой","Armas","Waffen","Armes","Armas","Armi"],
   "effect": ["단일 대상 피해 +10%","Single-target damage +10%","单体伤害+10%","単体ダメージ+10%","單體傷害 +10%","Sát thương đơn mục tiêu +10%","Урон по одной цели +10%","Dano em alvo único +10%","Einzelzielschaden +10%","Dégâts monocibles +10%","Daño a un objetivo +10%","Danni a un bersaglio +10%"],
   "shred": 12,
@@ -237,7 +237,7 @@ const items = [
 {
   "art": "seal",
   "name": ["돌산 인장","Stone Seal","石山印","岩山の印","石山印","Ấn Núi Đá","Каменная печать","Selo de Pedra","Steinsiegel","Sceau de pierre","Sello de piedra","Sigillo di pietra"],
-  "grade": ["일반","Common","普通","通常","普通","Thường","Обычный","Comum","Normal","Commun","Común","Comune"],
+  "grade": ["일반","Common","普通","通常","普通","Thường","Обыч.","Comum","Normal","Commun","Común","Comune"],
   "match": ["무예","Arms","武艺","武芸","武藝","Võ","Бой","Armas","Waffen","Armes","Armas","Armi"],
   "effect": ["가까운 적 피해 +12%","Damage to nearby targets +12%","近距离伤害+12%","近い敵へのダメージ+12%","近距離傷害 +12%","Sát thương tầm gần +12%","Урон вблизи +12%","Dano de perto +12%","Nahschaden +12%","Dégâts de près +12%","Daño de cerca +12%","Danni da vicino +12%"],
   "shred": 12,
@@ -246,7 +246,7 @@ const items = [
 {
   "art": "pendant",
   "name": ["달빛 노리개","Moon Pendant","月光佩饰","月光の飾り","月光佩飾","Ngọc Bội Trăng","Лунный кулон","Pingente Lunar","Mondanhänger","Pendentif lunaire","Colgante lunar","Pendente lunare"],
-  "grade": ["일반","Common","普通","通常","普通","Thường","Обычный","Comum","Normal","Commun","Común","Comune"],
+  "grade": ["일반","Common","普通","通常","普通","Thường","Обыч.","Comum","Normal","Commun","Común","Comune"],
   "match": ["도술","Arts","道术","道術","道術","Phép","Магия","Magia","Magie","Magie","Magia","Magia"],
   "effect": ["공격 속도 +8%","Attack speed +8%","攻速+8%","攻撃速度+8%","攻擊速度 +8%","Tốc đánh +8%","Скорость атаки +8%","Velocidade de ataque +8%","Angriffstempo +8%","Vitesse d’attaque +8%","Velocidad de ataque +8%","Velocità d’attacco +8%"],
   "shred": 12,
@@ -255,7 +255,7 @@ const items = [
 {
   "art": "jade",
   "name": ["청옥 해치패","Haechi Jade","青玉獬豸牌","青玉ヘチの札","青玉獬豸牌","Ngọc Haechi","Нефрит Хэчхи","Jade de Haechi","Haechi-Jade","Jade de Haechi","Jade de Haechi","Giada di Haechi"],
-  "grade": ["영웅","Heroic","英雄","英雄","英雄","Anh hùng","Героический","Heroico","Heroisch","Héroïque","Heroico","Eroico"],
+  "grade": ["영웅","Heroic","英雄","英雄","英雄","Anh hùng","Героич.","Heroico","Heroisch","Héroïque","Heroico","Eroico"],
   "match": ["도술","Arts","道术","道術","道術","Phép","Магия","Magia","Magie","Magie","Magia","Magia"],
   "effect": ["공격력 +15%, 단일 대상 피해 +12%","ATK +15%, single-target damage +12%","攻击+15%，单体伤害+12%","攻撃力+15%、単体ダメージ+12%","攻擊力 +15% · 單體傷害 +12%","Công +15% · Sát thương đơn mục tiêu +12%","Атака +15% · Урон по одной цели +12%","ATQ +15% · Dano em alvo único +12%","Angriff +15% · Einzelzielschaden +12%","ATQ +15% · Dégâts monocibles +12%","ATQ +15% · Daño a un objetivo +12%","ATT +15% · Danni a un bersaglio +12%"],
   "shred": 18,
@@ -264,7 +264,7 @@ const items = [
 {
   "art": "pass",
   "name": ["산령 호패","Mountain Pass","山灵号牌","山霊の牌","山靈號牌","Thẻ Sơn Linh","Знак горного духа","Selo da Montanha","Bergsiegel","Insigne de la montagne","Placa de la montaña","Tessera montana"],
-  "grade": ["영웅","Heroic","英雄","英雄","英雄","Anh hùng","Героический","Heroico","Heroisch","Héroïque","Heroico","Eroico"],
+  "grade": ["영웅","Heroic","英雄","英雄","英雄","Anh hùng","Героич.","Heroico","Heroisch","Héroïque","Heroico","Eroico"],
   "match": ["무예","Arms","武艺","武芸","武藝","Võ","Бой","Armas","Waffen","Armes","Armas","Armi"],
   "effect": ["보스 피해 +15%, 공격력 +10%","Boss damage +15%, ATK +10%","首领伤害+15%，攻击+10%","ボスダメージ+15%、攻撃力+10%","首領傷害 +15% · 攻擊力 +10%","Sát thương lên trùm +15% · Công +10%","Урон по боссам +15% · Атака +10%","Dano a chefes +15% · ATQ +10%","Bossschaden +15% · Angriff +10%","Dégâts aux boss +15% · ATQ +10%","Daño a jefes +15% · ATQ +10%","Danni ai boss +15% · ATT +10%"],
   "shred": 18,
@@ -387,7 +387,10 @@ try {
 } catch {}
 const addressLocale=localeIndex(new URLSearchParams(location.search).get('lang'));
 if(addressLocale>=0)lang=addressLocale;
-const mediaPath = filename => 'assets/'+(lang===0?'':mediaCodes[lang]+'-')+filename;
+function mediaPath(filename){
+  const prefix=lang===0 && !['pick.webp','equip.webp'].includes(filename)?'':mediaCodes[lang]+'-';
+  return 'assets/'+prefix+filename+'?v=0.19.1';
+}
 const tr = key => strings[key][lang];
 const icon = id => '<svg aria-hidden="true" class="icon"><use href="#'+id+'"/></svg>';
 const write = (el,s) => el.textContent=s;
@@ -518,7 +521,7 @@ function selectFeature(i){
     el.querySelector('button').setAttribute('aria-expanded',i===j);
     el.querySelector('p').hidden=i!==j;
   });
-  find('#example').src=i===2 ? mediaPath('king.webp') : 'assets/'+mediaCodes[lang]+(i===0?'-pick.webp':'-equip.webp');
+  find('#example').src=mediaPath(['pick.webp','equip.webp','king.webp'][i]);
   find('#example').alt=tr('f'+i);
 }
 const viewer=find('#viewer'), video=find('video'), full=find('#full');
@@ -528,18 +531,23 @@ function openMedia(mode){
   video.hidden=!isFilm;
   if(isFilm){
     stopSong();
+    video.poster=mediaPath('garden.webp');
     const clip=mediaPath('gameplay.mp4');
     if(video.getAttribute('src')!==clip) video.src=clip;
     video.currentTime=0;
   } else {
-    full.src=find('#view').src;
-    full.alt=scenes[scene].title[lang];
+    const source=find(mode==='feature'?'#example':'#view');
+    full.src=source.src;
+    full.alt=source.alt;
   }
-  label(viewer,isFilm?tr('watch'):full.alt);
+  const caption=tr('edition')+' · '+names[lang].textContent;
+  write(find('#media-caption'),caption);
+  label(viewer,(isFilm?tr('watch'):full.alt)+' · '+caption);
   viewer.showModal();
   if(isFilm) video.play().catch(()=>{});
 }
 all('[data-watch]').forEach(el=>el.addEventListener('click',()=>openMedia('film')));
+find('.screen').onclick=()=>openMedia('feature');
 find('.enlarge').onclick=()=>openMedia('picture');
 find('#dismiss').onclick=()=>viewer.close();
 viewer.addEventListener('click',e=>{if(e.target===viewer) viewer.close()});
@@ -642,6 +650,7 @@ function translate(i){
   if(i!==lang){
     full.removeAttribute('src');
     if(video.hasAttribute('src')){
+      video.removeAttribute('poster');
       video.removeAttribute('src');
       video.load();
     }
@@ -649,12 +658,11 @@ function translate(i){
   lang=i;
   document.documentElement.lang=codes[i];
   document.title=tr('title')+' | '+tr('genre');
-  find('meta[name=description]').content=tr('pitch').replace('\n',' ')+' '+tr('sceneLead');
-  for(const element of all('.preview'))element.hidden=i<4;
+  find('meta[name=description]').content=tr('pitch').replace('\n',' ')+' '+tr('edition')+' · '+tr('sceneLead');
   for(const el of all('[data-k]'))write(el,tr(el.dataset.k));
   write(language.querySelector('span'),names[lang].textContent);
   names.forEach((b,j)=>b.setAttribute('aria-pressed',j===lang));
-  for(const [selector,key] of Object.entries({'#dismiss':'close','.top':'top','#toggle':'menu','.next':'next','.prev':'prev','.enlarge':'zoom','.scroll':'navGuard'})){
+  for(const [selector,key] of Object.entries({'#dismiss':'close','.top':'top','#toggle':'menu','.next':'next','.prev':'prev','.enlarge':'zoom','.screen':'zoom','.scroll':'navGuard'})){
     label(find(selector),tr(key));
   }
   label(language,tr('language')+' · '+names[i].textContent);
