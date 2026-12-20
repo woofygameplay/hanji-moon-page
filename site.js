@@ -1,607 +1,380 @@
 'use strict';
 const strings = {
- "skip": [
-  "본문 바로가기",
-  "Skip to content",
-  "跳到正文",
-  "本文へ"
- ],
- "navHome": [
-  "게임 소개",
-  "Overview",
-  "游戏介绍",
-  "ゲーム紹介"
- ],
- "navGuard": [
-  "수호령",
-  "Guardians",
-  "守护灵",
-  "守護霊"
- ],
- "navPlay": [
-  "게임 특징",
-  "Gameplay",
-  "游戏特色",
-  "遊び方"
- ],
- "navScene": [
-  "전장 갤러리",
-  "Battlefields",
-  "战场画廊",
-  "戦場の風景"
- ],
- "navFaq": [
-  "자주 묻는 질문",
-  "FAQ",
-  "常见问题",
-  "よくある質問"
- ],
- "genre": [
-  "한국 설화 타워 디펜스",
-  "Korean folklore tower defense",
-  "韩国传说塔防",
-  "韓国伝承タワーディフェンス"
- ],
- "pitch": [
-  "전설 속 신수를 불러 모아\n귀신들의 행렬에서 마을을 지켜내세요.",
-  "Summon legendary guardians and defend your village from a procession of ghosts.",
-  "召集传说中的神兽，\n守护村庄，抵御百鬼夜行。",
-  "伝説の神獣を呼び集め、\n夜道を行く鬼たちから村を守ろう。"
- ],
- "watch": [
-  "플레이 영상 보기",
-  "Watch gameplay",
-  "观看游戏视频",
-  "プレイ映像"
- ],
- "learn": [
-  "게임 살펴보기",
-  "Explore",
-  "了解玩法",
-  "遊び方を見る"
- ],
- "steam": [
-  "Steam 출시 예정",
-  "Coming to Steam",
-  "即将登陆 Steam",
-  "Steam で発売予定"
- ],
- "spirits": [
-  "마을을 지키는 수호령",
-  "Meet the guardians",
-  "守护村庄的神灵",
-  "村を守る守護霊たち"
- ],
- "spiritLead": [
-  "네 방위를 지키는 사신부터 익살스러운 도깨비까지, 함께 싸울 수호령을 만나보세요.",
-  "Pick a guardian to discover how they fight, from the Four Symbols to the mischievous Dokkaebi.",
-  "从镇守四方的四象到顽皮的鬼怪，选择一位守护灵，了解它的战斗方式。",
-  "四方を守る四神からお茶目なトッケビまで、気になる守護霊を選んでみよう。"
- ],
- "features": [
-  "매번 달라지는 수호의 길",
-  "A new defense every time",
-  "每一局都有新战法",
-  "戦いのたびに変わる守り方"
- ],
- "scenes": [
-  "전장의 풍경과 소리",
-  "Sights and sounds",
-  "战场风光与乐曲",
-  "戦場の風景と音色"
- ],
- "navMonster": ["몬스터","Monsters","怪物","モンスター"],
- "navItems": ["아이템","Items","道具","アイテム"],
- "foes": ["밤길을 뒤덮는 귀신들","Ghosts on the night road","夜路上的鬼怪","夜道を埋める鬼たち"],
- "foeLead": [
-  "어둠 속에서 다가오는 여덟 귀신의 습성과 약점을 살펴보세요.",
-  "Meet the eight foes that haunt the road. Each has a trick and a weakness.",
-  "八种鬼怪趁夜来袭，摸清它们的招数和弱点吧。",
-  "闇に紛れて現れる8種類の鬼たち。その習性と弱点を探りましょう。"
- ],
- "arms": ["기본 무예 저항","Base Arms resistance","基础武艺抗性","基本武芸耐性"],
- "arts": ["기본 도술 저항","Base Arts resistance","基础道术抗性","基本道術耐性"],
- "gear": ["수호령의 장비","Gear for your guardians","守护灵的装备","守護霊の装備"],
- "gearLead": [
-  "수호령 하나에 장비 두 개를 착용할 수 있습니다. 가방 속 0강 장비를 둘씩 조합해 전설 장비를 완성해 보세요.",
-  "Each guardian can wear two items. Combine pairs of unenhanced items in your bag to craft legendary gear.",
-  "每位守护灵可穿戴两件装备。将背包中未强化的装备两两合成，打造传说装备。",
-  "守護霊は装備を2つまで身に着けられます。袋の中の未強化の装備を2つずつ合成し、伝説の装備を作りましょう。"
- ],
- "break": [
-  "공격 유형이 맞으면 직접 타격으로 2초간 적의 해당 저항을 {n}%p 낮춥니다.",
-  "With a matching attack type, direct hits reduce that resistance by {n} percentage points for 2 seconds.",
-  "攻击类型匹配时，直接命中可使敌人对应抗性降低{n}个百分点，持续2秒。",
-  "攻撃タイプが合うと、直接攻撃で敵の該当耐性を2秒間、{n}ポイント下げます。"
- ],
- "needs": ["조합 재료","Ingredients","合成材料","合成素材"],
- "makes": ["조합 결과","Crafts into","可合成","合成先"],
- "upgrade": ["강화","Enhancement","强化","強化"],
- "pendantHint": [
-  "수호석과 장비 파편으로 최대 +5까지 강화할 수 있습니다.",
-  "Spend Wardstones and Gear Shards to enhance this item up to +5.",
-  "消耗守护石和装备碎片，最高可强化至+5。",
-  "守護石と装備の欠片で最大+5まで強化できます。"
- ],
- "stage1": ["1~10회","Waves 1–10","第1至10波","第1〜10ウェーブ"],
- "stage2": ["11~20회","Waves 11–20","第11至20波","第11〜20ウェーブ"],
- "stage3": ["무한 체험 21~30회","Endless · 21–30","无尽体验 · 第21至30波","無限体験 · 第21〜30ウェーブ"],
- "sceneLead": [
-  "구간마다 세 전장 중 한 곳이 펼쳐집니다. 아홉 전장의 길과 저마다 다른 우리 악기의 선율을 만나 보세요.",
-  "Each leg takes you to one of three battlefields. Explore all nine paths and listen to their Korean melodies.",
-  "每个阶段会随机进入三个战场之一。探访九处战场，聆听各自的韩国传统乐器旋律。",
-  "区間ごとに3つの戦場のうち1つが選ばれます。9つの道と、それぞれに響く韓国の伝統楽器の音色をお楽しみください。"
- ],
- "menu": [
-  "메뉴",
-  "Menu",
-  "菜单",
-  "メニュー"
- ],
- "language": [
-  "언어",
-  "Language",
-  "语言",
-  "言語"
- ],
- "musicOn": [
-  "배경음악 켜기",
-  "Play music",
-  "播放音乐",
-  "音楽を再生"
- ],
- "musicOff": [
-  "음악 정지",
-  "Stop music",
-  "停止音乐",
-  "音楽を停止"
- ],
- "audioError": [
-  "음악을 재생할 수 없습니다.",
-  "Could not play the music.",
-  "音乐无法播放。",
-  "音楽を再生できません。"
- ],
- "prev": [
-  "이전 전장",
-  "Previous field",
-  "上个战场",
-  "前の戦場"
- ],
- "next": [
-  "다음 전장",
-  "Next field",
-  "下个战场",
-  "次の戦場"
- ],
- "zoom": [
-  "크게 보기",
-  "Enlarge image",
-  "查看大图",
-  "拡大する"
- ],
- "close": [
-  "닫기",
-  "Close",
-  "关闭",
-  "閉じる"
- ],
- "top": [
-  "맨 위로",
-  "Back to top",
-  "回到顶部",
-  "ページ上部へ"
- ],
- "dist": [
-  "사거리",
-  "Range",
-  "射程",
-  "射程"
- ],
- "unit": [
-  "칸",
-  " tiles",
-  "格",
-  "マス"
- ],
- "f0": [
-  "소환의 운과 선택",
-  "Draw and choose",
-  "随机召唤，自由选择",
-  "運と選択の召喚"
- ],
- "d0": [
-  "어떤 수호령이 찾아올지는 운에 달렸습니다. 다섯 번째 소환은 직접 고를 차례입니다. 함께 싸우면 강해지는 동료를 골라 보세요.",
-  "Each summon is a surprise. Every fifth time, choose exactly who joins your team to complete a synergy.",
-  "每次召唤都有惊喜。每逢第五次，你可以亲自挑选守护灵，补齐羁绊。",
-  "誰が来るかは運次第。5回に1回は好きな守護霊を選んで、足りない相性効果を補えます。"
- ],
- "f1": [
-  "별을 올리고 장비를 맞추세요",
-  "Merge and equip",
-  "升星合成，搭配装备",
-  "星を重ねて装備を選ぶ"
- ],
- "d1": [
-  "같은 별 등급의 동일한 수호령 셋을 모으면 승급할 수 있습니다. 서로 다른 수호령으로 상위 신수를 만들고, 무예와 도술에 맞는 장비로 적의 저항을 낮추세요.",
-  "Merge three copies of the same star level, or combine different guardians into a stronger one. Match gear to Arms or Arts attacks to lower enemy resistance.",
-  "集齐三个同名同星的守护灵即可升星，也可以将不同的守护灵合成更强的神兽。与武艺或道术匹配的装备能削弱敌人的抗性。",
-  "同じ星の同じ守護霊を3体集めて昇格させたり、異なる守護霊を合成したりできます。武芸と道術に合う装備で敵の耐性を下げましょう。"
- ],
- "f2": [
-  "열 번의 방어, 새로운 전장",
-  "A new map every ten waves",
-  "每十波更换战场",
-  "10ウェーブごとに次の戦場へ"
- ],
- "d2": [
-  "열 번째 웨이브마다 보스가 길을 나섭니다. 다음 전장에 들어서면 달라진 길과 지형 효과를 살펴보고, 전투가 시작되기 전에 수호령을 다시 배치하세요.",
-  "A boss leads every tenth wave. On the next map, read the new route and its terrain effects, then reposition your guardians for free before the fight.",
-  "每十波都有首领来袭。转入下一处战场后，先观察路线与地形效果，再于开战前免费调整守护灵的位置。",
-  "10ウェーブごとにボスが登場。次の戦場に進んだら新しい道と地形効果を確かめ、開戦前に守護霊を無料で配置し直しましょう。"
- ],
- "q0": [
-  "언제 어디에서 플레이할 수 있나요?",
-  "Where and when can I play?",
-  "游戏何时推出？支持哪些平台？",
-  "いつ、どこで遊べますか？"
- ],
- "a0": [
-  "Windows PC용으로 개발 중이며 Steam에서 출시할 예정입니다. 데모 공개일과 정식 출시일은 아직 정해지지 않았습니다.",
-  "Jangseung Guardians is in development for Windows PC on Steam. Dates for the public demo and full release have not been announced.",
-  "游戏正在为 Windows PC 开发，计划在 Steam 发布。试玩版和正式版的发布日期尚未确定。",
-  "Windows PC向けに開発中で、Steamで発売予定です。体験版の公開日と正式発売日は未定です。"
- ],
- "q1": [
-  "데모에는 어떤 콘텐츠가 있나요?",
-  "What’s in the demo?",
-  "试玩版包含哪些内容？",
-  "体験版では何が遊べますか？"
- ],
- "a1": [
-  "첫 전투 연습으로 시작해 수습 방어 20웨이브에 도전할 수 있습니다. 완주하면 같은 편성으로 30웨이브까지 무한 모드를 체험합니다. 주간 도전과 보스 연전, 한정 보급도 준비되어 있습니다.",
-  "Learn the basics in a guided battle, then defend for 20 waves. Keep your team for an Endless preview up to wave 30, or try weekly challenges, Boss Rush and Limited Supplies.",
-  "通过首战练习熟悉操作，再挑战20波见习防守。通关后可沿用阵容体验无尽模式至第30波。还有每周挑战、首领连战和限量补给。",
-  "初陣の練習を終えたら、見習い防衛の20ウェーブに挑戦。クリアした編成で30ウェーブまで無限モードを体験できます。週間挑戦、ボス連戦、限定補給もあります。"
- ],
- "q2": [
-  "친구와 함께 할 수 있나요?",
-  "Can I play with a friend?",
-  "能和朋友一起玩吗？",
-  "友達と一緒に遊べますか？"
- ],
- "a2": [
-  "혼자서는 오프라인으로 플레이할 수 있습니다. 데모의 2인 협동은 같은 로컬 네트워크의 PC 두 대를 사용합니다. 수호대장은 편성과 장비를, 진법사는 수호진의 위치와 기술을 맡습니다.",
-  "Play solo offline or join a friend on two PCs on the same local network. In the demo, the captain manages the team and gear while the strategist positions wards and casts spells.",
-  "可以离线单人游玩。试玩版支持同一局域网内两台电脑进行双人合作。队长负责阵容和装备，阵法师负责布阵和施法。",
-  "ソロはオフラインで遊べます。体験版の2人協力では同じLAN上のPCを2台使い、隊長が編成と装備を、陣法師が陣の配置と技を担当します。"
- ],
- "q3": [
-  "어떤 언어를 지원하나요?",
-  "Which languages are supported?",
-  "支持哪些语言？",
-  "対応言語は何ですか？"
- ],
- "a3": [
-  "현재 데모는 한국어, 영어, 중국어 간체, 일본어를 지원합니다. 첫 화면에서 F2를 누르면 언어를 바꿀 수 있습니다.",
-  "The current demo supports Korean, English, Simplified Chinese and Japanese. Press F2 on the title screen to change the language.",
-  "目前试玩版支持韩语、英语、简体中文和日语。在标题画面按 F2 即可切换语言。",
-  "現在の体験版は韓国語、英語、簡体字中国語、日本語に対応しています。タイトル画面でF2を押すと言語を切り替えられます。"
- ],
- "stamp": ["수\n호","Ward","守\n護","守\n護"],
- "title": [
-  "장승수호대",
-  "Jangseung Guardians",
-  "长栍守护队",
-  "チャンスン守護隊"
- ]
+  "skip": ["본문 바로가기","Skip to content","跳到正文","本文へ","前往內容","Đến nội dung","К содержанию","Ir ao conteúdo","Zum Inhalt","Aller au contenu","Ir al contenido","Vai al contenuto"],
+  "navHome": ["게임 소개","Overview","游戏介绍","ゲーム紹介","遊戲介紹","Giới thiệu","Об игре","Visão geral","Überblick","Aperçu","El juego","Il gioco"],
+  "navGuard": ["수호령","Guardians","守护灵","守護霊","守護靈","Hộ vệ","Стражи","Guardiões","Wächter","Gardiens","Guardianes","Guardiani"],
+  "navPlay": ["게임 특징","Gameplay","游戏特色","遊び方","玩法","Cách chơi","Как играть","Como jogar","Spielprinzip","Gameplay","Cómo jugar","Come si gioca"],
+  "navScene": ["전장 갤러리","Battlefields","战场画廊","戦場の風景","戰場","Chiến trường","Карты","Cenários","Schauplätze","Champs de bataille","Escenarios","Scenari"],
+  "navFaq": ["자주 묻는 질문","FAQ","常见问题","よくある質問","常見問題","Hỏi đáp","Вопросы","Dúvidas","FAQ","FAQ","Preguntas","Domande"],
+  "genre": ["한국 설화 타워 디펜스","Korean folklore tower defense","韩国传说塔防","韓国伝承タワーディフェンス","韓國傳說塔防","Thủ tháp dân gian Hàn Quốc","Оборона башен в мире корейских легенд","Defesa de torres e folclore coreano","Tower Defense aus Koreas Sagenwelt","Tower defense de légende coréenne","Defensa de torres y folclore coreano","Difesa a torri e miti coreani"],
+  "pitch": ["전설 속 신수를 불러 모아\n귀신들의 행렬에서 마을을 지켜내세요.","Summon legendary guardians and defend your village from a procession of ghosts.","召集传说中的神兽，\n守护村庄，抵御百鬼夜行。","伝説の神獣を呼び集め、\n夜道を行く鬼たちから村を守ろう。","召集傳說中的神獸，\n守住村莊，抵禦百鬼夜行。","Triệu hồi linh thú trong truyền thuyết, bảo vệ làng trước đoàn ma quỷ.","Призовите хранителей из корейских легенд и защитите деревню от полчищ духов.","Invoque guardiões lendários e proteja a aldeia do cortejo de fantasmas.","Rufe legendäre Wächter und verteidige dein Dorf gegen den Geisterzug.","Invoquez les gardiens des légendes et défendez le village contre le cortège des esprits.","Invoca a los guardianes de leyenda y protege la aldea de la procesión de fantasmas.","Evoca i guardiani leggendari e difendi il villaggio dal corteo degli spiriti."],
+  "watch": ["플레이 영상 보기","Watch gameplay","观看游戏视频","プレイ映像","觀看遊戲影片","Xem video","Смотреть видео","Ver vídeo","Video ansehen","Voir la vidéo","Ver vídeo","Guarda il video"],
+  "learn": ["게임 살펴보기","Explore","了解玩法","遊び方を見る","探索玩法","Khám phá","Об игре","Explorar","Entdecken","Découvrir","Explorar","Scopri"],
+  "steam": ["Steam 출시 예정","Coming to Steam","即将登陆 Steam","Steam で発売予定","即將在 Steam 推出","Sắp ra mắt trên Steam","Скоро в Steam","Em breve no Steam","Bald auf Steam","Bientôt sur Steam","Próximamente en Steam","Presto su Steam"],
+  "spirits": ["마을을 지키는 수호령","Meet the guardians","守护村庄的神灵","村を守る守護霊たち","守護村莊的神靈","Những vị thần hộ vệ","Стражи деревни","Guardiões da aldeia","Die Wächter des Dorfes","Les gardiens du village","Guardianes de la aldea","I guardiani del villaggio"],
+  "spiritLead": ["네 방위를 지키는 사신부터 익살스러운 도깨비까지, 함께 싸울 수호령을 만나보세요.","Pick a guardian to discover how they fight, from the Four Symbols to the mischievous Dokkaebi.","从镇守四方的四象到顽皮的鬼怪，选择一位守护灵，了解它的战斗方式。","四方を守る四神からお茶目なトッケビまで、気になる守護霊を選んでみよう。","從四象到調皮的鬼怪，選一位守護靈來看看牠的絕技。","Chọn một hộ vệ, từ Tứ Tượng đến Dokkaebi tinh nghịch, để xem tuyệt kỹ.","Выберите стража, чтобы узнать его приём. Среди них есть и великие звери четырёх сторон света, и озорной Токкэби.","Escolha um guardião e conheça sua técnica, dos Quatro ao travesso Dokkaebi.","Wähle einen Wächter und entdecke seine Stärke, von den vier Schutzgöttern bis zum schelmischen Dokkaebi.","Des Quatre au malicieux Dokkaebi, choisissez un gardien pour découvrir sa technique.","Desde los Cuatro hasta el travieso Dokkaebi, elige a un guardián y descubre su técnica.","Dai Quattro al dispettoso Dokkaebi, scegli un guardiano e scopri la sua tecnica."],
+  "features": ["매번 달라지는 수호의 길","A new defense every time","每一局都有新战法","戦いのたびに変わる守り方","每局都有新戰法","Mỗi trận một chiến thuật","Каждый раз новая тактика","Uma defesa diferente a cada partida","Immer eine neue Taktik","À chaque partie sa stratégie","Una estrategia para cada partida","Una strategia per ogni partita"],
+  "scenes": ["전장의 풍경과 소리","Sights and sounds","战场风光与乐曲","戦場の風景と音色","戰場風光與樂曲","Cảnh sắc và âm nhạc","Пейзажи и музыка","Paisagens e melodias","Schauplätze und Musik","Paysages et mélodies","Paisajes y melodías","Paesaggi e melodie"],
+  "navMonster": ["몬스터","Monsters","怪物","モンスター","怪物","Quái vật","Монстры","Monstros","Monster","Monstres","Monstruos","Mostri"],
+  "navItems": ["아이템","Items","道具","アイテム","道具","Vật phẩm","Предметы","Itens","Ausrüstung","Objets","Objetos","Oggetti"],
+  "foes": ["밤길을 뒤덮는 귀신들","Ghosts on the night road","夜路上的鬼怪","夜道を埋める鬼たち","佔據夜路的鬼怪","Ma quỷ trên đường đêm","Призраки ночных дорог","Fantasmas na estrada","Geister der Nacht","Les spectres de la nuit","Fantasmas del camino","Spiriti della notte"],
+  "foeLead": ["어둠 속에서 다가오는 여덟 귀신의 습성과 약점을 살펴보세요.","Meet the eight foes that haunt the road. Each has a trick and a weakness.","八种鬼怪趁夜来袭，摸清它们的招数和弱点吧。","闇に紛れて現れる8種類の鬼たち。その習性と弱点を探りましょう。","八種鬼怪乘夜來襲，找出牠們的招式與弱點。","Tìm hiểu mánh khóe và điểm yếu của tám kẻ địch.","Узнайте повадки и слабости восьми ночных врагов.","Descubra os truques e as fraquezas dos oito inimigos.","Lerne die Tricks und Schwächen der acht Gegner kennen.","Découvrez les ruses et les faiblesses des huit adversaires.","Descubre las tretas y debilidades de los ocho enemigos.","Scopri trucchi e punti deboli degli otto nemici."],
+  "arms": ["기본 무예 저항","Base Arms resistance","基础武艺抗性","基本武芸耐性","基礎武藝抗性","Kháng Võ cơ bản","Защита от оружия","Resistência a armas","Waffenresistenz","Résistance aux armes","Resistencia a armas","Resistenza alle armi"],
+  "arts": ["기본 도술 저항","Base Arts resistance","基础道术抗性","基本道術耐性","基礎道術抗性","Kháng Phép cơ bản","Защита от магии","Resistência à magia","Magieresistenz","Résistance à la magie","Resistencia a magia","Resistenza alla magia"],
+  "gear": ["수호령의 장비","Gear for your guardians","守护灵的装备","守護霊の装備","守護靈的裝備","Trang bị hộ vệ","Снаряжение стражей","Equipamento dos guardiões","Ausrüstung der Wächter","Équipement des gardiens","Equipo de los guardianes","Equipaggiamento dei guardiani"],
+  "gearLead": ["수호령 하나에 장비 두 개를 착용할 수 있습니다. 가방 속 0강 장비를 둘씩 조합해 전설 장비를 완성해 보세요.","Each guardian can wear two items. Combine pairs of unenhanced items in your bag to craft legendary gear.","每位守护灵可穿戴两件装备。将背包中未强化的装备两两合成，打造传说装备。","守護霊は装備を2つまで身に着けられます。袋の中の未強化の装備を2つずつ合成し、伝説の装備を作りましょう。","每位守護靈可裝備兩件道具。將背包中未強化的裝備兩兩合成，打造傳說裝備。","Mỗi hộ vệ mang hai món. Ghép từng cặp trang bị chưa nâng cấp trong túi để tạo đồ huyền thoại.","Страж может носить два предмета. Объединяйте неулучшенные предметы в сумке попарно, чтобы создать легендарное снаряжение.","Cada guardião usa dois itens. Combine pares de itens sem melhorias na bolsa para criar equipamento lendário.","Jeder Wächter trägt zwei Gegenstände. Kombiniere je zwei unverstärkte Stücke aus dem Beutel zu legendärer Ausrüstung.","Chaque gardien porte deux objets. Combinez deux objets non améliorés du sac pour progresser vers un équipement légendaire.","Cada guardián lleva dos objetos. Combina por parejas los objetos sin mejorar de la bolsa para forjar equipo legendario.","Ogni guardiano porta due oggetti. Combina a coppie gli oggetti non potenziati nella borsa per creare equipaggiamento leggendario."],
+  "break": ["공격 유형이 맞으면 직접 타격으로 2초간 적의 해당 저항을 {n}%p 낮춥니다.","With a matching attack type, direct hits reduce that resistance by {n} percentage points for 2 seconds.","攻击类型匹配时，直接命中可使敌人对应抗性降低{n}个百分点，持续2秒。","攻撃タイプが合うと、直接攻撃で敵の該当耐性を2秒間、{n}ポイント下げます。","類型相符時，直接命中使對應抗性降低{n}個百分點，持續2秒。","Đúng loại, đòn đánh trực tiếp giảm {n} điểm phần trăm kháng tương ứng trong 2 giây.","Если тип совпадает, прямой удар на 2 с снижает эту защиту на {n} п. п.","Com o tipo certo, golpes diretos reduzem a resistência em {n} pontos percentuais por 2 s.","Bei passendem Typ senken direkte Treffer die Resistenz für 2 s um {n} Prozentpunkte.","Si le type correspond, les coups directs réduisent cette résistance de {n} points pendant 2 s.","Si el tipo coincide, los golpes directos reducen esa resistencia en {n} puntos porcentuales durante 2 s.","Se il tipo coincide, i colpi diretti riducono la resistenza di {n} punti percentuali per 2 s."],
+  "needs": ["조합 재료","Ingredients","合成材料","合成素材","合成材料","Nguyên liệu","Материалы","Materiais","Zutaten","Matériaux","Materiales","Materiali"],
+  "makes": ["조합 결과","Crafts into","可合成","合成先","可合成","Ghép thành","Результат","Resultado","Ergebnis","Résultat","Resultado","Risultato"],
+  "upgrade": ["강화","Enhancement","强化","強化","強化","Nâng cấp","Улучшение","Melhoria","Verstärkung","Amélioration","Mejora","Potenziamento"],
+  "pendantHint": ["수호석과 장비 파편으로 최대 +5까지 강화할 수 있습니다.","Spend Wardstones and Gear Shards to enhance this item up to +5.","消耗守护石和装备碎片，最高可强化至+5。","守護石と装備の欠片で最大+5まで強化できます。","消耗守護石與裝備碎片，最高可強化至+5。","Dùng đá hộ mệnh và mảnh trang bị để nâng đến +5.","Камни и осколки позволяют улучшить предмет до +5.","Use pedras e fragmentos para melhorar até +5.","Mit Steinen und Splittern bis +5 verstärken.","Utilisez pierres et éclats pour atteindre +5.","Usa piedras y fragmentos para mejorar hasta +5.","Usa pietre e frammenti per arrivare a +5."],
+  "stage1": ["1~10회","Waves 1–10","第1至10波","第1〜10ウェーブ","第1至10波","Đợt 1–10","Волны 1–10","Ondas 1–10","Wellen 1–10","Vagues 1–10","Oleadas 1–10","Ondate 1–10"],
+  "stage2": ["11~20회","Waves 11–20","第11至20波","第11〜20ウェーブ","第11至20波","Đợt 11–20","Волны 11–20","Ondas 11–20","Wellen 11–20","Vagues 11–20","Oleadas 11–20","Ondate 11–20"],
+  "stage3": ["무한 체험 21~30회","Endless · 21–30","无尽体验 · 第21至30波","無限体験 · 第21〜30ウェーブ","無盡體驗 · 第21至30波","Vô tận · 21–30","Без конца · 21–30","Infinito · 21–30","Endlos · 21–30","Infini · 21–30","Infinito · 21–30","Infinito · 21–30"],
+  "sceneLead": ["구간마다 세 전장 중 한 곳이 펼쳐집니다. 아홉 전장의 길과 저마다 다른 우리 악기의 선율을 만나 보세요.","Each leg takes you to one of three battlefields. Explore all nine paths and listen to their Korean melodies.","每个阶段会随机进入三个战场之一。探访九处战场，聆听各自的韩国传统乐器旋律。","区間ごとに3つの戦場のうち1つが選ばれます。9つの道と、それぞれに響く韓国の伝統楽器の音色をお楽しみください。","每個階段會進入三個戰場之一。走訪九處戰場，聆聽各自的韓國傳統樂器旋律。","Mỗi chặng có ba chiến trường để chọn ngẫu nhiên. Khám phá chín con đường và giai điệu nhạc cụ Hàn Quốc.","На каждом этапе выпадает одна из трёх карт. Изучите все девять дорог и послушайте их корейские мелодии.","Cada etapa sorteia um de três cenários. Conheça os nove caminhos e ouça suas melodias coreanas.","Pro Abschnitt wird einer von drei Schauplätzen ausgelost. Erkunde alle neun Wege und höre ihre koreanischen Melodien.","Chaque étape propose un terrain parmi trois. Explorez les neuf chemins au son des instruments coréens.","En cada tramo te espera uno de tres escenarios. Explora los nueve caminos y escucha sus melodías coreanas.","Ogni tappa sorteggia uno dei tre scenari. Esplora tutti e nove i sentieri e ascolta le loro melodie coreane."],
+  "menu": ["메뉴","Menu","菜单","メニュー","選單","Menu","Меню","Menu","Menü","Menu","Menú","Menu"],
+  "language": ["언어","Language","语言","言語","語言","Ngôn ngữ","Язык","Idioma","Sprache","Langue","Idioma","Lingua"],
+  "musicOn": ["배경음악 켜기","Play music","播放音乐","音楽を再生","播放音樂","Phát nhạc","Включить музыку","Tocar música","Musik starten","Écouter","Reproducir música","Avvia musica"],
+  "musicOff": ["음악 정지","Stop music","停止音乐","音楽を停止","停止音樂","Dừng nhạc","Выключить музыку","Parar música","Musik stoppen","Arrêter la musique","Parar música","Ferma musica"],
+  "audioError": ["음악을 재생할 수 없습니다.","Could not play the music.","音乐无法播放。","音楽を再生できません。","無法播放音樂。","Không thể phát nhạc.","Не удалось включить музыку.","Não foi possível tocar a música.","Musik nicht verfügbar.","Lecture impossible.","No se pudo reproducir la música.","Riproduzione non riuscita."],
+  "prev": ["이전 전장","Previous field","上个战场","前の戦場","上個戰場","Trước","Предыдущая карта","Cenário anterior","Vorherige Karte","Terrain précédent","Escenario anterior","Scenario precedente"],
+  "next": ["다음 전장","Next field","下个战场","次の戦場","下個戰場","Tiếp","Следующая карта","Próximo cenário","Nächste Karte","Terrain suivant","Escenario siguiente","Scenario successivo"],
+  "zoom": ["크게 보기","Enlarge image","查看大图","拡大する","放大圖片","Phóng to","Увеличить","Ampliar","Vergrößern","Agrandir","Ampliar","Ingrandisci"],
+  "close": ["닫기","Close","关闭","閉じる","關閉","Đóng","Закрыть","Fechar","Zu","Fermer","Cerrar","Chiudi"],
+  "top": ["맨 위로","Back to top","回到顶部","ページ上部へ","回到頂端","Lên đầu","Наверх","Voltar ao topo","Nach oben","Haut de page","Volver arriba","Torna su"],
+  "dist": ["사거리","Range","射程","射程","射程","Tầm","Радиус","Alcance","Reichweite","Portée","Alcance","Portata"],
+  "unit": ["칸"," tiles","格","マス","格"," ô"," кл."," casas"," Felder"," cases"," casillas"," caselle"],
+  "f0": ["소환의 운과 선택","Draw and choose","随机召唤，自由选择","運と選択の召喚","隨機召喚，自由選擇","Triệu hồi và lựa chọn","Призыв и выбор","Invoque e escolha","Rufen und wählen","Invoquez et choisissez","Invoca y elige","Evoca e scegli"],
+  "d0": ["어떤 수호령이 찾아올지는 운에 달렸습니다. 다섯 번째 소환은 직접 고를 차례입니다. 함께 싸우면 강해지는 동료를 골라 보세요.","Each summon is a surprise. Every fifth time, choose exactly who joins your team to complete a synergy.","每次召唤都有惊喜。每逢第五次，你可以亲自挑选守护灵，补齐羁绊。","誰が来るかは運次第。5回に1回は好きな守護霊を選んで、足りない相性効果を補えます。","每次召喚都是驚喜。每逢第五次，可親自挑選守護靈來湊齊羈絆。","Bốn lần gọi ngẫu nhiên, lần thứ năm tự chọn hộ vệ để hoàn thành liên kết.","Первые четыре стража случайны. Каждого пятого выбираете вы, чтобы усилить связи в отряде.","Os quatro primeiros guardiões vêm por sorteio. Escolha o quinto para completar uma sinergia.","Viermal entscheidet der Zufall. Beim fünften Ruf wählst du selbst, wer den Bund vervollständigt.","Après quatre appels aléatoires, choisissez le cinquième gardien pour compléter une synergie.","Tras cuatro invocaciones al azar, elige al quinto guardián para completar una sinergia.","Dopo quattro evocazioni casuali scegli il quinto guardiano per completare una sinergia."],
+  "f1": ["별을 올리고 장비를 맞추세요","Merge and equip","升星合成，搭配装备","星を重ねて装備を選ぶ","升星合成，搭配裝備","Tăng sao và trang bị","Звёзды и снаряжение","Combine e equipe","Aufstieg und Ausrüstung","Fusion et équipement","Fusión y equipo","Fusione ed equipaggiamento"],
+  "d1": ["같은 별 등급의 동일한 수호령 셋을 모으면 승급할 수 있습니다. 서로 다른 수호령으로 상위 신수를 만들고, 무예와 도술에 맞는 장비로 적의 저항을 낮추세요.","Merge three copies of the same star level, or combine different guardians into a stronger one. Match gear to Arms or Arts attacks to lower enemy resistance.","集齐三个同名同星的守护灵即可升星，也可以将不同的守护灵合成更强的神兽。与武艺或道术匹配的装备能削弱敌人的抗性。","同じ星の同じ守護霊を3体集めて昇格させたり、異なる守護霊を合成したりできます。武芸と道術に合う装備で敵の耐性を下げましょう。","集齊三名同星同名守護靈即可升星。不同守護靈可合成神獸。搭配武藝或道術裝備可削弱敵人的抗性。","Ghép ba hộ vệ giống nhau cùng số sao để tăng sao. Kết hợp các loài khác nhau và dùng đồ hợp Võ hoặc Phép để giảm kháng.","Объедините трёх одинаковых стражей с равным числом звёзд. Из разных стражей создавайте новых. Подходящие предметы снижают защиту врага.","Junte três guardiões iguais com o mesmo número de estrelas ou combine espécies diferentes. Equipar o tipo certo reduz a resistência inimiga.","Vereine drei gleiche Wächter mit derselben Sternzahl oder kombiniere verschiedene Arten. Passende Ausrüstung senkt gegnerische Resistenzen.","Fusionnez trois gardiens identiques de même rang ou combinez différentes espèces. Un objet du bon type réduit la résistance ennemie.","Une tres guardianes iguales con las mismas estrellas o combina especies distintas. El equipo afín baja la resistencia enemiga.","Unisci tre guardiani identici con le stesse stelle o combina specie diverse. L’equipaggiamento adatto riduce le resistenze nemiche."],
+  "f2": ["열 번의 방어, 새로운 전장","A new map every ten waves","每十波更换战场","10ウェーブごとに次の戦場へ","每十波更換戰場","Đổi bản đồ sau mười đợt","Новая карта каждые 10 волн","Novo mapa a cada 10 ondas","Alle 10 Wellen eine neue Karte","Nouveau terrain toutes les 10 vagues","Nuevo mapa cada 10 oleadas","Nuova mappa ogni 10 ondate"],
+  "d2": ["열 번째 웨이브마다 보스가 길을 나섭니다. 다음 전장에 들어서면 달라진 길과 지형 효과를 살펴보고, 전투가 시작되기 전에 수호령을 다시 배치하세요.","A boss leads every tenth wave. On the next map, read the new route and its terrain effects, then reposition your guardians for free before the fight.","每十波都有首领来袭。转入下一处战场后，先观察路线与地形效果，再于开战前免费调整守护灵的位置。","10ウェーブごとにボスが登場。次の戦場に進んだら新しい道と地形効果を確かめ、開戦前に守護霊を無料で配置し直しましょう。","每十波會有首領來襲。轉入新戰場後，觀察路線及地形效果，再於開戰前重新部署守護靈。","Trùm xuất hiện mỗi mười đợt. Xem địa hình và bố trí lại hộ vệ khi chuyển bản đồ.","Каждую десятую волну приходит босс. На новой карте изучите путь и расставьте стражей заново.","Um chefe aparece a cada dez ondas. Estude o próximo terreno e reposicione seus guardiões antes do combate.","In jeder zehnten Welle erscheint ein Boss. Prüfe danach Weg und Gelände und stelle die Wächter neu auf.","Un boss arrive toutes les dix vagues. Étudiez le nouveau terrain et replacez vos gardiens avant le combat.","Cada diez oleadas llega un jefe. Estudia la nueva ruta y recoloca a tus guardianes antes de luchar.","Ogni dieci ondate arriva un boss. Studia il terreno e riposiziona i guardiani prima della battaglia."],
+  "q0": ["언제 어디에서 플레이할 수 있나요?","Where and when can I play?","游戏何时推出？支持哪些平台？","いつ、どこで遊べますか？","何時可以玩？支援哪些平台？","Khi nào và trên nền tảng nào?","Когда и где выйдет игра?","Quando e onde posso jogar?","Wann und wo erscheint das Spiel?","Quand et où pourrai-je jouer ?","¿Cuándo y dónde podré jugar?","Quando e dove potrò giocare?"],
+  "a0": ["Windows PC용으로 개발 중이며 Steam에서 출시할 예정입니다. 데모 공개일과 정식 출시일은 아직 정해지지 않았습니다.","Jangseung Guardians is in development for Windows PC on Steam. Dates for the public demo and full release have not been announced.","游戏正在为 Windows PC 开发，计划在 Steam 发布。试玩版和正式版的发布日期尚未确定。","Windows PC向けに開発中で、Steamで発売予定です。体験版の公開日と正式発売日は未定です。","預計在 Steam 推出 Windows PC 版。試玩版與正式版日期尚未確定。","Game sẽ có trên Steam cho Windows PC. Chưa ấn định ngày ra mắt bản chơi thử hay bản chính thức.","Игра выйдет в Steam для Windows. Даты выхода демоверсии и полной игры пока не определены.","O jogo chegará ao Steam para Windows. As datas da demo e do lançamento ainda não foram definidas.","Das Spiel erscheint auf Steam für Windows. Termine für Demo und Vollversion stehen noch nicht fest.","Le jeu sortira sur Steam pour Windows. Les dates de la démo et de la sortie restent à définir.","El juego llegará a Steam para Windows. La demo y la versión completa aún no tienen fecha.","Il gioco arriverà su Steam per Windows. Non sono ancora state fissate date per la demo o la versione completa."],
+  "q1": ["데모에는 어떤 콘텐츠가 있나요?","What’s in the demo?","试玩版包含哪些内容？","体験版では何が遊べますか？","試玩版可玩哪些內容？","Bản thử có gì?","Что есть в демоверсии?","O que há na demo?","Was bietet die Demo?","Que propose la démo ?","¿Qué incluye la demo?","Cosa offre la demo?"],
+  "a1": ["첫 전투 연습으로 시작해 수습 방어 20웨이브에 도전할 수 있습니다. 완주하면 같은 편성으로 30웨이브까지 무한 모드를 체험합니다. 주간 도전과 보스 연전, 한정 보급도 준비되어 있습니다.","Learn the basics in a guided battle, then defend for 20 waves. Keep your team for an Endless preview up to wave 30, or try weekly challenges, Boss Rush and Limited Supplies.","通过首战练习熟悉操作，再挑战20波见习防守。通关后可沿用阵容体验无尽模式至第30波。还有每周挑战、首领连战和限量补给。","初陣の練習を終えたら、見習い防衛の20ウェーブに挑戦。クリアした編成で30ウェーブまで無限モードを体験できます。週間挑戦、ボス連戦、限定補給もあります。","教學後挑戰20波防守，通關可體驗無盡模式至第30波。另有每週挑戰、首領連戰與限量補給。","Sau hướng dẫn có 20 đợt phòng thủ và thử chế độ Vô tận tới đợt 30. Còn có thử thách tuần, liên đấu trùm và tiếp tế hạn chế.","Обучение, 20 волн обороны и пробный бесконечный режим до 30-й волны. Есть еженедельные испытания, череда боссов и ограниченные припасы.","Treino, 20 ondas e uma amostra do modo infinito até a onda 30. Há desafios semanais, chefes em sequência e suprimentos limitados.","Tutorial, 20 Wellen und eine Endlos-Probe bis Welle 30. Dazu kommen Wochenaufgaben, Boss-Serie und begrenzter Nachschub.","Tutoriel, 20 vagues puis aperçu du mode infini jusqu’à la vague 30. Défis hebdomadaires, boss en série et ravitaillement limité sont aussi proposés.","Tutorial, 20 oleadas y una prueba del modo infinito hasta la oleada 30. Hay retos semanales, jefes seguidos y suministros limitados.","Tutorial, 20 ondate e un assaggio della modalità infinita fino all’ondata 30. Ci sono sfide settimanali, boss in serie e rifornimenti limitati."],
+  "q2": ["친구와 함께 할 수 있나요?","Can I play with a friend?","能和朋友一起玩吗？","友達と一緒に遊べますか？","可以和朋友一起玩嗎？","Có thể chơi cùng bạn bè không?","Можно играть с другом?","Posso jogar com amigos?","Gibt es einen Koop-Modus?","Puis-je jouer à deux ?","¿Puedo jugar con otra persona?","Si può giocare in due?"],
+  "a2": ["혼자서는 오프라인으로 플레이할 수 있습니다. 데모의 2인 협동은 같은 로컬 네트워크의 PC 두 대를 사용합니다. 수호대장은 편성과 장비를, 진법사는 수호진의 위치와 기술을 맡습니다.","Play solo offline or join a friend on two PCs on the same local network. In the demo, the captain manages the team and gear while the strategist positions wards and casts spells.","可以离线单人游玩。试玩版支持同一局域网内两台电脑进行双人合作。队长负责阵容和装备，阵法师负责布阵和施法。","ソロはオフラインで遊べます。体験版の2人協力では同じLAN上のPCを2台使い、隊長が編成と装備を、陣法師が陣の配置と技を担当します。","可離線單人遊玩，也可用同一區域網路上的兩台電腦合作。隊長管理陣容與裝備，陣法師布陣施法。","Chơi đơn ngoại tuyến hoặc chơi đôi trên hai PC cùng mạng LAN. Đội trưởng quản lý đội và trang bị, quân sư bố trí trận pháp và dùng phép.","Играйте в одиночку без сети или вдвоём на двух ПК в одной локальной сети. Командир отвечает за отряд и снаряжение, стратег ставит печати и колдует.","Jogue offline ou em dupla com dois PCs na mesma rede local. O capitão cuida do grupo e dos itens, e o estrategista posiciona proteções e usa magia.","Spiele offline allein oder zu zweit mit zwei PCs im selben LAN. Der Hauptmann verwaltet Truppe und Ausrüstung, der Stratege setzt Schutzzeichen und Zauber ein.","Jouez seul hors ligne ou à deux sur deux PC en réseau local. Le capitaine gère l’équipe et les objets, le stratège place les sceaux et lance des sorts.","Juega sin conexión o en dos PC en la misma red local. El capitán gestiona el grupo y el equipo, mientras el estratega coloca sellos y lanza hechizos.","Gioca offline o su due PC nella stessa rete locale. Il capitano gestisce squadra e oggetti, lo stratega piazza sigilli e lancia incantesimi."],
+  "q3": ["어떤 언어를 지원하나요?","Which languages are supported?","支持哪些语言？","対応言語は何ですか？","支援哪些語言？","Hỗ trợ ngôn ngữ nào?","Какие языки доступны?","Quais idiomas estão disponíveis?","Welche Sprachen gibt es?","Quelles langues sont disponibles ?","¿Qué idiomas hay disponibles?","Quali lingue sono disponibili?"],
+  "a3": ["소개 페이지는 12개 언어를 제공합니다. 현재 데모는 한국어, 영어, 중국어 간체, 일본어를 지원합니다. 나머지 8개 언어의 화면과 영상은 번역 미리보기입니다. 데모에서 F2로 언어를 변경하세요.","The site has 12 language options. The demo supports Korean, English, Simplified Chinese and Japanese. Screenshots and videos in the other eight languages preview translations. Press F2 in the demo to change language.","官网提供12种语言。当前试玩版支持韩语、英语、简体中文和日语，其他八种语言的画面与视频为翻译预览。在试玩版中按 F2 切换语言。","このサイトは12言語に対応しています。現在の体験版は韓国語、英語、簡体字中国語、日本語で遊べます。ほかの8言語の画面と動画は翻訳プレビューです。体験版ではF2で言語を変更できます。","本頁提供12種語言版本。試玩版目前支援韓文、英文、簡體中文和日文。其他語言的遊戲畫面為翻譯預覽。","Trang này có 12 ngôn ngữ. Bản thử hiện hỗ trợ tiếng Hàn, Anh, Trung giản thể và Nhật. Các ngôn ngữ khác là bản xem trước.","На сайте 12 языков. В демоверсии доступны корейский, английский, упрощённый китайский и японский. Остальные переводы показаны для ознакомления.","O site tem 12 idiomas. A demo oferece coreano, inglês, chinês simplificado e japonês. Os demais idiomas exibem prévias da tradução.","Die Website bietet 12 Sprachen. Die Demo unterstützt Koreanisch, Englisch, vereinfachtes Chinesisch und Japanisch. Die übrigen Übersetzungen sind Vorschauen.","Le site propose 12 langues. La démo est disponible en coréen, anglais, chinois simplifié et japonais. Les autres traductions sont présentées en avant-première.","La web ofrece 12 idiomas. La demo admite coreano, inglés, chino simplificado y japonés. Las demás traducciones son preliminares.","Il sito è disponibile in 12 lingue. La demo offre coreano, inglese, cinese semplificato e giapponese. Le altre traduzioni sono anteprime."],
+  "stamp": ["수\n호","Ward","守\n護","守\n護","守\n護","Hộ","Щит","Guarda","Schutz","Garde","Guardia","Guardia"],
+  "title": ["장승수호대","Jangseung Guardians","长栍守护队","チャンスン守護隊","長栍守護隊","Jangseung Guardians","Jangseung Guardians","Jangseung Guardians","Jangseung Guardians","Jangseung Guardians","Jangseung Guardians","Jangseung Guardians"],
+  "preview": ["번역 미리보기","Translation preview","翻译预览","翻訳プレビュー","介面翻譯預覽","Bản dịch giao diện thử nghiệm","Предварительный перевод интерфейса","Prévia da tradução da interface","Vorschau der Übersetzung","Aperçu de la traduction","Traducción preliminar de la interfaz","Anteprima della traduzione"]
 };
 const spirits = [
- {
+{
   "art": "dragon",
-  "name": [
-   "청룡",
-   "Azure Dragon",
-   "青龙",
-   "青龍"
-  ],
-  "school": [
-   "도술",
-   "Arts",
-   "道术",
-   "道術"
-  ],
+  "name": ["청룡","Azure Dragon","青龙","青龍","青龍","Thanh Long","Лазурный дракон","Dragão Azul","Blauer Drache","Dragon azur","Dragón azul","Drago azzurro"],
+  "school": ["도술","Arts","道术","道術","道術","Phép","Магия","Magia","Magie","Magie","Magia","Magia"],
   "range": 3.4,
-  "story": [
-   "푸른 물결이 목표를 넘어 주변의 적 둘까지 덮칩니다. 귀신들이 한데 모이는 굽이에서 힘을 발휘합니다.",
-   "A blue wave surges past its target to strike two more foes. Place the dragon at a bend where ghosts gather.",
-   "青色波浪越过目标，波及周围两个敌人。在鬼群聚集的弯道上大显身手。",
-   "青い波が標的の周りの敵2体も襲います。鬼が集まる曲がり角で真価を発揮します。"
-  ]
- },
- {
+  "story": ["푸른 물결이 목표를 넘어 주변의 적 둘까지 덮칩니다. 귀신들이 한데 모이는 굽이에서 힘을 발휘합니다.","A blue wave surges past its target to strike two more foes. Place the dragon at a bend where ghosts gather.","青色波浪越过目标，波及周围两个敌人。在鬼群聚集的弯道上大显身手。","青い波が標的の周りの敵2体も襲います。鬼が集まる曲がり角で真価を発揮します。","水波穿過目標，再擊中兩名敵人。適合守在彎道。","Sóng xuyên mục tiêu, đánh thêm hai địch. Đặt ở khúc cua.","Волна бьёт ещё двух врагов за целью. Поставьте дракона у поворота.","A onda atinge mais dois inimigos atrás do alvo. Posicione o dragão na curva.","Die Welle trifft zwei weitere Gegner hinter dem Ziel. Ideal für Kurven.","La vague frappe deux autres ennemis derrière la cible. Placez le dragon dans un virage.","La ola alcanza a dos enemigos más tras el objetivo. Coloca al dragón en una curva.","L’onda colpisce altri due nemici dietro il bersaglio. Posiziona il drago in curva."]
+},
+{
   "art": "tiger",
-  "name": [
-   "백호",
-   "White Tiger",
-   "白虎",
-   "白虎"
-  ],
-  "school": [
-   "무예",
-   "Arms",
-   "武艺",
-   "武芸"
-  ],
+  "name": ["백호","White Tiger","白虎","白虎","白虎","Bạch Hổ","Белый тигр","Tigre Branco","Weißer Tiger","Tigre blanc","Tigre blanco","Tigre bianca"],
+  "school": ["무예","Arms","武艺","武芸","武藝","Võ","Бой","Armas","Waffen","Armes","Armas","Armi"],
   "range": 2.5,
-  "story": [
-   "한 번 물면 놓지 않는 산의 맹수입니다. 같은 적을 연달아 할퀴면 피해가 15% 늘어납니다.",
-   "A relentless hunter. Consecutive strikes on the same foe deal 15% more damage.",
-   "紧咬猎物不放的猛兽。连续攻击同一敌人时，伤害提高15%。",
-   "一度狙った獲物は逃しません。同じ敵への連続攻撃はダメージが15%上がります。"
-  ]
- },
- {
+  "story": ["한 번 물면 놓지 않는 산의 맹수입니다. 같은 적을 연달아 할퀴면 피해가 15% 늘어납니다.","A relentless hunter. Consecutive strikes on the same foe deal 15% more damage.","紧咬猎物不放的猛兽。连续攻击同一敌人时，伤害提高15%。","一度狙った獲物は逃しません。同じ敵への連続攻撃はダメージが15%上がります。","連續攻擊同一目標，傷害增加15%。","Đánh liên tiếp cùng mục tiêu tăng 15% sát thương.","Повторные удары по одной цели наносят на 15% больше урона.","Golpes seguidos no mesmo alvo causam 15% mais dano.","Folgetreffer auf dasselbe Ziel verursachen 15% mehr Schaden.","Les coups successifs sur la même cible infligent 15% de dégâts en plus.","Los golpes seguidos al mismo objetivo infligen un 15% más de daño.","I colpi consecutivi sullo stesso bersaglio infliggono il 15% di danni in più."]
+},
+{
   "art": "turtle",
-  "name": [
-   "현무",
-   "Black Tortoise",
-   "玄武",
-   "玄武"
-  ],
-  "school": [
-   "도술",
-   "Arts",
-   "道术",
-   "道術"
-  ],
+  "name": ["현무","Black Tortoise","玄武","玄武","玄武","Huyền Vũ","Чёрная черепаха","Tartaruga Negra","Schwarze Schildkröte","Tortue noire","Tortuga negra","Tartaruga nera"],
+  "school": ["도술","Arts","道术","道術","道術","Phép","Магия","Magia","Magie","Magie","Magia","Magia"],
   "range": 2.7,
-  "story": [
-   "물살로 적의 발을 묶습니다. 1.5초 동안 이동 속도를 16% 낮춰 다른 수호령이 공격할 시간을 벌어줍니다.",
-   "A strong current slows enemies by 16% for 1.5 seconds, buying time for the other guardians to strike.",
-   "以水流牵制敌人，在1.5秒内使其减速16%，为其他守护灵争取攻击时间。",
-   "水流で敵の移動速度を1.5秒間16%下げ、仲間が攻撃する時間を稼ぎます。"
-  ]
- },
- {
+  "story": ["물살로 적의 발을 묶습니다. 1.5초 동안 이동 속도를 16% 낮춰 다른 수호령이 공격할 시간을 벌어줍니다.","A strong current slows enemies by 16% for 1.5 seconds, buying time for the other guardians to strike.","以水流牵制敌人，在1.5秒内使其减速16%，为其他守护灵争取攻击时间。","水流で敵の移動速度を1.5秒間16%下げ、仲間が攻撃する時間を稼ぎます。","激流使敵人減速16%，持續1.5秒。","Dòng nước làm chậm địch 16% trong 1,5 giây.","Поток замедляет врагов на 16% на 1,5 с.","A correnteza desacelera inimigos em 16% por 1,5 s.","Die Strömung bremst Gegner 1,5 s lang um 16%.","Le courant ralentit les ennemis de 16% pendant 1,5 s.","La corriente ralentiza a los enemigos un 16% durante 1,5 s.","La corrente rallenta i nemici del 16% per 1,5 s."]
+},
+{
   "art": "bird",
-  "name": [
-   "주작",
-   "Vermilion Bird",
-   "朱雀",
-   "朱雀"
-  ],
-  "school": [
-   "도술",
-   "Arts",
-   "道术",
-   "道術"
-  ],
+  "name": ["주작","Vermilion Bird","朱雀","朱雀","朱雀","Chu Tước","Алая птица","Ave Vermelha","Roter Vogel","Oiseau vermillon","Ave bermellón","Uccello vermiglio"],
+  "school": ["도술","Arts","道术","道術","道術","Phép","Магия","Magia","Magie","Magie","Magia","Magia"],
   "range": 3.2,
-  "story": [
-   "세 번째 공격마다 불깃이 흩날립니다. 목표 주변의 적 셋에게 공격 피해의 80%를 각각 가합니다.",
-   "Every third attack scatters burning feathers, dealing 80% damage to each of three nearby foes.",
-   "每第三击都会撒下火羽，对目标周围三个敌人各造成80%伤害。",
-   "3回攻撃するたびに炎の羽が舞い、周囲の敵3体にそれぞれ80%のダメージを与えます。"
-  ]
- },
- {
+  "story": ["세 번째 공격마다 불깃이 흩날립니다. 목표 주변의 적 셋에게 공격 피해의 80%를 각각 가합니다.","Every third attack scatters burning feathers, dealing 80% damage to each of three nearby foes.","每第三击都会撒下火羽，对目标周围三个敌人各造成80%伤害。","3回攻撃するたびに炎の羽が舞い、周囲の敵3体にそれぞれ80%のダメージを与えます。","每第三擊灑下火羽，對附近三名敵人各造成80%傷害。","Mỗi đòn thứ ba tung lông lửa, gây 80% sát thương cho từng địch trong ba địch gần đó.","Каждый третий удар наносит по 80% урона трём врагам рядом.","A cada três ataques, penas de fogo causam 80% de dano a cada um de três inimigos próximos.","Jeder dritte Angriff trifft drei Gegner in der Nähe mit je 80% Schaden.","À chaque troisième attaque, les plumes infligent 80% de dégâts à chacun des trois ennemis proches.","Cada tercer ataque inflige un 80% de daño a cada uno de tres enemigos cercanos.","Ogni terzo attacco infligge l’80% di danni a ciascuno di tre nemici vicini."]
+},
+{
   "art": "haechi",
-  "name": [
-   "해치",
-   "Haechi",
-   "獬豸",
-   "ヘチ"
-  ],
-  "school": [
-   "무예",
-   "Arms",
-   "武艺",
-   "武芸"
-  ],
+  "name": ["해치","Haechi","獬豸","ヘチ","獬豸","Haechi","Хэчхи","Haechi","Haechi","Haechi","Haechi","Haechi"],
+  "school": ["무예","Arms","武艺","武芸","武藝","Võ","Бой","Armas","Waffen","Armes","Armas","Armi"],
   "range": 3,
-  "story": [
-   "세 번째 발구름마다 적에게 표식을 남깁니다. 3초간 이어지는 표식에 맞춰 동료의 공격을 집중하세요.",
-   "Every third stomp marks its target for three seconds. Focus your allies’ attacks on the mark.",
-   "每第三次踏地会给敌人留下持续3秒的标记。让同伴瞄准标记集火吧。",
-   "3回に1回、踏みつけた敵に3秒間の印を残します。印を目がけて攻撃を集中させましょう。"
-  ]
- },
- {
+  "story": ["세 번째 발구름마다 적에게 표식을 남깁니다. 3초간 이어지는 표식에 맞춰 동료의 공격을 집중하세요.","Every third stomp marks its target for three seconds. Focus your allies’ attacks on the mark.","每第三次踏地会给敌人留下持续3秒的标记。让同伴瞄准标记集火吧。","3回に1回、踏みつけた敵に3秒間の印を残します。印を目がけて攻撃を集中させましょう。","每第三擊標記目標3秒，趁機集火。","Mỗi đòn thứ ba đánh dấu mục tiêu 3 giây. Hãy tập trung tấn công.","Каждый третий удар отмечает цель на 3 с. Сосредоточьте огонь на метке.","A cada três golpes, marca o alvo por 3 s. Concentre o ataque na marca.","Jeder dritte Treffer markiert das Ziel für 3 s. Bündle dort die Angriffe.","Chaque troisième coup marque la cible pendant 3 s. Concentrez vos tirs sur elle.","Cada tercer golpe marca al objetivo durante 3 s. Concentra el fuego en él.","Ogni terzo colpo marca il bersaglio per 3 s. Concentra il fuoco sul marchio."]
+},
+{
   "art": "imugi",
-  "name": [
-   "이무기",
-   "Imugi",
-   "螭龙",
-   "イムギ"
-  ],
-  "school": [
-   "무예",
-   "Arms",
-   "武艺",
-   "武芸"
-  ],
+  "name": ["이무기","Imugi","螭龙","イムギ","螭龍","Imugi","Имуги","Imugi","Imugi","Imugi","Imugi","Imugi"],
+  "school": ["무예","Arms","武艺","武芸","武藝","Võ","Бой","Armas","Waffen","Armes","Armas","Armi"],
   "range": 3.7,
-  "story": [
-   "용이 되려는 이무기는 적을 쓰러뜨리며 힘을 키웁니다. 주 대상을 처치할 때마다 공격력이 2%씩, 다섯 번까지 오릅니다.",
-   "An aspiring dragon that gains 2% attack each time it finishes its primary target, stacking up to five times.",
-   "渴望化龙的螭龙，每次击杀主要目标时攻击力提高2%，最多叠加五次。",
-   "竜を目指すイムギ。主な標的を倒すたびに攻撃力が2%ずつ、最大5回まで上がります。"
-  ]
- },
- {
+  "story": ["용이 되려는 이무기는 적을 쓰러뜨리며 힘을 키웁니다. 주 대상을 처치할 때마다 공격력이 2%씩, 다섯 번까지 오릅니다.","An aspiring dragon that gains 2% attack each time it finishes its primary target, stacking up to five times.","渴望化龙的螭龙，每次击杀主要目标时攻击力提高2%，最多叠加五次。","竜を目指すイムギ。主な標的を倒すたびに攻撃力が2%ずつ、最大5回まで上がります。","擊敗主要目標時攻擊力提升2%，最多疊加五次。","Hạ mục tiêu chính tăng 2% công, cộng dồn tối đa năm lần.","За убийство основной цели получает +2% к атаке, до пяти раз.","Cada alvo principal abatido concede +2% de ataque, até cinco vezes.","Jedes besiegte Hauptziel gewährt +2% Angriff, bis zu fünfmal.","Chaque cible principale vaincue augmente l’attaque de 2%, jusqu’à cinq fois.","Cada blanco principal abatido otorga un 2% de ataque, hasta cinco veces.","Ogni bersaglio principale eliminato aumenta l’attacco del 2%, fino a cinque volte."]
+},
+{
   "art": "dokkaebi",
-  "name": [
-   "도깨비 수호령",
-   "Goblin Guard",
-   "鬼怪守护灵",
-   "トッケビ"
-  ],
-  "school": [
-   "무예",
-   "Arms",
-   "武艺",
-   "武芸"
-  ],
+  "name": ["도깨비 수호령","Goblin Guard","鬼怪守护灵","トッケビ","鬼怪守護靈","Dokkaebi","Токкэби","Dokkaebi","Dokkaebi","Dokkaebi","Dokkaebi","Dokkaebi"],
+  "school": ["무예","Arms","武艺","武芸","武藝","Võ","Бой","Armas","Waffen","Armes","Armas","Armi"],
   "range": 2.3,
-  "story": [
-   "묵직한 방망이를 휘두릅니다. 네 번째 공격마다 주위의 적 셋에게도 60%의 피해를 줍니다.",
-   "A mighty swing of the club deals 60% damage to three nearby foes every fourth hit.",
-   "挥动沉重的木棒，每第四击对周围三个敌人造成60%伤害。",
-   "重いこん棒を振り回し、4回に1回、周囲の敵3体にも60%のダメージを与えます。"
-  ]
- },
- {
+  "story": ["묵직한 방망이를 휘두릅니다. 네 번째 공격마다 주위의 적 셋에게도 60%의 피해를 줍니다.","A mighty swing of the club deals 60% damage to three nearby foes every fourth hit.","挥动沉重的木棒，每第四击对周围三个敌人造成60%伤害。","重いこん棒を振り回し、4回に1回、周囲の敵3体にも60%のダメージを与えます。","每第四擊揮棒，對附近三名敵人各造成60%傷害。","Mỗi đòn thứ tư vung chùy, gây 60% sát thương lên từng địch trong ba địch gần đó.","Каждый четвёртый взмах дубины наносит по 60% урона трём врагам рядом.","A cada quatro golpes, a clava causa 60% de dano a cada um de três inimigos próximos.","Jeder vierte Keulenschlag trifft drei Gegner in der Nähe mit je 60% Schaden.","Chaque quatrième coup de massue inflige 60% de dégâts à chacun des trois ennemis proches.","Cada cuarto golpe de maza inflige un 60% de daño a cada uno de tres enemigos cercanos.","Ogni quarto colpo di clava infligge il 60% di danni a ciascuno di tre nemici vicini."]
+},
+{
   "art": "fox",
-  "name": [
-   "구미호 수호령",
-   "Nine-Tail",
-   "九尾狐守护灵",
-   "九尾の狐"
-  ],
-  "school": [
-   "도술",
-   "Arts",
-   "道术",
-   "道術"
-  ],
+  "name": ["구미호 수호령","Nine-Tail","九尾狐守护灵","九尾の狐","九尾狐守護靈","Cửu Vĩ Hồ","Девятихвостая","Nove Caudas","Neunschwanz","Neuf-Queues","Nueve Colas","Nove Code"],
+  "school": ["도술","Arts","道术","道術","道術","Phép","Магия","Magia","Magie","Magie","Magia","Magia"],
   "range": 3.9,
-  "story": [
-   "긴 사거리로 멀리 있는 귀신을 먼저 노립니다. 꽃잎처럼 피어난 표식은 적에게 1.6초 동안 남습니다.",
-   "The fox can reach distant ghosts, leaving a petal-like mark on its target for 1.6 seconds.",
-   "九尾狐能瞄准远处的鬼魂，在敌人身上留下持续1.6秒的花瓣印记。",
-   "遠くの鬼を狙える長い射程を持ち、敵に花びらのような印を1.6秒間残します。"
-  ]
- },
- {
+  "story": ["긴 사거리로 멀리 있는 귀신을 먼저 노립니다. 꽃잎처럼 피어난 표식은 적에게 1.6초 동안 남습니다.","The fox can reach distant ghosts, leaving a petal-like mark on its target for 1.6 seconds.","九尾狐能瞄准远处的鬼魂，在敌人身上留下持续1.6秒的花瓣印记。","遠くの鬼を狙える長い射程を持ち、敵に花びらのような印を1.6秒間残します。","從遠處攻擊，留下持續1.6秒的花瓣印記。","Đánh từ xa, để lại dấu cánh hoa trong 1,6 giây.","Издалека оставляет на цели метку в виде лепестка на 1,6 с.","Ataca à distância e marca o alvo com uma pétala por 1,6 s.","Markiert das Ziel aus der Ferne für 1,6 s mit einem Blütenblatt.","À distance, marque la cible d’un pétale pendant 1,6 s.","Desde lejos, marca al objetivo con un pétalo durante 1,6 s.","Da lontano segna il bersaglio con un petalo per 1,6 s."]
+},
+{
   "art": "pegasus",
-  "name": [
-   "천마",
-   "Sky Horse",
-   "天马",
-   "天馬"
-  ],
-  "school": [
-   "무예",
-   "Arms",
-   "武艺",
-   "武芸"
-  ],
+  "name": ["천마","Sky Horse","天马","天馬","天馬","Thiên Mã","Небесный конь","Cavalo Celeste","Himmelspferd","Cheval céleste","Caballo celestial","Cavallo celeste"],
+  "school": ["무예","Arms","武艺","武芸","武藝","Võ","Бой","Armas","Waffen","Armes","Armas","Armi"],
   "range": 3.6,
-  "story": [
-   "발 빠른 귀신을 쫓아 구름 위를 달립니다. 빠른 적에게는 발굽의 일격이 15% 더 강해집니다.",
-   "It gallops across the clouds, dealing 15% extra damage to fast enemies.",
-   "踏云追击疾行的鬼魂。对快速敌人造成的伤害提高15%。",
-   "雲の上を駆け、足の速い敵にはひづめの一撃で15%の追加ダメージを与えます。"
-  ]
- },
- {
+  "story": ["발 빠른 귀신을 쫓아 구름 위를 달립니다. 빠른 적에게는 발굽의 일격이 15% 더 강해집니다.","It gallops across the clouds, dealing 15% extra damage to fast enemies.","踏云追击疾行的鬼魂。对快速敌人造成的伤害提高15%。","雲の上を駆け、足の速い敵にはひづめの一撃で15%の追加ダメージを与えます。","騰雲奔馳，對快速敵人額外造成15%傷害。","Phi trên mây, gây thêm 15% sát thương lên địch nhanh.","Скачет по облакам и наносит быстрым врагам на 15% больше урона.","Galopa nas nuvens e causa 15% mais dano a inimigos velozes.","Galoppiert über Wolken und fügt schnellen Gegnern 15% mehr Schaden zu.","Galope sur les nuages et inflige 15% de dégâts en plus aux ennemis rapides.","Galopa sobre las nubes e inflige un 15% más de daño a los enemigos veloces.","Galoppa sulle nuvole e infligge il 15% di danni in più ai nemici veloci."]
+},
+{
   "art": "post",
-  "name": [
-   "장승령",
-   "Totem Spirit",
-   "长栍灵",
-   "道祖柱の霊"
-  ],
-  "school": [
-   "무예",
-   "Arms",
-   "武艺",
-   "武芸"
-  ],
+  "name": ["장승령","Totem Spirit","长栍灵","道祖柱の霊","長栍守護靈","Hồn Jangseung","Дух Чансына","Jangseung","Jangseung-Geist","Esprit du jangseung","Espíritu Jangseung","Spirito Jangseung"],
+  "school": ["무예","Arms","武艺","武芸","武藝","Võ","Бой","Armas","Waffen","Armes","Armas","Armi"],
   "range": 2.6,
-  "story": [
-   "마을 어귀에 뿌리내린 든든한 길목지기입니다. 적을 2.4초 동안 25% 느리게 만들어 걸음을 붙잡습니다.",
-   "A steadfast sentinel at the village gate. It slows enemies by 25% for 2.4 seconds.",
-   "扎根村口的可靠卫士，使敌人减速25%，持续2.4秒。",
-   "村の入口に立つ頼もしい番人。敵の移動速度を2.4秒間25%下げます。"
-  ]
- },
- {
+  "story": ["마을 어귀에 뿌리내린 든든한 길목지기입니다. 적을 2.4초 동안 25% 느리게 만들어 걸음을 붙잡습니다.","A steadfast sentinel at the village gate. It slows enemies by 25% for 2.4 seconds.","扎根村口的可靠卫士，使敌人减速25%，持续2.4秒。","村の入口に立つ頼もしい番人。敵の移動速度を2.4秒間25%下げます。","在村口守望，使敵人減速25%，持續2.4秒。","Giữ cổng làng, làm chậm địch 25% trong 2,4 giây.","Охраняет вход в деревню и замедляет врагов на 25% на 2,4 с.","Protege a entrada e desacelera inimigos em 25% por 2,4 s.","Bewacht den Dorfeingang und bremst Gegner 2,4 s lang um 25%.","Garde l’entrée et ralentit les ennemis de 25% pendant 2,4 s.","Vigila la entrada y ralentiza a los enemigos un 25% durante 2,4 s.","Sorveglia l’ingresso e rallenta i nemici del 25% per 2,4 s."]
+},
+{
   "art": "sotdae",
-  "name": [
-   "솟대령",
-   "Sotdae Spirit",
-   "神杆灵",
-   "ソッテの霊"
-  ],
-  "school": [
-   "도술",
-   "Arts",
-   "道术",
-   "道術"
-  ],
+  "name": ["솟대령","Sotdae Spirit","神杆灵","ソッテの霊","神桿靈","Hồn Sotdae","Дух Соттэ","Sotdae","Sotdae-Geist","Esprit du sotdae","Espíritu Sotdae","Spirito Sotdae"],
+  "school": ["도술","Arts","道术","道術","道術","Phép","Магия","Magia","Magie","Magie","Magia","Magia"],
   "range": 4.4,
-  "story": [
-   "솟대 위의 새가 멀리 내다본 길을 동료에게 알려줍니다. 이웃한 수호령의 사거리가 0.3칸 늘어납니다.",
-   "A bird atop a tall pole watches the road, extending the range of adjacent guardians by 0.3 tiles.",
-   "神杆上的鸟儿眺望远方，使相邻守护灵的射程增加0.3格。",
-   "高い柱の上の鳥が道を見渡し、隣り合う守護霊の射程を0.3マス伸ばします。"
-  ]
- },
- {
+  "story": ["솟대 위의 새가 멀리 내다본 길을 동료에게 알려줍니다. 이웃한 수호령의 사거리가 0.3칸 늘어납니다.","A bird atop a tall pole watches the road, extending the range of adjacent guardians by 0.3 tiles.","神杆上的鸟儿眺望远方，使相邻守护灵的射程增加0.3格。","高い柱の上の鳥が道を見渡し、隣り合う守護霊の射程を0.3マス伸ばします。","桿頂的鳥使相鄰守護靈的射程增加0.3格。","Chim trên cột tăng 0,3 ô tầm đánh cho hộ vệ liền kề.","Птица на шесте увеличивает дальность соседей на 0,3 клетки.","A ave aumenta o alcance dos guardiões adjacentes em 0,3 casa.","Der Vogel auf dem Pfahl erhöht die Reichweite benachbarter Wächter um 0,3 Felder.","L’oiseau accroît la portée des gardiens adjacents de 0,3 case.","El ave aumenta el alcance de los guardianes vecinos en 0,3 casillas.","L’uccello aumenta la portata dei guardiani adiacenti di 0,3 caselle."]
+},
+{
   "art": "toad",
-  "name": [
-   "두꺼비 도령",
-   "Toad Prince",
-   "蟾蜍公子",
-   "ヒキガエル若君"
-  ],
-  "school": [
-   "무예",
-   "Arms",
-   "武艺",
-   "武芸"
-  ],
+  "name": ["두꺼비 도령","Toad Prince","蟾蜍公子","ヒキガエル若君","蟾蜍公子","Cậu Cóc","Принц-жаба","Príncipe Sapo","Krötenprinz","Prince Crapaud","Príncipe Sapo","Principe Rospo"],
+  "school": ["무예","Arms","武艺","武芸","武藝","Võ","Бой","Armas","Waffen","Armes","Armas","Armi"],
   "range": 2.6,
-  "story": [
-   "전장에 배치해 두면 웨이브를 막아낼 때마다 수호석 두 개를 더 챙겨줍니다. 다음 소환을 도와주는 복덩이입니다.",
-   "Keep this lucky toad on the field to earn two extra Wardstones per cleared wave for your next summon.",
-   "让这位福星留在战场上，每守住一波就能多得到两块守护石，用于下次召唤。",
-   "戦場に出しておくと、ウェーブを守るたびに守護石を2個余分にもらえます。次の召喚を助ける福の神です。"
-  ]
- }
+  "story": ["전장에 배치해 두면 웨이브를 막아낼 때마다 수호석 두 개를 더 챙겨줍니다. 다음 소환을 도와주는 복덩이입니다.","Keep this lucky toad on the field to earn two extra Wardstones per cleared wave for your next summon.","让这位福星留在战场上，每守住一波就能多得到两块守护石，用于下次召唤。","戦場に出しておくと、ウェーブを守るたびに守護石を2個余分にもらえます。次の召喚を助ける福の神です。","留在場上時，每守住一波多獲得兩顆守護石。","Khi có mặt trên sân, mỗi đợt thắng nhận thêm hai đá hộ mệnh.","Пока принц на поле, за каждую отбитую волну вы получаете ещё два камня.","Em campo, concede duas pedras extras por onda vencida.","Auf dem Feld gewährt er pro überstandener Welle zwei weitere Steine.","Sur le terrain, il accorde deux pierres de plus par vague repoussée.","En el campo, otorga dos piedras más por oleada superada.","In campo concede due pietre extra per ogni ondata superata."]
+}
 ];
 const monsters = [
-  {"art":"runner","name":["짚신 달음귀","Straw Runner","草鞋疾行鬼","草履の疾走鬼"],"rank":["일반","Common","普通","通常"],"story":["짚신을 신고 튀어나와 첫 2초 동안 15% 더 빠르게 달립니다.","It sprints out in straw sandals, moving 15% faster for the first two seconds.","它脚踏草鞋飞奔而出，登场后前2秒移速提升15%。","草履で飛び出し、最初の2秒間は移動速度が15%上がります。"],"resist":[8,36]},
-  {"art":"echo","name":["논두렁 메아리","Paddy Echo","田埂回声","畦の残響"],"rank":["일반","Common","普通","通常"],"story":["본체의 체력을 30%씩 지닌 메아리 둘이 0.4초 간격으로 뒤따릅니다.","Two echoes follow at 0.4-second intervals, each with 30% of the leader’s HP.","两个回声每隔0.4秒跟随出现，各自拥有本体30%的生命值。","本体のHPの30%を持つ残響が2体、0.4秒間隔で後に続きます。"],"resist":[40,4]},
-  {"art":"shade","name":["초가집 그늘귀","Thatch Shade","茅屋影鬼","茅屋の影鬼"],"rank":["일반","Common","普通","通常"],"story":["그림자 속에 몸을 숨겨 처음 받는 피해를 25% 줄입니다.","It hides in the shadows, taking 25% less damage from the first hit.","它藏身暗影，首次受到的伤害降低25%。","影に身を隠し、最初の一撃で受けるダメージを25%減らします。"],"resist":[4,50]},
-  {"art":"goblin","name":["기왓장 도깨비","Tile Goblin","瓦片鬼怪","瓦のトッケビ"],"rank":["일반","Common","普通","通常"],"story":["머리에 인 기왓장으로 첫 일격의 피해를 35% 줄입니다.","The tile on its head absorbs 35% of the first hit.","它用头顶的瓦片挡下首次攻击35%的伤害。","頭に載せた瓦で最初の一撃のダメージを35%減らします。"],"resist":[50,4]},
-  {"art":"cairn","name":["돌무지 수호귀","Cairn Guard","石堆守护鬼","石塚の守護鬼"],"rank":["정예","Elite","精英","精鋭"],"story":["8초마다 첫 2초 동안 돌갑옷을 굳혀 방어력을 20% 높입니다.","Its stone armor hardens for the first two seconds of every eight, raising defense by 20%.","每8秒的前2秒，石甲硬化，防御提升20%。","8秒周期の最初の2秒間は石の鎧が固まり、防御が20%上がります。"],"resist":[65,10]},
-  {"art":"wraith","name":["서리 물귀","Frost Wraith","霜水鬼","霜の水鬼"],"rank":["정예","Elite","精英","精鋭"],"story":["등장과 동시에, 이후 5초마다 두 칸 안에 있는 동료의 방어력을 2초간 12% 높입니다.","On arrival and every five seconds after, it raises the defense of allies within two tiles by 12% for two seconds.","登场时及之后每5秒，使两格内同伴的防御提升12%，持续2秒。","出現時と以降5秒ごとに、2マス以内の仲間の防御を2秒間12%上げます。"],"resist":[10,65]},
-  {"art":"storm-tiger","name":["흑운 산군","Storm Tiger","黑云山君","黒雲の山君"],"rank":["보스","Boss","首领","ボス"],"story":["체력이 70%와 35%까지 떨어질 때마다 최대 체력의 4%만큼 보호막을 두릅니다.","When its HP drops to 70% and again at 35%, the tiger gains a shield worth 4% of its maximum HP.","生命值降至70%和35%时，各获得相当于最大生命值4%的护盾。","HPが70%と35%まで減るたびに、最大HPの4%分の障壁をまといます。"],"resist":[58,16]},
-  {"art":"moon-king","name":["만월 물귀왕","Moon King","满月水鬼王","満月の水鬼王"],"rank":["보스","Boss","首领","ボス"],"story":["8초와 16초에 체력을 회복하고 서리 물귀를 부릅니다. 체력이 절반으로 줄면 무예와 도술 저항이 뒤바뀝니다.","At 8 and 16 seconds, he heals and summons a Frost Wraith. His Arms and Arts resistances swap at half HP.","第8秒和第16秒时恢复生命并召唤霜水鬼。生命降至一半时，武艺与道术抗性互换。","8秒後と16秒後にHPを回復し、霜の水鬼を呼びます。HPが半分になると武芸と道術の耐性が入れ替わります。"],"resist":[16,58]}
+{
+  "art": "runner",
+  "name": ["짚신 달음귀","Straw Runner","草鞋疾行鬼","草履の疾走鬼","草鞋疾行鬼","Ma Giày Rơm","Бегун в лаптях","Corredor de Palha","Strohläufer","Coureur de paille","Corredor de paja","Corridore di paglia"],
+  "rank": ["일반","Common","普通","通常","普通","Thường","Обычный","Comum","Normal","Commun","Común","Comune"],
+  "story": ["짚신을 신고 튀어나와 첫 2초 동안 15% 더 빠르게 달립니다.","It sprints out in straw sandals, moving 15% faster for the first two seconds.","它脚踏草鞋飞奔而出，登场后前2秒移速提升15%。","草履で飛び出し、最初の2秒間は移動速度が15%上がります。","穿著草鞋衝出，前2秒移速提升15%。","Chạy nhanh hơn 15% trong 2 giây đầu.","В первые 2 с бежит на 15% быстрее.","Corre 15% mais rápido nos primeiros 2 s.","Läuft die ersten 2 s um 15% schneller.","Court 15% plus vite pendant les 2 premières secondes.","Corre un 15% más rápido durante los primeros 2 s.","Corre il 15% più veloce nei primi 2 s."],
+  "resist": [8,36]
+},
+{
+  "art": "echo",
+  "name": ["논두렁 메아리","Paddy Echo","田埂回声","畦の残響","田埂回聲","Vọng Đồng","Эхо полей","Eco do Arrozal","Feldecho","Écho de la rizière","Eco del arrozal","Eco della risaia"],
+  "rank": ["일반","Common","普通","通常","普通","Thường","Обычный","Comum","Normal","Commun","Común","Comune"],
+  "story": ["본체의 체력을 30%씩 지닌 메아리 둘이 0.4초 간격으로 뒤따릅니다.","Two echoes follow at 0.4-second intervals, each with 30% of the leader’s HP.","两个回声每隔0.4秒跟随出现，各自拥有本体30%的生命值。","本体のHPの30%を持つ残響が2体、0.4秒間隔で後に続きます。","兩個回聲以0.4秒的間隔跟隨，各有本體30%的生命。","Hai bóng theo sau cách nhau 0,4 giây, mỗi bóng có 30% máu của bản thể.","Следом с интервалом 0,4 с выходят две копии с 30% здоровья каждая.","Dois ecos seguem a intervalos de 0,4 s, cada um com 30% da vida do original.","Zwei Echos folgen im Abstand von 0,4 s mit je 30% der Lebenspunkte des Originals.","Deux échos suivent à 0,4 s d’intervalle, avec chacun 30% des PV de l’original.","Le siguen dos ecos a intervalos de 0,4 s, cada uno con el 30% de su vida.","Due echi seguono a intervalli di 0,4 s, ciascuno con il 30% dei PV dell’originale."],
+  "resist": [40,4]
+},
+{
+  "art": "shade",
+  "name": ["초가집 그늘귀","Thatch Shade","茅屋影鬼","茅屋の影鬼","茅屋影鬼","Bóng Nhà Tranh","Тень хижины","Sombra da Cabana","Hüttenschatten","Ombre du chaume","Sombra de la choza","Ombra della capanna"],
+  "rank": ["일반","Common","普通","通常","普通","Thường","Обычный","Comum","Normal","Commun","Común","Comune"],
+  "story": ["그림자 속에 몸을 숨겨 처음 받는 피해를 25% 줄입니다.","It hides in the shadows, taking 25% less damage from the first hit.","它藏身暗影，首次受到的伤害降低25%。","影に身を隠し、最初の一撃で受けるダメージを25%減らします。","躲進陰影，首次受擊傷害降低25%。","Ẩn trong bóng tối, giảm 25% sát thương đòn đầu.","Тень поглощает 25% урона от первого удара.","A sombra absorve 25% do primeiro golpe.","Der Schatten fängt 25% des ersten Treffers ab.","L’ombre absorbe 25% du premier coup.","La sombra absorbe el 25% del primer golpe.","L’ombra assorbe il 25% del primo colpo."],
+  "resist": [4,50]
+},
+{
+  "art": "goblin",
+  "name": ["기왓장 도깨비","Tile Goblin","瓦片鬼怪","瓦のトッケビ","瓦片鬼怪","Quỷ Ngói","Черепичный бес","Duende da Telha","Ziegelkobold","Lutin des tuiles","Duende de teja","Folletto delle tegole"],
+  "rank": ["일반","Common","普通","通常","普通","Thường","Обычный","Comum","Normal","Commun","Común","Comune"],
+  "story": ["머리에 인 기왓장으로 첫 일격의 피해를 35% 줄입니다.","The tile on its head absorbs 35% of the first hit.","它用头顶的瓦片挡下首次攻击35%的伤害。","頭に載せた瓦で最初の一撃のダメージを35%減らします。","頭上的瓦片擋下首次攻擊35%的傷害。","Viên ngói đỡ 35% sát thương đòn đầu.","Черепица поглощает 35% урона от первого удара.","A telha bloqueia 35% do primeiro golpe.","Der Ziegel fängt 35% des ersten Treffers ab.","La tuile absorbe 35% du premier coup.","La teja absorbe el 35% del primer golpe.","La tegola assorbe il 35% del primo colpo."],
+  "resist": [50,4]
+},
+{
+  "art": "cairn",
+  "name": ["돌무지 수호귀","Cairn Guard","石堆守护鬼","石塚の守護鬼","石堆守護鬼","Vệ Binh Đá","Страж камней","Vigia de Pedra","Steinwächter","Garde de pierre","Guarda de piedra","Guardia di pietra"],
+  "rank": ["정예","Elite","精英","精鋭","菁英","Tinh anh","Элита","Elite","Elite","Élite","Élite","Élite"],
+  "story": ["8초마다 첫 2초 동안 돌갑옷을 굳혀 방어력을 20% 높입니다.","Its stone armor hardens for the first two seconds of every eight, raising defense by 20%.","每8秒的前2秒，石甲硬化，防御提升20%。","8秒周期の最初の2秒間は石の鎧が固まり、防御が20%上がります。","每8秒的前2秒硬化石甲，防禦提升20%。","Cứ 8 giây, giáp đá tăng 20% phòng thủ trong 2 giây đầu.","Каждые 8 с каменная броня на 2 с повышает защиту на 20%.","A armadura eleva a defesa em 20% por 2 s a cada 8 s.","Alle 8 s erhöht der Steinpanzer die Abwehr für 2 s um 20%.","Toutes les 8 s, la pierre renforce sa défense de 20% pendant 2 s.","Cada 8 s, la piedra aumenta la defensa un 20% durante 2 s.","Ogni 8 s l’armatura aumenta la difesa del 20% per 2 s."],
+  "resist": [65,10]
+},
+{
+  "art": "wraith",
+  "name": ["서리 물귀","Frost Wraith","霜水鬼","霜の水鬼","霜水鬼","Ma Sương","Дух инея","Espectro de Gelo","Frostgeist","Spectre de givre","Espectro de hielo","Spettro di gelo"],
+  "rank": ["정예","Elite","精英","精鋭","菁英","Tinh anh","Элита","Elite","Elite","Élite","Élite","Élite"],
+  "story": ["등장과 동시에, 이후 5초마다 두 칸 안에 있는 동료의 방어력을 2초간 12% 높입니다.","On arrival and every five seconds after, it raises the defense of allies within two tiles by 12% for two seconds.","登场时及之后每5秒，使两格内同伴的防御提升12%，持续2秒。","出現時と以降5秒ごとに、2マス以内の仲間の防御を2秒間12%上げます。","登場時及之後每5秒，使兩格內同伴防禦提升12%，持續2秒。","Khi xuất hiện và mỗi 5 giây sau đó, tăng 12% phòng thủ cho đồng minh trong 2 ô suốt 2 giây.","При появлении и каждые 5 с на 2 с повышает защиту союзников в радиусе двух клеток на 12%.","Ao chegar e a cada 5 s, aumenta em 12% a defesa dos aliados a até duas casas por 2 s.","Bei Ankunft und alle 5 s erhalten Verbündete im Umkreis von zwei Feldern 2 s lang +12% Abwehr.","À son arrivée puis toutes les 5 s, augmente de 12% la défense des alliés à deux cases ou moins pendant 2 s.","Al llegar y cada 5 s, los aliados a dos casillas o menos ganan un 12% de defensa durante 2 s.","All’arrivo e ogni 5 s aumenta del 12% la difesa degli alleati entro due caselle per 2 s."],
+  "resist": [10,65]
+},
+{
+  "art": "storm-tiger",
+  "name": ["흑운 산군","Storm Tiger","黑云山君","黒雲の山君","黑雲山君","Hổ Mây Đen","Тигр грозы","Tigre da Tormenta","Sturmtiger","Tigre d’orage","Tigre de tormenta","Tigre della tempesta"],
+  "rank": ["보스","Boss","首领","ボス","首領","Trùm","Босс","Chefe","Boss","Boss","Jefe","Boss"],
+  "story": ["체력이 70%와 35%까지 떨어질 때마다 최대 체력의 4%만큼 보호막을 두릅니다.","When its HP drops to 70% and again at 35%, the tiger gains a shield worth 4% of its maximum HP.","生命值降至70%和35%时，各获得相当于最大生命值4%的护盾。","HPが70%と35%まで減るたびに、最大HPの4%分の障壁をまといます。","生命降至70%與35%時，各獲得相當於最大生命4%的護盾。","Khi máu giảm tới 70% và 35%, nhận lá chắn bằng 4% máu tối đa.","При 70% и 35% здоровья получает щит на 4% максимального здоровья.","Ao chegar a 70% e 35% de vida, ganha um escudo de 4% da vida máxima.","Bei 70% und 35% Leben erhält er einen Schild über 4% seines maximalen Lebens.","À 70% puis 35% de PV, gagne un bouclier valant 4% de ses PV max.","Al bajar al 70% y al 35% de vida obtiene un escudo del 4% de su vida máxima.","Al 70% e al 35% dei PV ottiene uno scudo pari al 4% dei PV massimi."],
+  "resist": [58,16]
+},
+{
+  "art": "moon-king",
+  "name": ["만월 물귀왕","Moon King","满月水鬼王","満月の水鬼王","滿月水鬼王","Vua Thủy Quỷ","Лунный царь","Rei da Lua","Mondkönig","Roi de la lune","Rey de la Luna","Re della Luna"],
+  "rank": ["보스","Boss","首领","ボス","首領","Trùm","Босс","Chefe","Boss","Boss","Jefe","Boss"],
+  "story": ["8초와 16초에 체력을 회복하고 서리 물귀를 부릅니다. 체력이 절반으로 줄면 무예와 도술 저항이 뒤바뀝니다.","At 8 and 16 seconds, he heals and summons a Frost Wraith. His Arms and Arts resistances swap at half HP.","第8秒和第16秒时恢复生命并召唤霜水鬼。生命降至一半时，武艺与道术抗性互换。","8秒後と16秒後にHPを回復し、霜の水鬼を呼びます。HPが半分になると武芸と道術の耐性が入れ替わります。","第8秒及第16秒回復生命並召喚霜水鬼。生命減半時，武藝與道術抗性互換。","Giây 8 và 16, vua hồi máu và gọi Ma Sương. Khi còn nửa máu, kháng Võ và Phép đổi chỗ.","На 8-й и 16-й секундах лечится и призывает духа инея. При половине здоровья защита от оружия и магии меняется местами.","Aos 8 e 16 s, cura-se e chama um Espectro de Gelo. Com metade da vida, troca as resistências a armas e magia.","Nach 8 und 16 s heilt er sich und ruft einen Frostgeist. Bei halbem Leben tauscht er Waffen- und Magieresistenz.","À 8 et 16 s, il se soigne et invoque un spectre de givre. À mi-vie, ses résistances aux armes et à la magie s’inversent.","A los 8 y 16 s se cura e invoca un espectro de hielo. A media vida intercambia sus resistencias a armas y magia.","A 8 e 16 s si cura ed evoca uno spettro di gelo. A metà vita scambia le resistenze ad armi e magia."],
+  "resist": [16,58]
+}
 ];
 const items = [
-  {"art":"talisman","name":["청옥 부적","Jade Talisman","青玉符","青玉の札"],"grade":["일반","Common","普通","通常"],"match":["도술","Arts","道术","道術"],"effect":["공격력 +8%","ATK +8%","攻击+8%","攻撃力+8%"],"shred":12,"parts":[]},
-  {"art":"beads","name":["철목 염주","Ironwood Beads","铁木念珠","鉄木の数珠"],"grade":["일반","Common","普通","通常"],"match":["무예","Arms","武艺","武芸"],"effect":["공격력 +6%, 보스 피해 +4%","ATK +6%, boss damage +4%","攻击+6%，首领伤害+4%","攻撃力+6%、ボスダメージ+4%"],"shred":12,"parts":[]},
-  {"art":"insignia","name":["백호 문양패","Tiger Insignia","白虎纹牌","白虎の紋章"],"grade":["일반","Common","普通","通常"],"match":["무예","Arms","武艺","武芸"],"effect":["단일 대상 피해 +10%","Single-target damage +10%","单体伤害+10%","単体ダメージ+10%"],"shred":12,"parts":[]},
-  {"art":"seal","name":["돌산 인장","Stone Seal","石山印","岩山の印"],"grade":["일반","Common","普通","通常"],"match":["무예","Arms","武艺","武芸"],"effect":["가까운 적 피해 +12%","Damage to nearby targets +12%","近距离伤害+12%","近い敵へのダメージ+12%"],"shred":12,"parts":[]},
-  {"art":"pendant","name":["달빛 노리개","Moon Pendant","月光佩饰","月光の飾り"],"grade":["일반","Common","普通","通常"],"match":["도술","Arts","道术","道術"],"effect":["공격 속도 +8%","Attack speed +8%","攻速+8%","攻撃速度+8%"],"shred":12,"parts":[]},
-  {"art":"jade","name":["청옥 해치패","Haechi Jade","青玉獬豸牌","青玉ヘチの札"],"grade":["영웅","Heroic","英雄","英雄"],"match":["도술","Arts","道术","道術"],"effect":["공격력 +15%, 단일 대상 피해 +12%","ATK +15%, single-target damage +12%","攻击+15%，单体伤害+12%","攻撃力+15%、単体ダメージ+12%"],"shred":18,"parts":["talisman","insignia"]},
-  {"art":"pass","name":["산령 호패","Mountain Pass","山灵号牌","山霊の牌"],"grade":["영웅","Heroic","英雄","英雄"],"match":["무예","Arms","武艺","武芸"],"effect":["보스 피해 +15%, 공격력 +10%","Boss damage +15%, ATK +10%","首领伤害+15%，攻击+10%","ボスダメージ+15%、攻撃力+10%"],"shred":18,"parts":["beads","seal"]},
-  {"art":"orb","name":["해치 심판옥","Judgment Orb","獬豸审判玉","ヘチの裁き玉"],"grade":["전설","Legend","传说","伝説"],"match":["공용","All","通用","共通"],"effect":["공격력 +22%, 보스 피해 +20%","ATK +22%, boss damage +20%","攻击+22%，首领伤害+20%","攻撃力+22%、ボスダメージ+20%"],"shred":24,"parts":["jade","pass"]}
+{
+  "art": "talisman",
+  "name": ["청옥 부적","Jade Talisman","青玉符","青玉の札","青玉符","Bùa Ngọc","Нефритовый талисман","Talismã de Jade","Jadetalisman","Talisman de jade","Talismán de jade","Talismano di giada"],
+  "grade": ["일반","Common","普通","通常","普通","Thường","Обычный","Comum","Normal","Commun","Común","Comune"],
+  "match": ["도술","Arts","道术","道術","道術","Phép","Магия","Magia","Magie","Magie","Magia","Magia"],
+  "effect": ["공격력 +8%","ATK +8%","攻击+8%","攻撃力+8%","攻擊力 +8%","Công +8%","Атака +8%","ATQ +8%","Angriff +8%","ATQ +8%","ATQ +8%","ATT +8%"],
+  "shred": 12,
+  "parts": []
+},
+{
+  "art": "beads",
+  "name": ["철목 염주","Ironwood Beads","铁木念珠","鉄木の数珠","鐵木念珠","Tràng hạt gỗ","Чётки","Contas de madeira","Holzperlen","Chapelet de bois","Cuentas de madera","Rosario di legno"],
+  "grade": ["일반","Common","普通","通常","普通","Thường","Обычный","Comum","Normal","Commun","Común","Comune"],
+  "match": ["무예","Arms","武艺","武芸","武藝","Võ","Бой","Armas","Waffen","Armes","Armas","Armi"],
+  "effect": ["공격력 +6%, 보스 피해 +4%","ATK +6%, boss damage +4%","攻击+6%，首领伤害+4%","攻撃力+6%、ボスダメージ+4%","攻擊力 +6% · 首領傷害 +4%","Công +6% · Sát thương lên trùm +4%","Атака +6% · Урон по боссам +4%","ATQ +6% · Dano a chefes +4%","Angriff +6% · Bossschaden +4%","ATQ +6% · Dégâts aux boss +4%","ATQ +6% · Daño a jefes +4%","ATT +6% · Danni ai boss +4%"],
+  "shred": 12,
+  "parts": []
+},
+{
+  "art": "insignia",
+  "name": ["백호 문양패","Tiger Insignia","白虎纹牌","白虎の紋章","白虎紋牌","Thẻ Bạch Hổ","Знак тигра","Insígnia do Tigre","Tigerabzeichen","Insigne du tigre","Insignia del tigre","Emblema della tigre"],
+  "grade": ["일반","Common","普通","通常","普通","Thường","Обычный","Comum","Normal","Commun","Común","Comune"],
+  "match": ["무예","Arms","武艺","武芸","武藝","Võ","Бой","Armas","Waffen","Armes","Armas","Armi"],
+  "effect": ["단일 대상 피해 +10%","Single-target damage +10%","单体伤害+10%","単体ダメージ+10%","單體傷害 +10%","Sát thương đơn mục tiêu +10%","Урон по одной цели +10%","Dano em alvo único +10%","Einzelzielschaden +10%","Dégâts monocibles +10%","Daño a un objetivo +10%","Danni a un bersaglio +10%"],
+  "shred": 12,
+  "parts": []
+},
+{
+  "art": "seal",
+  "name": ["돌산 인장","Stone Seal","石山印","岩山の印","石山印","Ấn Núi Đá","Каменная печать","Selo de Pedra","Steinsiegel","Sceau de pierre","Sello de piedra","Sigillo di pietra"],
+  "grade": ["일반","Common","普通","通常","普通","Thường","Обычный","Comum","Normal","Commun","Común","Comune"],
+  "match": ["무예","Arms","武艺","武芸","武藝","Võ","Бой","Armas","Waffen","Armes","Armas","Armi"],
+  "effect": ["가까운 적 피해 +12%","Damage to nearby targets +12%","近距离伤害+12%","近い敵へのダメージ+12%","近距離傷害 +12%","Sát thương tầm gần +12%","Урон вблизи +12%","Dano de perto +12%","Nahschaden +12%","Dégâts de près +12%","Daño de cerca +12%","Danni da vicino +12%"],
+  "shred": 12,
+  "parts": []
+},
+{
+  "art": "pendant",
+  "name": ["달빛 노리개","Moon Pendant","月光佩饰","月光の飾り","月光佩飾","Ngọc Bội Trăng","Лунный кулон","Pingente Lunar","Mondanhänger","Pendentif lunaire","Colgante lunar","Pendente lunare"],
+  "grade": ["일반","Common","普通","通常","普通","Thường","Обычный","Comum","Normal","Commun","Común","Comune"],
+  "match": ["도술","Arts","道术","道術","道術","Phép","Магия","Magia","Magie","Magie","Magia","Magia"],
+  "effect": ["공격 속도 +8%","Attack speed +8%","攻速+8%","攻撃速度+8%","攻擊速度 +8%","Tốc đánh +8%","Скорость атаки +8%","Velocidade de ataque +8%","Angriffstempo +8%","Vitesse d’attaque +8%","Velocidad de ataque +8%","Velocità d’attacco +8%"],
+  "shred": 12,
+  "parts": []
+},
+{
+  "art": "jade",
+  "name": ["청옥 해치패","Haechi Jade","青玉獬豸牌","青玉ヘチの札","青玉獬豸牌","Ngọc Haechi","Нефрит Хэчхи","Jade de Haechi","Haechi-Jade","Jade de Haechi","Jade de Haechi","Giada di Haechi"],
+  "grade": ["영웅","Heroic","英雄","英雄","英雄","Anh hùng","Героический","Heroico","Heroisch","Héroïque","Heroico","Eroico"],
+  "match": ["도술","Arts","道术","道術","道術","Phép","Магия","Magia","Magie","Magie","Magia","Magia"],
+  "effect": ["공격력 +15%, 단일 대상 피해 +12%","ATK +15%, single-target damage +12%","攻击+15%，单体伤害+12%","攻撃力+15%、単体ダメージ+12%","攻擊力 +15% · 單體傷害 +12%","Công +15% · Sát thương đơn mục tiêu +12%","Атака +15% · Урон по одной цели +12%","ATQ +15% · Dano em alvo único +12%","Angriff +15% · Einzelzielschaden +12%","ATQ +15% · Dégâts monocibles +12%","ATQ +15% · Daño a un objetivo +12%","ATT +15% · Danni a un bersaglio +12%"],
+  "shred": 18,
+  "parts": ["talisman","insignia"]
+},
+{
+  "art": "pass",
+  "name": ["산령 호패","Mountain Pass","山灵号牌","山霊の牌","山靈號牌","Thẻ Sơn Linh","Знак горного духа","Selo da Montanha","Bergsiegel","Insigne de la montagne","Placa de la montaña","Tessera montana"],
+  "grade": ["영웅","Heroic","英雄","英雄","英雄","Anh hùng","Героический","Heroico","Heroisch","Héroïque","Heroico","Eroico"],
+  "match": ["무예","Arms","武艺","武芸","武藝","Võ","Бой","Armas","Waffen","Armes","Armas","Armi"],
+  "effect": ["보스 피해 +15%, 공격력 +10%","Boss damage +15%, ATK +10%","首领伤害+15%，攻击+10%","ボスダメージ+15%、攻撃力+10%","首領傷害 +15% · 攻擊力 +10%","Sát thương lên trùm +15% · Công +10%","Урон по боссам +15% · Атака +10%","Dano a chefes +15% · ATQ +10%","Bossschaden +15% · Angriff +10%","Dégâts aux boss +15% · ATQ +10%","Daño a jefes +15% · ATQ +10%","Danni ai boss +15% · ATT +10%"],
+  "shred": 18,
+  "parts": ["beads","seal"]
+},
+{
+  "art": "orb",
+  "name": ["해치 심판옥","Judgment Orb","獬豸审判玉","ヘチの裁き玉","獬豸審判玉","Ngọc Phán Xét","Сфера суда","Orbe do Julgamento","Urteilskugel","Orbe du jugement","Orbe del juicio","Sfera del giudizio"],
+  "grade": ["전설","Legend","传说","伝説","傳說","Huyền thoại","Легендарный","Lendário","Legendär","Légendaire","Legendario","Leggendario"],
+  "match": ["공용","All","通用","共通","通用","Mọi loại","Любой тип","Todos","Alle","Tous","Todos","Tutti"],
+  "effect": ["공격력 +22%, 보스 피해 +20%","ATK +22%, boss damage +20%","攻击+22%，首领伤害+20%","攻撃力+22%、ボスダメージ+20%","攻擊力 +22% · 首領傷害 +20%","Công +22% · Sát thương lên trùm +20%","Атака +22% · Урон по боссам +20%","ATQ +22% · Dano a chefes +20%","Angriff +22% · Bossschaden +20%","ATQ +22% · Dégâts aux boss +20%","ATQ +22% · Daño a jefes +20%","ATT +22% · Danni ai boss +20%"],
+  "shred": 24,
+  "parts": ["jade","pass"]
+}
 ];
 const scenes = [
-  {"art":"wall","title":["초가 돌담길","Stone Wall","茅屋石墙路","茅屋の石垣"],"song":["돌담 너머 까치 소리","Beyond the Wall","墙外鹊声","石垣の向こうのカササギ"],"track":"M002_ready","stage":1,"terrain":["장승 앞 그늘에서 적의 이동 속도가 18% 줄어듭니다.","Enemies slow by 18% in the shade before the totem.","长栍前阴影内敌人减速18%。","道祖柱前の日陰で敵の移動速度が18%低下。"]},
-  {"art":"village","title":["한옥 처마길","Hanok Lane","韩屋檐路","韓屋の軒道"],"song":["처마 끝에 머문 볕","Sun on the Eaves","檐角阳光","軒先の陽だまり"],"track":"M024_ready","stage":1,"terrain":["왼쪽 회차로에서 인접 연계된 수호령의 직접 타격에 14%가 더해집니다.","Direct hits from linked guardians deal +14% on the left bend.","左侧弯道上，相邻连携守护灵的直接攻击伤害+14%。","左の折返しで隣接連携中の直接攻撃が14%増加。"]},
-  {"art":"paddy","title":["논두렁 길","Paddy Path","田埂小路","畦道"],"song":["벼 이삭의 물결","Waves of Rice","稻浪","稲穂の波"],"track":"M003_ready","stage":1,"terrain":["물 댄 논은 적 이동 속도 −20%, 마른 논은 +12%입니다. 매 웨이브 서로 바뀝니다.","Flooded fields slow by 20%, dry fields speed up by 12%. They swap each wave.","水田减速20%，旱田加速12%，每波互换。","水田は移動速度−20%、乾いた田は+12%。毎波交代。"]},
-  {"art":"garden","title":["매화 정원","Plum Garden","梅花庭院","梅の庭"],"song":["매화 한 잎 돌아와","One Plum Petal","一瓣梅花归来","梅一輪の帰り道"],"track":"M004_ready","stage":2,"terrain":["꽃잎이 흩날리는 원호에서는 무예와 도술의 협공 보너스가 12%p 오릅니다.","Petal arcs add 12 points to the Arms and Arts combo bonus.","花瓣飘落的弧段内，武艺与道术夹击加成提高12个百分点。","花びらが舞う弧で武芸と道術の挟撃ボーナスが12ポイント上昇。"]},
-  {"art":"pine","title":["소나무 고갯길","Pine Pass","松林山道","松の峠道"],"song":["솔향을 따라","Follow the Pine","循松香而行","松の香りを追って"],"track":"M006_ready","stage":2,"terrain":["오르막에서 적 이동 속도 −18%, 내리막에서 +20%가 적용됩니다.","Enemies move 18% slower uphill and 20% faster downhill.","敌人上坡减速18%，下坡加速20%。","登りで敵の移動速度−18%、下りで+20%。"]},
-  {"art":"pond","title":["연못 돌다리","Pond Bridge","池塘石桥","池の石橋"],"song":["징검돌 건너","Across the Stones","踏过汀步","飛び石を渡って"],"track":"M022_ready","stage":2,"terrain":["물결이 닿은 다리에서 적 이동 속도가 28% 줄어듭니다. 3초마다 다음 돌로 옮겨갑니다.","The ripple slows by 28% and moves to the next stone every 3s.","波纹所在的桥上敌人减速28%，每3秒移至下一块石。","波の届く橋で28%減速。3秒ごとに次の石へ移動。"]},
-  {"art":"king2","title":["자개 나룻길","Pearl Ferry","螺钿渡口","螺鈿の渡し"],"song":["물비늘에 박은 별","Stars on Water","粼波嵌星","水面に散る星"],"track":"M026_ready","stage":3,"terrain":["금빛은 무예, 옥빛은 도술이 강합니다. 맞는 피해 +18%, 다른 피해 −10%입니다.","Gold favors Arms, jade favors Arts. Matching damage +18%, other −10%.","金色强化武艺，绿色强化道术。匹配伤害+18%，其他−10%。","金色は武芸、翡翠色は道術が有利。一致+18%、不一致−10%。"]},
-  {"art":"market","title":["황토 장터","Clay Market","黄土集市","黄土の市場"],"song":["장날의 발걸음","Market Footsteps","集市脚步","市の日の足音"],"track":"M012_ready","stage":3,"terrain":["매 웨이브 입구와 장승이 바뀝니다. 시장 교차로를 두 번 지날 때 받는 피해가 12% 늘어납니다.","Entrance and totem swap each wave. Both passes through the market crossing deal +12% damage.","每波交换入口与长栍。两次经过集市路口时受到伤害+12%。","毎波入口と道祖柱が交代。市場の交差点を通る2回とも被ダメージ+12%。"]},
-  {"art":"steps","title":["청자 계단길","Jade Steps","青瓷阶梯","青磁の階段"],"song":["옥빛 층계","Jade Stairs","碧玉台阶","翡翠の階段"],"track":"M030_ready","stage":3,"terrain":["울림이 맺힌 계단에서 적은 16% 빨라집니다. 둔화나 표식이 있으면 가속 대신 받는 피해가 22% 늘어납니다.","Resonant steps speed enemies by 16%. Slowed or marked enemies instead take +22% damage.","共鸣台阶上敌人加速16%。被减速或标记时改为受到伤害+22%。","共鳴の段で敵が16%加速。減速か印があれば加速せず被ダメージ+22%。"]}
+{
+  "art": "wall",
+  "title": ["초가 돌담길","Stone Wall","茅屋石墙路","茅屋の石垣","茅屋石牆路","Đường tường đá","Дорога у стены","Muro de pedra","Steinmauer","Mur de pierre","Muro de piedra","Muro di pietra"],
+  "song": ["돌담 너머 까치 소리","Beyond the Wall","墙外鹊声","石垣の向こうのカササギ","牆外鵲聲","Bên kia tường","За стеной","Além do muro","Hinter der Mauer","Derrière le mur","Tras el muro","Oltre il muro"],
+  "track": "M002_ready",
+  "stage": 1,
+  "terrain": ["장승 앞 그늘에서 적의 이동 속도가 18% 줄어듭니다.","Enemies slow by 18% in the shade before the totem.","长栍前阴影内敌人减速18%。","道祖柱前の日陰で敵の移動速度が18%低下。","長栍前的陰影使敵人減速18%。","Bóng râm trước cột hộ vệ làm chậm địch 18%.","В тени перед тотемом враги замедляются на 18%.","A sombra diante do totem reduz a velocidade em 18%.","Im Schatten vor dem Totem sind Gegner 18% langsamer.","Les ennemis ralentissent de 18% à l’ombre du totem.","La sombra ante el tótem ralentiza a los enemigos un 18%.","L’ombra davanti al totem rallenta i nemici del 18%."]
+},
+{
+  "art": "village",
+  "title": ["한옥 처마길","Hanok Lane","韩屋檐路","韓屋の軒道","韓屋簷路","Mái hiên hanok","Карниз ханока","Viela hanok","Hanok-Gasse","Allée des hanoks","Calle hanok","Vicolo hanok"],
+  "song": ["처마 끝에 머문 볕","Sun on the Eaves","檐角阳光","軒先の陽だまり","簷角陽光","Nắng trên mái","Солнце на крыше","Sol no beiral","Sonne am Dach","Soleil sur les toits","Sol en el alero","Sole sul tetto"],
+  "track": "M024_ready",
+  "stage": 1,
+  "terrain": ["왼쪽 회차로에서 인접 연계된 수호령의 직접 타격에 14%가 더해집니다.","Direct hits from linked guardians deal +14% on the left bend.","左侧弯道上，相邻连携守护灵的直接攻击伤害+14%。","左の折返しで隣接連携中の直接攻撃が14%増加。","左側彎道上，相鄰連攜的守護靈直接命中時傷害增加14%。","Ở khúc cua trái, đòn trực tiếp của hộ vệ liên kết gây thêm 14% sát thương.","На левом повороте прямые удары связанных стражей наносят на 14% больше урона.","Na curva à esquerda, golpes diretos de guardiões ligados causam 14% mais dano.","In der Linkskurve verursachen direkte Treffer verbundener Wächter 14% mehr Schaden.","Dans le virage gauche, les coups directs des gardiens liés infligent 14% de dégâts en plus.","En la curva izquierda, los golpes directos de guardianes enlazados infligen un 14% más de daño.","Nella curva a sinistra i colpi diretti dei guardiani legati infliggono il 14% di danni in più."]
+},
+{
+  "art": "paddy",
+  "title": ["논두렁 길","Paddy Path","田埂小路","畦道","田埂小路","Đường bờ ruộng","Межа","Arrozal","Reisfeldweg","Rizière","Arrozal","Risaia"],
+  "song": ["벼 이삭의 물결","Waves of Rice","稻浪","稲穂の波","稻浪","Sóng lúa","Волны риса","Ondas de arroz","Wogen im Reisfeld","Vagues de riz","Olas de arroz","Onde di riso"],
+  "track": "M003_ready",
+  "stage": 1,
+  "terrain": ["물 댄 논은 적 이동 속도 −20%, 마른 논은 +12%입니다. 매 웨이브 서로 바뀝니다.","Flooded fields slow by 20%, dry fields speed up by 12%. They swap each wave.","水田减速20%，旱田加速12%，每波互换。","水田は移動速度−20%、乾いた田は+12%。毎波交代。","水田減速20%，旱田加速12%。每波互換。","Ruộng ngập làm chậm 20%, ruộng khô tăng tốc 12%. Đổi chỗ mỗi đợt.","Залитое поле замедляет на 20%, сухое ускоряет на 12%. Они меняются каждую волну.","O campo alagado desacelera em 20% e o seco acelera em 12%. Eles se alternam a cada onda.","Nasse Felder bremsen um 20%, trockene beschleunigen um 12%. Sie wechseln jede Welle.","Les parcelles inondées ralentissent de 20%, les sèches accélèrent de 12%. Elles alternent à chaque vague.","Los arrozales inundados ralentizan un 20% y los secos aceleran un 12%. Se alternan en cada oleada.","I campi allagati rallentano del 20%, quelli asciutti accelerano del 12%. Si alternano a ogni ondata."]
+},
+{
+  "art": "garden",
+  "title": ["매화 정원","Plum Garden","梅花庭院","梅の庭","梅花庭院","Vườn mai","Сливовый сад","Jardim de ameixas","Pflaumengarten","Jardin des pruniers","Jardín de ciruelos","Giardino dei pruni"],
+  "song": ["매화 한 잎 돌아와","One Plum Petal","一瓣梅花归来","梅一輪の帰り道","一瓣梅花歸來","Một cánh mai","Лепесток сливы","Pétala de ameixeira","Eine Pflaumenblüte","Pétale de prunier","Pétalo de ciruelo","Petalo di pruno"],
+  "track": "M004_ready",
+  "stage": 2,
+  "terrain": ["꽃잎이 흩날리는 원호에서는 무예와 도술의 협공 보너스가 12%p 오릅니다.","Petal arcs add 12 points to the Arms and Arts combo bonus.","花瓣飘落的弧段内，武艺与道术夹击加成提高12个百分点。","花びらが舞う弧で武芸と道術の挟撃ボーナスが12ポイント上昇。","花瓣飛舞的彎道上，武藝與道術的夾擊加成提高12個百分點。","Cung đường hoa rơi tăng 12 điểm phần trăm thưởng phối hợp Võ và Phép.","На дуге с лепестками бонус за сочетание боя и магии растёт на 12 п. п.","Na curva das pétalas, o bônus de combo de armas e magia ganha 12 pontos percentuais.","Im Blütenbogen steigt der Kombobonus für Waffen und Magie um 12 Prozentpunkte.","Dans la courbe aux pétales, le bonus de combo armes et magie augmente de 12 points.","La curva de los pétalos añade 12 puntos al bono de combo de armas y magia.","Nella curva dei petali il bonus combo di armi e magia aumenta di 12 punti percentuali."]
+},
+{
+  "art": "pine",
+  "title": ["소나무 고갯길","Pine Pass","松林山道","松の峠道","松林山道","Đèo thông","Сосновый перевал","Passo dos pinhos","Kiefernpass","Col des pins","Paso de los pinos","Passo dei pini"],
+  "song": ["솔향을 따라","Follow the Pine","循松香而行","松の香りを追って","循松香而行","Theo hương thông","Запах хвои","Aroma de pinho","Dem Kiefernduft nach","Parfum de pin","Aroma de pino","Profumo di pino"],
+  "track": "M006_ready",
+  "stage": 2,
+  "terrain": ["오르막에서 적 이동 속도 −18%, 내리막에서 +20%가 적용됩니다.","Enemies move 18% slower uphill and 20% faster downhill.","敌人上坡减速18%，下坡加速20%。","登りで敵の移動速度−18%、下りで+20%。","敵人上坡減速18%，下坡加速20%。","Địch lên dốc chậm 18%, xuống dốc nhanh 20%.","В гору враги идут на 18% медленнее, под гору на 20% быстрее.","Na subida os inimigos ficam 18% mais lentos e na descida, 20% mais rápidos.","Bergauf sind Gegner 18% langsamer, bergab 20% schneller.","Les ennemis ralentissent de 18% en montée et accélèrent de 20% en descente.","Los enemigos van un 18% más despacio al subir y un 20% más rápido al bajar.","I nemici rallentano del 18% in salita e accelerano del 20% in discesa."]
+},
+{
+  "art": "pond",
+  "title": ["연못 돌다리","Pond Bridge","池塘石桥","池の石橋","池塘石橋","Cầu đá","Каменный мост","Ponte de pedra","Steinbrücke","Pont de pierre","Puente de piedra","Ponte di pietra"],
+  "song": ["징검돌 건너","Across the Stones","踏过汀步","飛び石を渡って","踏過汀步","Qua lối đá","По камням","Pelas pedras","Über die Steine","De pierre en pierre","Sobre las piedras","Sulle pietre"],
+  "track": "M022_ready",
+  "stage": 2,
+  "terrain": ["물결이 닿은 다리에서 적 이동 속도가 28% 줄어듭니다. 3초마다 다음 돌로 옮겨갑니다.","The ripple slows by 28% and moves to the next stone every 3s.","波纹所在的桥上敌人减速28%，每3秒移至下一块石。","波の届く橋で28%減速。3秒ごとに次の石へ移動。","水波使敵人減速28%，每3秒移到下一塊石頭。","Gợn sóng làm chậm 28% và chuyển sang hòn đá tiếp theo mỗi 3 giây.","Рябь замедляет на 28% и каждые 3 с переходит на следующий камень.","A onda desacelera em 28% e passa à pedra seguinte a cada 3 s.","Die Welle bremst um 28% und wandert alle 3 s zum nächsten Stein.","L’onde ralentit de 28% et passe à la pierre suivante toutes les 3 s.","La onda ralentiza un 28% y pasa a la siguiente piedra cada 3 s.","L’onda rallenta del 28% e passa alla pietra successiva ogni 3 s."]
+},
+{
+  "art": "king2",
+  "title": ["자개 나룻길","Pearl Ferry","螺钿渡口","螺鈿の渡し","螺鈿渡口","Bến xà cừ","Лунная пристань","Balsa de nácar","Perlmuttfähre","Bac de nacre","Ferri de nácar","Molo di perla"],
+  "song": ["물비늘에 박은 별","Stars on Water","粼波嵌星","水面に散る星","粼波嵌星","Sao trên mặt nước","Звёзды на воде","Estrelas na água","Sterne auf dem Wasser","Étoiles sur l’eau","Estrellas en el agua","Stelle sull’acqua"],
+  "track": "M026_ready",
+  "stage": 3,
+  "terrain": ["금빛은 무예, 옥빛은 도술이 강합니다. 맞는 피해 +18%, 다른 피해 −10%입니다.","Gold favors Arms, jade favors Arts. Matching damage +18%, other −10%.","金色强化武艺，绿色强化道术。匹配伤害+18%，其他−10%。","金色は武芸、翡翠色は道術が有利。一致+18%、不一致−10%。","金色強化武藝，玉色強化道術。相符傷害+18%，其他傷害−10%。","Vàng ưu tiên Võ, ngọc ưu tiên Phép. Đúng loại +18% sát thương, khác loại −10%.","Золото усиливает бой, нефрит — магию. Урон нужного типа +18%, другого −10%.","O ouro favorece armas e o jade, magia. Dano do tipo certo +18%, do outro −10%.","Gold stärkt Waffen, Jade stärkt Magie. Passender Schaden +18%, anderer −10%.","L’or favorise les armes et le jade la magie. Dégâts du bon type +18%, sinon −10%.","El oro favorece las armas y el jade la magia. Daño afín +18%, otro −10%.","L’oro favorisce le armi, la giada la magia. Danni affini +18%, altri −10%."]
+},
+{
+  "art": "market",
+  "title": ["황토 장터","Clay Market","黄土集市","黄土の市場","黃土集市","Chợ đất đỏ","Глиняный рынок","Feira de barro","Lehmmarkt","Marché d’argile","Mercado de barro","Mercato d’argilla"],
+  "song": ["장날의 발걸음","Market Footsteps","集市脚步","市の日の足音","集市腳步","Bước chân phiên chợ","Шаги на рынке","Passos na feira","Schritte auf dem Markt","Pas au marché","Pasos en el mercado","Passi al mercato"],
+  "track": "M012_ready",
+  "stage": 3,
+  "terrain": ["매 웨이브 입구와 장승이 바뀝니다. 시장 교차로를 두 번 지날 때 받는 피해가 12% 늘어납니다.","Entrance and totem swap each wave. Both passes through the market crossing deal +12% damage.","每波交换入口与长栍。两次经过集市路口时受到伤害+12%。","毎波入口と道祖柱が交代。市場の交差点を通る2回とも被ダメージ+12%。","入口與長栍每波互換。兩次穿過集市路口時，敵人受到的傷害增加12%。","Cổng và cột đổi chỗ mỗi đợt. Cả hai lần qua ngã tư, địch chịu thêm 12% sát thương.","Вход и тотем меняются местами каждую волну. На обоих проходах через перекрёсток враги получают на 12% больше урона.","Entrada e totem trocam de lado a cada onda. Nas duas passagens pelo cruzamento, os inimigos sofrem 12% mais dano.","Eingang und Totem tauschen jede Welle die Plätze. An der Kreuzung erleiden Gegner beide Male 12% mehr Schaden.","Entrée et totem s’inversent à chaque vague. Les ennemis subissent 12% de dégâts en plus à chaque passage au carrefour.","Entrada y tótem se intercambian en cada oleada. Ambos pasos por el cruce aumentan el daño recibido un 12%.","Ingresso e totem si scambiano a ogni ondata. I nemici subiscono il 12% di danni in più in entrambi i passaggi all’incrocio."]
+},
+{
+  "art": "steps",
+  "title": ["청자 계단길","Jade Steps","青瓷阶梯","青磁の階段","青瓷階梯","Bậc men ngọc","Нефритовые ступени","Escada de celadon","Seladontreppe","Escalier de céladon","Escalera de celadón","Scala di celadon"],
+  "song": ["옥빛 층계","Jade Stairs","碧玉台阶","翡翠の階段","玉色階梯","Thềm ngọc","Нефритовая лестница","Degraus de jade","Jadestufen","Marches de jade","Escalones de jade","Gradini di giada"],
+  "track": "M030_ready",
+  "stage": 3,
+  "terrain": ["울림이 맺힌 계단에서 적은 16% 빨라집니다. 둔화나 표식이 있으면 가속 대신 받는 피해가 22% 늘어납니다.","Resonant steps speed enemies by 16%. Slowed or marked enemies instead take +22% damage.","共鸣台阶上敌人加速16%。被减速或标记时改为受到伤害+22%。","共鳴の段で敵が16%加速。減速か印があれば加速せず被ダメージ+22%。","共鳴階梯使敵人加速16%。被減速或標記的敵人改為多受22%傷害。","Bậc cộng hưởng tăng tốc 16%. Địch bị làm chậm hoặc đánh dấu sẽ chịu thêm 22% sát thương thay cho tăng tốc.","Ступени ускоряют на 16%. Замедленные или отмеченные враги вместо ускорения получают на 22% больше урона.","Os degraus aceleram em 16%. Inimigos lentos ou marcados recebem 22% mais dano em vez de acelerar.","Die Stufen beschleunigen um 16%. Verlangsamte oder markierte Gegner erleiden stattdessen 22% mehr Schaden.","Les marches accélèrent de 16%. Les ennemis ralentis ou marqués subissent à la place 22% de dégâts en plus.","Los escalones aceleran un 16%. Los enemigos ralentizados o marcados reciben un 22% más de daño en su lugar.","I gradini accelerano del 16%. I nemici rallentati o marcati subiscono invece il 22% di danni in più."]
+}
 ];
 const find = selector => document.querySelector(selector);
 const all = selector => Array.from(document.querySelectorAll(selector));
-const codes = ['ko','en','zh-Hans','ja'];
-const mediaCodes = ['ko','en','zh_CN','ja'];
+const codes = ['ko','en','zh-Hans','ja','zh-Hant','vi','ru','pt-BR','de','fr','es','it'];
+const mediaCodes = ['ko','en','zh_CN','ja','zh_TW','vi','ru','pt_BR','de','fr','es','it'];
 const names = all('#languages button');
+function localeIndex(tag){
+  if(typeof tag!=='string')return -1;
+  const exact=codes.indexOf(tag);
+  if(exact>=0)return exact;
+  try {
+    const locale=new Intl.Locale(tag.replaceAll('_','-'));
+    if(locale.language==='zh'){
+      const traditional=locale.script ? locale.script==='Hant' : ['TW','HK','MO'].includes(locale.region);
+      return codes.indexOf(traditional?'zh-Hant':'zh-Hans');
+    }
+    return codes.findIndex(code=>code.split('-')[0]===locale.language);
+  } catch {return -1}
+}
 function detectLanguage(preferences){
   for(const tag of preferences){
-    const base=tag.toLowerCase().split(/[-_]/)[0];
-    const index=codes.findIndex(code=>code.split('-')[0]===base);
+    const index=localeIndex(tag);
     if(index!==-1)return index;
   }
   return codes.indexOf('en');
@@ -612,6 +385,8 @@ try {
   const choice = localStorage.getItem('jangseung.language');
   if (codes.includes(choice)) lang = codes.indexOf(choice);
 } catch {}
+const addressLocale=localeIndex(new URLSearchParams(location.search).get('lang'));
+if(addressLocale>=0)lang=addressLocale;
 const mediaPath = filename => 'assets/'+(lang===0?'':mediaCodes[lang]+'-')+filename;
 const tr = key => strings[key][lang];
 const icon = id => '<svg aria-hidden="true" class="icon"><use href="#'+id+'"/></svg>';
@@ -653,7 +428,8 @@ function showSpirit(i){
   img.alt=item.name[lang];
   write(find('#spiritName'),item.name[lang]);
   write(find('#story'),item.story[lang]);
-  find('#traits').replaceChildren(item.school[lang],document.createElement('i'),tr('dist')+' '+item.range.toFixed(1)+tr('unit'));
+  const range=item.range.toLocaleString(codes[lang],{minimumFractionDigits:1,maximumFractionDigits:1});
+  find('#traits').replaceChildren(item.school[lang],document.createElement('i'),tr('dist')+' '+range+tr('unit'));
   portraits.forEach((b,j)=>{
     label(b,spirits[j].name[lang]);
     b.setAttribute('aria-pressed',i===j);
@@ -863,9 +639,18 @@ document.addEventListener('focusin',e=>{
   if(!e.target.closest('header'))closeNav();
 });
 function translate(i){
+  if(i!==lang){
+    full.removeAttribute('src');
+    if(video.hasAttribute('src')){
+      video.removeAttribute('src');
+      video.load();
+    }
+  }
   lang=i;
   document.documentElement.lang=codes[i];
   document.title=tr('title')+' | '+tr('genre');
+  find('meta[name=description]').content=tr('pitch').replace('\n',' ')+' '+tr('sceneLead');
+  for(const element of all('.preview'))element.hidden=i<4;
   for(const el of all('[data-k]'))write(el,tr(el.dataset.k));
   write(language.querySelector('span'),names[lang].textContent);
   names.forEach((b,j)=>b.setAttribute('aria-pressed',j===lang));
@@ -893,6 +678,11 @@ function translate(i){
 names.forEach((b,i)=>b.onclick=()=>{
   closeNav();
   translate(i);
+  const url=new URL(location.href);
+  if(url.searchParams.has('lang')){
+    url.searchParams.set('lang',codes[i]);
+    history.replaceState(null,'',url);
+  }
   markSection();
   language.focus({preventScroll:true});
   try{localStorage.setItem('jangseung.language',codes[i])} catch {}
