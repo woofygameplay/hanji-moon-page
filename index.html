@@ -16,11 +16,14 @@
   <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
   <link rel="preload" as="image" href="assets/cover.webp">
   <link rel="preload" as="font" type="font/woff2" href="assets/serif.woff2" crossorigin>
-  <link rel="stylesheet" href="style.css">
-  <script src="site.js" defer></script>
+  <link rel="stylesheet" href="style.css?v=2">
+  <script src="site.js?v=2" defer></script>
 </head>
 <body>
-<svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+<svg class="symbols" aria-hidden="true" width="0" height="0" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <filter id="mist"><feComponentTransfer><feFuncA type="linear" slope="1.24" intercept="-.24"/></feComponentTransfer></filter>
+  </defs>
   <symbol id="globe" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><ellipse cx="12" cy="12" rx="4.5" ry="10"/><path d="M2 12h20"/></symbol>
   <symbol id="down" viewBox="0 0 24 24"><path d="m5 9 7 7 7-7"/></symbol>
   <symbol id="next" viewBox="0 0 24 24"><path d="m9 4 8 8-8 8"/></symbol>
@@ -38,6 +41,8 @@
       <a href="#home" class="active" data-k="navHome">게임 소개</a>
       <a href="#guardians" data-k="navGuard">수호령</a>
       <a href="#defense" data-k="navPlay">게임 특징</a>
+      <a href="#monsters" data-k="navMonster">몬스터</a>
+      <a href="#items" data-k="navItems">아이템</a>
       <a href="#scenes" data-k="navScene">전장 갤러리</a>
       <a href="#faq" data-k="navFaq">자주 묻는 질문</a>
     </nav>
@@ -100,7 +105,51 @@
           <div id="choices"></div>
           <button class="text-link" data-watch><svg class="icon"><use href="#play"/></svg><span data-k="watch">플레이 영상 보기</span></button>
         </div>
-        <div class="screen"><img id="example" loading="lazy" src="assets/ko-pick.webp" width="1280" height="720" alt="선택 소환 화면"></div>
+        <div class="screen"><img id="example" loading="lazy" width="1280" height="720" alt=""></div>
+      </div>
+    </div>
+  </section>
+  <section class="dark procession" id="monsters" aria-labelledby="enemies-title">
+    <div class="container">
+      <div class="heading">
+        <div class="ornament"><svg class="icon"><use href="#bud"/></svg></div>
+        <h2 id="enemies-title" data-k="foes">밤길을 뒤덮는 귀신들</h2>
+        <p data-k="foeLead">어둠 속에서 다가오는 여덟 귀신의 습성과 약점을 살펴보세요.</p>
+      </div>
+      <div class="encounter">
+        <div class="moon"><img id="foeArt" loading="lazy" width="320" height="320" alt=""></div>
+        <div class="foe-copy" aria-live="polite" aria-atomic="true">
+          <div class="rank" id="rank"></div>
+          <h3 id="foeName"></h3>
+          <p id="foeStory"></p>
+          <div class="resists">
+            <div><span data-k="arms">기본 무예 저항</span><b></b><i></i></div>
+            <div><span data-k="arts">기본 도술 저항</span><b></b><i></i></div>
+          </div>
+        </div>
+      </div>
+      <div class="lineup" id="enemies" role="group" aria-labelledby="enemies-title"></div>
+    </div>
+  </section>
+  <section class="paper relics" id="items" aria-labelledby="relics-title">
+    <div class="container">
+      <div class="heading">
+        <div class="ornament"><svg class="icon"><use href="#bud"/></svg></div>
+        <h2 id="relics-title" data-k="gear">수호령의 장비</h2>
+        <p data-k="gearLead">수호령 하나에 장비 두 개를 착용할 수 있습니다. 가방 속 0강 장비 두 개를 조합해 전설 장비를 완성해 보세요.</p>
+      </div>
+      <div class="workbench">
+        <div class="lineup" id="relics" role="group" aria-labelledby="relics-title"></div>
+        <div class="item-copy">
+          <div aria-live="polite" aria-atomic="true">
+            <div class="treasure"><img id="itemArt" alt="" width="180" height="180" loading="lazy"></div>
+            <div class="rank" id="grade"></div>
+            <h3 id="itemName"></h3>
+            <p id="itemEffect"></p>
+            <p id="itemBreak"></p>
+          </div>
+          <div class="recipe"><h4 id="recipeLabel"></h4><div id="parts"></div></div>
+        </div>
       </div>
     </div>
   </section>
@@ -109,11 +158,12 @@
       <div class="heading">
         <div class="ornament"><svg class="icon"><use href="#bud"/></svg></div>
         <h2 id="scene-title" data-k="scenes">전장의 풍경과 소리</h2>
-        <p data-k="sceneLead">전장마다 달라지는 길과 우리 악기의 선율을 감상하세요.</p>
+        <p data-k="sceneLead">열 번의 방어마다 새로 만나는 전장 아홉 곳을 둘러보고, 전장마다 다른 우리 악기의 선율을 감상하세요.</p>
       </div>
+      <div id="dots" role="group" aria-labelledby="scene-title"></div>
       <div class="slider">
         <button class="arrow prev" aria-label="이전 전장"><svg class="icon"><use href="#next"/></svg></button>
-        <button class="enlarge" aria-label="크게 보기"><img id="view" src="assets/garden.webp" width="1280" height="720" loading="lazy" alt="매화 정원"><svg class="icon" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button>
+        <button class="enlarge" aria-label="크게 보기"><img id="view" width="1280" height="720" loading="lazy" alt=""><svg class="icon" viewBox="0 0 24 24"><path d="M3 9V3h6m6 0h6v6m0 6v6h-6m-6 0H3v-6"/></svg></button>
         <button class="arrow next" aria-label="다음 전장"><svg class="icon"><use href="#next"/></svg></button>
       </div>
       <div class="track">
@@ -121,7 +171,7 @@
         <h3 id="map" aria-live="polite"></h3>
         <button id="listen" aria-pressed="false"><svg class="icon"><use href="#play"/></svg><span id="song"></span></button>
       </div>
-      <div id="dots"></div>
+      <p id="terrain"></p>
     </div>
   </section>
   <section id="faq" class="paper faq" aria-labelledby="faq-title">

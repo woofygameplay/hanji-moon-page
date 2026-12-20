@@ -90,11 +90,47 @@ const strings = {
   "战场风光与乐曲",
   "戦場の風景と音色"
  ],
+ "navMonster": ["몬스터","Monsters","怪物","モンスター"],
+ "navItems": ["아이템","Items","道具","アイテム"],
+ "foes": ["밤길을 뒤덮는 귀신들","Ghosts on the night road","夜路上的鬼怪","夜道を埋める鬼たち"],
+ "foeLead": [
+  "어둠 속에서 다가오는 여덟 귀신의 습성과 약점을 살펴보세요.",
+  "Meet the eight foes that haunt the road. Each has a trick and a weakness.",
+  "八种鬼怪趁夜来袭，摸清它们的招数和弱点吧。",
+  "闇に紛れて現れる8種類の鬼たち。その習性と弱点を探りましょう。"
+ ],
+ "arms": ["기본 무예 저항","Base Arms resistance","基础武艺抗性","基本武芸耐性"],
+ "arts": ["기본 도술 저항","Base Arts resistance","基础道术抗性","基本道術耐性"],
+ "gear": ["수호령의 장비","Gear for your guardians","守护灵的装备","守護霊の装備"],
+ "gearLead": [
+  "수호령 하나에 장비 두 개를 착용할 수 있습니다. 가방 속 0강 장비를 둘씩 조합해 전설 장비를 완성해 보세요.",
+  "Each guardian can wear two items. Combine pairs of unenhanced items in your bag to craft legendary gear.",
+  "每位守护灵可穿戴两件装备。将背包中未强化的装备两两合成，打造传说装备。",
+  "守護霊は装備を2つまで身に着けられます。袋の中の未強化の装備を2つずつ合成し、伝説の装備を作りましょう。"
+ ],
+ "break": [
+  "공격 유형이 맞으면 직접 타격으로 2초간 적의 해당 저항을 {n}%p 낮춥니다.",
+  "With a matching attack type, direct hits reduce that resistance by {n} percentage points for 2 seconds.",
+  "攻击类型匹配时，直接命中可使敌人对应抗性降低{n}个百分点，持续2秒。",
+  "攻撃タイプが合うと、直接攻撃で敵の該当耐性を2秒間、{n}ポイント下げます。"
+ ],
+ "needs": ["조합 재료","Ingredients","合成材料","合成素材"],
+ "makes": ["조합 결과","Crafts into","可合成","合成先"],
+ "upgrade": ["강화","Enhancement","强化","強化"],
+ "pendantHint": [
+  "수호석과 장비 파편으로 최대 +5까지 강화할 수 있습니다.",
+  "Spend Wardstones and Gear Shards to enhance this item up to +5.",
+  "消耗守护石和装备碎片，最高可强化至+5。",
+  "守護石と装備の欠片で最大+5まで強化できます。"
+ ],
+ "stage1": ["1~10회","Waves 1–10","第1至10波","第1〜10ウェーブ"],
+ "stage2": ["11~20회","Waves 11–20","第11至20波","第11〜20ウェーブ"],
+ "stage3": ["무한 체험 21~30회","Endless · 21–30","无尽体验 · 第21至30波","無限体験 · 第21〜30ウェーブ"],
  "sceneLead": [
-  "전장마다 달라지는 길과 우리 악기의 선율을 감상하세요.",
-  "Explore the winding paths and listen to music inspired by traditional Korean instruments.",
-  "欣赏各处蜿蜒的小路，聆听韩国传统乐器的旋律。",
-  "戦場ごとに異なる道と、韓国の伝統楽器をイメージした旋律をお楽しみください。"
+  "구간마다 세 전장 중 한 곳이 펼쳐집니다. 아홉 전장의 길과 저마다 다른 우리 악기의 선율을 만나 보세요.",
+  "Each leg takes you to one of three battlefields. Explore all nine paths and listen to their Korean melodies.",
+  "每个阶段会随机进入三个战场之一。探访九处战场，聆听各自的韩国传统乐器旋律。",
+  "区間ごとに3つの戦場のうち1つが選ばれます。9つの道と、それぞれに響く韓国の伝統楽器の音色をお楽しみください。"
  ],
  "menu": [
   "메뉴",
@@ -525,97 +561,57 @@ const spirits = [
   ]
  }
 ];
+const monsters = [
+  {"art":"runner","name":["짚신 달음귀","Straw Runner","草鞋疾行鬼","草履の疾走鬼"],"rank":["일반","Common","普通","通常"],"story":["짚신을 신고 튀어나와 첫 2초 동안 15% 더 빠르게 달립니다.","It sprints out in straw sandals, moving 15% faster for the first two seconds.","它脚踏草鞋飞奔而出，登场后前2秒移速提升15%。","草履で飛び出し、最初の2秒間は移動速度が15%上がります。"],"resist":[8,36]},
+  {"art":"echo","name":["논두렁 메아리","Paddy Echo","田埂回声","畦の残響"],"rank":["일반","Common","普通","通常"],"story":["본체의 체력을 30%씩 지닌 메아리 둘이 0.4초 간격으로 뒤따릅니다.","Two echoes follow at 0.4-second intervals, each with 30% of the leader’s HP.","两个回声每隔0.4秒跟随出现，各自拥有本体30%的生命值。","本体のHPの30%を持つ残響が2体、0.4秒間隔で後に続きます。"],"resist":[40,4]},
+  {"art":"shade","name":["초가집 그늘귀","Thatch Shade","茅屋影鬼","茅屋の影鬼"],"rank":["일반","Common","普通","通常"],"story":["그림자 속에 몸을 숨겨 처음 받는 피해를 25% 줄입니다.","It hides in the shadows, taking 25% less damage from the first hit.","它藏身暗影，首次受到的伤害降低25%。","影に身を隠し、最初の一撃で受けるダメージを25%減らします。"],"resist":[4,50]},
+  {"art":"goblin","name":["기왓장 도깨비","Tile Goblin","瓦片鬼怪","瓦のトッケビ"],"rank":["일반","Common","普通","通常"],"story":["머리에 인 기왓장으로 첫 일격의 피해를 35% 줄입니다.","The tile on its head absorbs 35% of the first hit.","它用头顶的瓦片挡下首次攻击35%的伤害。","頭に載せた瓦で最初の一撃のダメージを35%減らします。"],"resist":[50,4]},
+  {"art":"cairn","name":["돌무지 수호귀","Cairn Guard","石堆守护鬼","石塚の守護鬼"],"rank":["정예","Elite","精英","精鋭"],"story":["8초마다 첫 2초 동안 돌갑옷을 굳혀 방어력을 20% 높입니다.","Its stone armor hardens for the first two seconds of every eight, raising defense by 20%.","每8秒的前2秒，石甲硬化，防御提升20%。","8秒周期の最初の2秒間は石の鎧が固まり、防御が20%上がります。"],"resist":[65,10]},
+  {"art":"wraith","name":["서리 물귀","Frost Wraith","霜水鬼","霜の水鬼"],"rank":["정예","Elite","精英","精鋭"],"story":["등장과 동시에, 이후 5초마다 두 칸 안에 있는 동료의 방어력을 2초간 12% 높입니다.","On arrival and every five seconds after, it raises the defense of allies within two tiles by 12% for two seconds.","登场时及之后每5秒，使两格内同伴的防御提升12%，持续2秒。","出現時と以降5秒ごとに、2マス以内の仲間の防御を2秒間12%上げます。"],"resist":[10,65]},
+  {"art":"storm-tiger","name":["흑운 산군","Storm Tiger","黑云山君","黒雲の山君"],"rank":["보스","Boss","首领","ボス"],"story":["체력이 70%와 35%까지 떨어질 때마다 최대 체력의 4%만큼 보호막을 두릅니다.","When its HP drops to 70% and again at 35%, the tiger gains a shield worth 4% of its maximum HP.","生命值降至70%和35%时，各获得相当于最大生命值4%的护盾。","HPが70%と35%まで減るたびに、最大HPの4%分の障壁をまといます。"],"resist":[58,16]},
+  {"art":"moon-king","name":["만월 물귀왕","Moon King","满月水鬼王","満月の水鬼王"],"rank":["보스","Boss","首领","ボス"],"story":["8초와 16초에 체력을 회복하고 서리 물귀를 부릅니다. 체력이 절반으로 줄면 무예와 도술 저항이 뒤바뀝니다.","At 8 and 16 seconds, he heals and summons a Frost Wraith. His Arms and Arts resistances swap at half HP.","第8秒和第16秒时恢复生命并召唤霜水鬼。生命降至一半时，武艺与道术抗性互换。","8秒後と16秒後にHPを回復し、霜の水鬼を呼びます。HPが半分になると武芸と道術の耐性が入れ替わります。"],"resist":[16,58]}
+];
+const items = [
+  {"art":"talisman","name":["청옥 부적","Jade Talisman","青玉符","青玉の札"],"grade":["일반","Common","普通","通常"],"match":["도술","Arts","道术","道術"],"effect":["공격력 +8%","ATK +8%","攻击+8%","攻撃力+8%"],"shred":12,"parts":[]},
+  {"art":"beads","name":["철목 염주","Ironwood Beads","铁木念珠","鉄木の数珠"],"grade":["일반","Common","普通","通常"],"match":["무예","Arms","武艺","武芸"],"effect":["공격력 +6%, 보스 피해 +4%","ATK +6%, boss damage +4%","攻击+6%，首领伤害+4%","攻撃力+6%、ボスダメージ+4%"],"shred":12,"parts":[]},
+  {"art":"insignia","name":["백호 문양패","Tiger Insignia","白虎纹牌","白虎の紋章"],"grade":["일반","Common","普通","通常"],"match":["무예","Arms","武艺","武芸"],"effect":["단일 대상 피해 +10%","Single-target damage +10%","单体伤害+10%","単体ダメージ+10%"],"shred":12,"parts":[]},
+  {"art":"seal","name":["돌산 인장","Stone Seal","石山印","岩山の印"],"grade":["일반","Common","普通","通常"],"match":["무예","Arms","武艺","武芸"],"effect":["가까운 적 피해 +12%","Damage to nearby targets +12%","近距离伤害+12%","近い敵へのダメージ+12%"],"shred":12,"parts":[]},
+  {"art":"pendant","name":["달빛 노리개","Moon Pendant","月光佩饰","月光の飾り"],"grade":["일반","Common","普通","通常"],"match":["도술","Arts","道术","道術"],"effect":["공격 속도 +8%","Attack speed +8%","攻速+8%","攻撃速度+8%"],"shred":12,"parts":[]},
+  {"art":"jade","name":["청옥 해치패","Haechi Jade","青玉獬豸牌","青玉ヘチの札"],"grade":["영웅","Heroic","英雄","英雄"],"match":["도술","Arts","道术","道術"],"effect":["공격력 +15%, 단일 대상 피해 +12%","ATK +15%, single-target damage +12%","攻击+15%，单体伤害+12%","攻撃力+15%、単体ダメージ+12%"],"shred":18,"parts":["talisman","insignia"]},
+  {"art":"pass","name":["산령 호패","Mountain Pass","山灵号牌","山霊の牌"],"grade":["영웅","Heroic","英雄","英雄"],"match":["무예","Arms","武艺","武芸"],"effect":["보스 피해 +15%, 공격력 +10%","Boss damage +15%, ATK +10%","首领伤害+15%，攻击+10%","ボスダメージ+15%、攻撃力+10%"],"shred":18,"parts":["beads","seal"]},
+  {"art":"orb","name":["해치 심판옥","Judgment Orb","獬豸审判玉","ヘチの裁き玉"],"grade":["전설","Legend","传说","伝説"],"match":["공용","All","通用","共通"],"effect":["공격력 +22%, 보스 피해 +20%","ATK +22%, boss damage +20%","攻击+22%，首领伤害+20%","攻撃力+22%、ボスダメージ+20%"],"shred":24,"parts":["jade","pass"]}
+];
 const scenes = [
- {
-  "art": "garden",
-  "title": [
-   "매화 정원",
-   "Plum Garden",
-   "梅花庭院",
-   "梅の庭"
-  ],
-  "song": [
-   "매화 한 잎 돌아와",
-   "One Plum Petal",
-   "一瓣梅花归来",
-   "梅一輪の帰り道"
-  ],
-  "track": "M004_ready"
- },
- {
-  "art": "village",
-  "title": [
-   "한옥 처마길",
-   "Hanok Lane",
-   "韩屋檐路",
-   "韓屋の軒道"
-  ],
-  "song": [
-   "처마 끝에 머문 볕",
-   "Sun on the Eaves",
-   "檐角阳光",
-   "軒先の陽だまり"
-  ],
-  "track": "M024_ready"
- },
- {
-  "art": "pond",
-  "title": [
-   "연못 돌다리",
-   "Pond Bridge",
-   "池塘石桥",
-   "池の石橋"
-  ],
-  "song": [
-   "징검돌 건너",
-   "Across the Stones",
-   "踏过汀步",
-   "飛び石を渡って"
-  ],
-  "track": "M022_ready"
- },
- {
-  "art": "market",
-  "title": [
-   "황토 장터",
-   "Clay Market",
-   "黄土集市",
-   "黄土の市場"
-  ],
-  "song": [
-   "장날의 발걸음",
-   "Market Footsteps",
-   "集市脚步",
-   "市の日の足音"
-  ],
-  "track": "M012_ready"
- },
- {
-  "art": "king2",
-  "title": [
-   "자개 나룻길",
-   "Pearl Ferry",
-   "螺钿渡口",
-   "螺鈿の渡し"
-  ],
-  "song": [
-   "물비늘에 박은 별",
-   "Stars on Water",
-   "粼波嵌星",
-   "水面に散る星"
-  ],
-  "track": "M026_ready"
- }
+  {"art":"wall","title":["초가 돌담길","Stone Wall","茅屋石墙路","茅屋の石垣"],"song":["돌담 너머 까치 소리","Beyond the Wall","墙外鹊声","石垣の向こうのカササギ"],"track":"M002_ready","stage":1,"terrain":["장승 앞 그늘에서 적의 이동 속도가 18% 줄어듭니다.","Enemies slow by 18% in the shade before the totem.","长栍前阴影内敌人减速18%。","道祖柱前の日陰で敵の移動速度が18%低下。"]},
+  {"art":"village","title":["한옥 처마길","Hanok Lane","韩屋檐路","韓屋の軒道"],"song":["처마 끝에 머문 볕","Sun on the Eaves","檐角阳光","軒先の陽だまり"],"track":"M024_ready","stage":1,"terrain":["왼쪽 회차로에서 인접 연계된 수호령의 직접 타격에 14%가 더해집니다.","Direct hits from linked guardians deal +14% on the left bend.","左侧弯道上，相邻连携守护灵的直接攻击伤害+14%。","左の折返しで隣接連携中の直接攻撃が14%増加。"]},
+  {"art":"paddy","title":["논두렁 길","Paddy Path","田埂小路","畦道"],"song":["벼 이삭의 물결","Waves of Rice","稻浪","稲穂の波"],"track":"M003_ready","stage":1,"terrain":["물 댄 논은 적 이동 속도 −20%, 마른 논은 +12%입니다. 매 웨이브 서로 바뀝니다.","Flooded fields slow by 20%, dry fields speed up by 12%. They swap each wave.","水田减速20%，旱田加速12%，每波互换。","水田は移動速度−20%、乾いた田は+12%。毎波交代。"]},
+  {"art":"garden","title":["매화 정원","Plum Garden","梅花庭院","梅の庭"],"song":["매화 한 잎 돌아와","One Plum Petal","一瓣梅花归来","梅一輪の帰り道"],"track":"M004_ready","stage":2,"terrain":["꽃잎이 흩날리는 원호에서는 무예와 도술의 협공 보너스가 12%p 오릅니다.","Petal arcs add 12 points to the Arms and Arts combo bonus.","花瓣飘落的弧段内，武艺与道术夹击加成提高12个百分点。","花びらが舞う弧で武芸と道術の挟撃ボーナスが12ポイント上昇。"]},
+  {"art":"pine","title":["소나무 고갯길","Pine Pass","松林山道","松の峠道"],"song":["솔향을 따라","Follow the Pine","循松香而行","松の香りを追って"],"track":"M006_ready","stage":2,"terrain":["오르막에서 적 이동 속도 −18%, 내리막에서 +20%가 적용됩니다.","Enemies move 18% slower uphill and 20% faster downhill.","敌人上坡减速18%，下坡加速20%。","登りで敵の移動速度−18%、下りで+20%。"]},
+  {"art":"pond","title":["연못 돌다리","Pond Bridge","池塘石桥","池の石橋"],"song":["징검돌 건너","Across the Stones","踏过汀步","飛び石を渡って"],"track":"M022_ready","stage":2,"terrain":["물결이 닿은 다리에서 적 이동 속도가 28% 줄어듭니다. 3초마다 다음 돌로 옮겨갑니다.","The ripple slows by 28% and moves to the next stone every 3s.","波纹所在的桥上敌人减速28%，每3秒移至下一块石。","波の届く橋で28%減速。3秒ごとに次の石へ移動。"]},
+  {"art":"king2","title":["자개 나룻길","Pearl Ferry","螺钿渡口","螺鈿の渡し"],"song":["물비늘에 박은 별","Stars on Water","粼波嵌星","水面に散る星"],"track":"M026_ready","stage":3,"terrain":["금빛은 무예, 옥빛은 도술이 강합니다. 맞는 피해 +18%, 다른 피해 −10%입니다.","Gold favors Arms, jade favors Arts. Matching damage +18%, other −10%.","金色强化武艺，绿色强化道术。匹配伤害+18%，其他−10%。","金色は武芸、翡翠色は道術が有利。一致+18%、不一致−10%。"]},
+  {"art":"market","title":["황토 장터","Clay Market","黄土集市","黄土の市場"],"song":["장날의 발걸음","Market Footsteps","集市脚步","市の日の足音"],"track":"M012_ready","stage":3,"terrain":["매 웨이브 입구와 장승이 바뀝니다. 시장 교차로를 두 번 지날 때 받는 피해가 12% 늘어납니다.","Entrance and totem swap each wave. Both passes through the market crossing deal +12% damage.","每波交换入口与长栍。两次经过集市路口时受到伤害+12%。","毎波入口と道祖柱が交代。市場の交差点を通る2回とも被ダメージ+12%。"]},
+  {"art":"steps","title":["청자 계단길","Jade Steps","青瓷阶梯","青磁の階段"],"song":["옥빛 층계","Jade Stairs","碧玉台阶","翡翠の階段"],"track":"M030_ready","stage":3,"terrain":["울림이 맺힌 계단에서 적은 16% 빨라집니다. 둔화나 표식이 있으면 가속 대신 받는 피해가 22% 늘어납니다.","Resonant steps speed enemies by 16%. Slowed or marked enemies instead take +22% damage.","共鸣台阶上敌人加速16%。被减速或标记时改为受到伤害+22%。","共鳴の段で敵が16%加速。減速か印があれば加速せず被ダメージ+22%。"]}
 ];
 const find = selector => document.querySelector(selector);
 const all = selector => Array.from(document.querySelectorAll(selector));
 const codes = ['ko','en','zh-Hans','ja'];
+const mediaCodes = ['ko','en','zh_CN','ja'];
 const names = all('#languages button');
-let lang=0, current=0, scene=0, active=0;
+function detectLanguage(preferences){
+  for(const tag of preferences){
+    const base=tag.toLowerCase().split(/[-_]/)[0];
+    const index=codes.findIndex(code=>code.split('-')[0]===base);
+    if(index!==-1)return index;
+  }
+  return codes.indexOf('en');
+}
+let lang=detectLanguage(navigator.languages || [navigator.language]), current=0, scene=0, active=0;
+let foe=monsters.findIndex(row=>row.art==='storm-tiger'), gear=items.findIndex(row=>row.art==='orb');
 try {
   const choice = localStorage.getItem('jangseung.language');
   if (codes.includes(choice)) lang = codes.indexOf(choice);
 } catch {}
+const mediaPath = filename => 'assets/'+(lang===0?'':mediaCodes[lang]+'-')+filename;
 const tr = key => strings[key][lang];
 const icon = id => '<svg aria-hidden="true" class="icon"><use href="#'+id+'"/></svg>';
 const write = (el,s) => el.textContent=s;
@@ -662,6 +658,65 @@ function showSpirit(i){
     b.setAttribute('aria-pressed',i===j);
   });
 }
+function cardStrip(selector, rows, choose){
+  const buttons=tabs(find(selector),rows,choose);
+  buttons.forEach((button,i)=>{
+    const img=new Image();
+    img.alt='';
+    img.loading='lazy';
+    img.src='assets/'+rows[i].art+'.webp';
+    button.append(img,document.createElement('span'));
+  });
+  return index=>buttons.forEach((button,i)=>{
+    write(button.lastElementChild,rows[i].name[lang]);
+    button.setAttribute('aria-pressed',i===index);
+  });
+}
+const markFoe=cardStrip('#enemies',monsters,showFoe);
+const markGear=cardStrip('#relics',items,showGear);
+function showFoe(index){
+  foe=index;
+  const row=monsters[index];
+  markFoe(index);
+  find('#foeArt').src='assets/'+row.art+'.webp';
+  write(find('#foeName'),row.name[lang]);
+  write(find('#rank'),row.rank[lang]);
+  write(find('#foeStory'),row.story[lang]);
+  all('.resists div').forEach((meter,i)=>{
+    write(meter.querySelector('b'),row.resist[i]+'%');
+    meter.style.setProperty('--percent',row.resist[i]+'%');
+  });
+}
+function showGear(index){
+  gear=index;
+  const row=items[index];
+  markGear(index);
+  find('#itemArt').src='assets/'+row.art+'.webp';
+  write(find('#itemName'),row.name[lang]);
+  write(find('#grade'),row.grade[lang]+' · '+row.match[lang]);
+  write(find('#itemEffect'),row.effect[lang]);
+  write(find('#itemBreak'),tr('break').replace('{n}',row.shred));
+  const crafting=row.parts.length>0;
+  const links=crafting ? row.parts : items.filter(item=>item.parts.includes(row.art)).map(item=>item.art);
+  const parts=find('#parts');
+  parts.replaceChildren();
+  write(find('#recipeLabel'),tr(crafting?'needs':links.length?'makes':'upgrade'));
+  if(!links.length)write(parts,tr('pendantHint'));
+  links.forEach((key,n)=>{
+    const j=items.findIndex(item=>item.art===key);
+    const b=document.createElement('button'), img=new Image();
+    img.alt='';
+    img.src='assets/'+key+'.webp';
+    img.loading='lazy';
+    b.append(img,items[j].name[lang]);
+    b.onclick=()=>{
+      showGear(j);
+      find('#relics [aria-pressed=true]').focus({preventScroll:true});
+    };
+    if(n>0)parts.append(' + ');
+    parts.append(b);
+  });
+}
 function setupFeatures(){
   const choices=find('#choices');
   choices.replaceChildren();
@@ -686,9 +741,7 @@ function selectFeature(i){
     el.querySelector('button').setAttribute('aria-expanded',i===j);
     el.querySelector('p').hidden=i!==j;
   });
-  const locale=['ko','en','zh_CN','ja'][lang];
-  const shot=[locale+'-pick',locale+'-equip','king'][i];
-  find('#example').src='assets/'+shot+'.webp';
+  find('#example').src=i===2 ? mediaPath('king.webp') : 'assets/'+mediaCodes[lang]+(i===0?'-pick.webp':'-equip.webp');
   find('#example').alt=tr('f'+i);
 }
 const viewer=find('#viewer'), video=find('video'), full=find('#full');
@@ -698,7 +751,8 @@ function openMedia(mode){
   video.hidden=!isFilm;
   if(isFilm){
     stopSong();
-    if(!video.getAttribute('src')) video.src='assets/gameplay.mp4';
+    const clip=mediaPath('gameplay.mp4');
+    if(video.getAttribute('src')!==clip) video.src=clip;
     video.currentTime=0;
   } else {
     full.src=find('#view').src;
@@ -745,6 +799,15 @@ async function playSong(){
 sound.onclick=listen.onclick=()=>playing?stopSong():playSong();
 player.onended=stopSong;
 const dots=tabs(find('#dots'),scenes,i=>showScene(i));
+for(const stage of new Set(scenes.map(row=>row.stage))){
+  const group=document.createElement('div');
+  group.setAttribute('role','group');
+  const heading=document.createElement('strong');
+  heading.id=heading.dataset.k='stage'+stage;
+  group.setAttribute('aria-labelledby',heading.id);
+  group.append(heading,...dots.filter((b,j)=>scenes[j].stage===stage));
+  find('#dots').append(group);
+}
 function showScene(i){
   const old=scene;
   scene=(i+scenes.length)%scenes.length;
@@ -752,10 +815,11 @@ function showScene(i){
   write(find('#count'),'0'+(scene+1)+' / 0'+scenes.length);
   write(find('#map'),item.title[lang]);
   write(find('#song'),item.song[lang]);
-  find('#view').src='assets/'+item.art+'.webp';
+  write(find('#terrain'),item.terrain[lang]);
+  find('#view').src=mediaPath(item.art+'.webp');
   find('#view').alt=item.title[lang];
   dots.forEach((b,j)=>{
-    label(b,scenes[j].title[lang]);
+    write(b,scenes[j].title[lang]);
     b.setAttribute('aria-pressed',j===scene);
   });
   if(playing && old!==scene) playSong();
@@ -809,6 +873,8 @@ function translate(i){
   }
   label(language,tr('language')+' · '+names[i].textContent);
   showSpirit(current);
+  showFoe(foe);
+  showGear(gear);
   setupFeatures();
   showScene(scene);
   const qs=find('#questions');
@@ -826,6 +892,7 @@ function translate(i){
 names.forEach((b,i)=>b.onclick=()=>{
   closeNav();
   translate(i);
+  markSection();
   language.focus({preventScroll:true});
   try{localStorage.setItem('jangseung.language',codes[i])} catch {}
 });
