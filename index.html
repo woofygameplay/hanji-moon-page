@@ -16,7 +16,8 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="assets/mark.svg">
   <link rel="preload" as="font" type="font/woff2" href="assets/serif.woff2" crossorigin>
-  <link rel="stylesheet" href="style.css?v=night-1">
+  <link rel="stylesheet" href="style.css?v=mist-1">
+  <script src="night.js?v=mist-1" defer></script>
   <script src="site.js?v=ghost-1" defer></script>
 </head>
 <body>
@@ -66,10 +67,13 @@
 </header>
 <main id="main">
   <section class="hero" id="home" aria-labelledby="game-title">
-    <picture class="night-scene">
-      <source media="(max-width:760px)" srcset="assets/cover-mobile.webp?v=night-1" width="910" height="1728">
-      <img fetchpriority="high" class="cover" src="assets/cover.webp?v=night-1" alt="" width="1670" height="941">
-    </picture>
+    <div class="night-scene" aria-hidden="true">
+      <picture>
+        <source media="(max-width:760px)" srcset="assets/cover-mobile.webp?v=night-1" width="910" height="1728">
+        <img fetchpriority="high" class="cover" src="assets/cover.webp?v=night-1" alt="" width="1670" height="941">
+      </picture>
+      <canvas hidden></canvas>
+    </div>
     <div class="hero-text">
       <div class="eyebrow"><span></span><strong data-k="genre">한국 설화 타워 디펜스</strong><span></span></div>
       <h1 id="game-title" aria-label="한지문: 백귀막이">
