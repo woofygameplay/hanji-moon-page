@@ -98,7 +98,7 @@ h2{font-size:clamp(34px,3.3vw,64px)}
 .halo{position:absolute;inset:6%;border:1px solid #d0b37e;outline:1px solid #ceb37b88;outline-offset:9px;border-radius:50%;background:radial-gradient(circle at 52% 48%,#dbc78b61 8%,#83673026 50%,#abc99207 70%);opacity:.79}
 .halo:before,.halo:after{content:"";position:absolute;inset:4%;border:1px dashed #fbe19c9e;border-radius:50%}
 .halo:after{inset:18%;border:1px solid #c4ad725e;background:#b2753a26;box-shadow:0 0 65px #ffdf8726}
-.portrait img{position:relative;width:84%;filter:drop-shadow(0 20px 20px #00141080)}
+.portrait img{position:relative;width:100%;filter:drop-shadow(0 20px 20px #00141080)}
 .profile h3{font-size:clamp(36px,3.2vw,62px);margin:12px 0 12px}
 .traits{color:var(--gold);font-size:16px;font-weight:600;letter-spacing:.07em;gap:16px}
 .traits i{width:5px;height:5px;background:#d8ae62;transform:rotate(45deg)}
@@ -403,3 +403,44 @@ html:lang(zh) .hero h1{font-size:6.86vw}
   :root{scroll-behavior:auto}
   *,*::before,*::after{animation:none!important;transition:none!important}
 }
+
+/* Demo highlights and guardian selection */
+.facts{background:#0c2423;border-bottom:1px solid #e7b76c55;display:flex;justify-content:center;align-items:stretch;padding:36px 4% 24px;color:var(--ivory)}
+.facts>*{display:flex;align-items:center;justify-content:center;gap:12px;line-height:1.4;flex:1;max-width:256px;min-height:52px;padding-inline:10px;text-align:center}
+.facts>*+*{border-left:1px solid #e7b76c55}
+.facts b{font:500 clamp(30px,3vw,48px)/1 Georgia,serif;color:var(--gold);font-variant-numeric:lining-nums}
+.facts a:hover span{text-decoration:underline;text-underline-offset:5px}
+#tiers{display:flex;justify-content:center;margin:-10px auto 32px;gap:clamp(6px,1vw,18px)}
+#tiers button{min-height:46px;border:1px solid #bb985f;padding:6px clamp(10px,2vw,32px);background:#0a252480;color:#f7dfae;font-weight:650}
+#tiers button:hover{background:#385449}
+#tiers button[aria-pressed=true]{background:#f5d89f;color:#142c29}
+.spirits .traits{flex-wrap:wrap;gap:8px 12px}
+.spirits .description{min-height:0}
+#recipes{margin-top:16px;line-height:1.45;color:#f3dfba}
+#recipes strong{display:block;color:var(--gold);font-size:14px}
+#recipes button{min-height:44px;text-decoration:underline;text-decoration-color:#d3b37e99;text-underline-offset:5px;margin-right:12px}
+#recipes div button{margin:0 4px}
+#recipes button:hover{color:#fff;text-decoration-color:currentColor}
+.thumbs button{min-width:0;overflow:hidden}
+.thumbs img{transform:scale(1.14)}
+.film-note{color:#66543d;font-size:14px;margin-top:10px}
+@media(max-width:1040px){
+  .facts>*{flex-direction:column;font-size:14px;gap:6px}
+}
+@media(max-width:660px){
+  .facts{padding:38px 3% 20px;flex-wrap:wrap;row-gap:16px}
+  .facts>*{flex:0 0 33.33%;font-size:13px;padding:0 4px}
+  .facts>*:nth-child(4){border:0}
+  #tiers{margin:0 auto 18px;font-size:14px}
+  #tiers button{padding-inline:7px;flex:1;max-width:145px}
+  #recipes button{margin:0 6px}
+  .thumbs{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+@media(min-width:961px){
+  .thumbs[data-tier="1"]{grid-template-columns:repeat(8,minmax(0,1fr))}
+  .thumbs[data-tier="3"]{grid-template-columns:repeat(7,minmax(0,1fr))}
+}
+@media(min-width:761px) and (max-width:960px){
+  .thumbs{grid-template-columns:repeat(4,minmax(0,1fr))}
+}
+#spiritName:focus{outline:none}
