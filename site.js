@@ -671,6 +671,17 @@ document.addEventListener('keydown',e=>{
 document.addEventListener('focusin',e=>{
   if(!e.target.closest('header'))closeNav();
 });
+const titleHeading=find('#game-title');
+const titleArt=new Image(1080,540);
+titleArt.className='title-art';
+titleArt.alt='';
+titleArt.fetchPriority='high';
+titleHeading.prepend(titleArt);
+// Reserve the same space for text until the matching language artwork loads.
+titleArt.addEventListener('load',()=>{
+  titleHeading.classList.toggle('has-art',titleArt.complete && titleArt.naturalWidth>0);
+});
+titleArt.addEventListener('error',()=>titleHeading.classList.remove('has-art'));
 function translate(i){
   if(i!==lang){
     full.removeAttribute('src');
@@ -685,7 +696,12 @@ function translate(i){
   const [series,subtitle]=tr('title').split(': ');
   for(const el of all('.series'))write(el,series);
   for(const anchor of all('.brand'))anchor.setAttribute('aria-label',tr('title'));
-  find('#game-title').setAttribute('aria-label',tr('title'));
+  titleHeading.setAttribute('aria-label',tr('title'));
+  const logo='assets/hanji-title-'+(codes[i]==='ko'?'ko':'en')+'.webp';
+  if(titleArt.getAttribute('src')!==logo){
+    titleHeading.classList.remove('has-art');
+    titleArt.src=logo;
+  }
   write(find('#game-title .subtitle'),subtitle);
   document.title=tr('title')+' | '+tr('genre');
   find('meta[name=description]').content=tr('title')+' · '+tr('pitch').replace('\n',' ')+' '+tr('edition')+' · '+tr('spiritLead');
