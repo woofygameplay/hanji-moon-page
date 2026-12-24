@@ -697,7 +697,7 @@ function translate(i){
   for(const el of all('.series'))write(el,series);
   for(const anchor of all('.brand'))anchor.setAttribute('aria-label',tr('title'));
   titleHeading.setAttribute('aria-label',tr('title'));
-  const logo='assets/hanji-title-'+(codes[i]==='ko'?'ko':'en')+'.webp';
+  const logo='assets/hanji-title-'+(codes[i]==='ko'?'ko':'en')+'.webp?v=ghost-1';
   if(titleArt.getAttribute('src')!==logo){
     titleHeading.classList.remove('has-art');
     titleArt.src=logo;
