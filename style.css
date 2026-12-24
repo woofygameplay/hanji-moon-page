@@ -20,7 +20,7 @@ header{height:var(--bar);background:#0d2928;color:#fff1d1;position:sticky;top:0;
 .nav-wrap{height:100%;justify-content:space-between;gap:28px;width:min(90%,1540px)}
 .brand{gap:10px;white-space:nowrap;font-size:clamp(22px,1.84vw,30px)}
 .brand b{font-weight:900}
-.brand img{width:1.44em}
+.brand img{width:1.44em;height:auto}
 nav{height:100%;gap:clamp(18px,2vw,42px);white-space:nowrap}
 nav a{display:grid;place-items:center;height:100%;position:relative;transition:color .2s;font-size:16px;font-weight:570;letter-spacing:-.025em}
 nav a.active,nav a:hover,.tools button:hover,.music[aria-pressed=true],#listen:hover,.top:hover{color:var(--gold)}
@@ -47,19 +47,21 @@ nav a.active:before{content:"";background:var(--gold);width:7px;height:7px;botto
 #languages button:focus-visible{outline-offset:-3px}
 #toggle{display:none}
 .hero{position:relative;isolation:isolate;height:clamp(545px,50.8vw,925px);display:flex;align-items:center;background:#f6d7a4;border-bottom:2px solid #bc873d}
-.cover{z-index:-3;position:absolute;right:0;inset-block:0;width:90%;height:100%;object-fit:fill;mask-image:linear-gradient(90deg,transparent,black 9%)}
+.cover{z-index:-3;position:absolute;right:0;inset-block:0;width:88%;height:100%;object-fit:fill;mask-image:linear-gradient(90deg,transparent,black 12%)}
 .hero:before,.paper:before{content:"";position:absolute;inset:0;pointer-events:none;z-index:-1;background:radial-gradient(ellipse 42% 80% at 17% 45%,#fff1cd82,#ffe7b620 68%,transparent),linear-gradient(90deg,#ffdfb144,transparent 48%)}
 .hero:after,.paper:after,.dark:before{position:absolute;inset:0;content:"";pointer-events:none;z-index:-1}
 .hero:after,.paper:after{background:url(assets/grain.svg);mix-blend-mode:multiply;opacity:.19}
 .hero-text{margin-left:6.55%;width:46%;padding-bottom:1.5%}
+.hero h1{display:grid;justify-items:start;gap:.15em;font-weight:900;color:#112824;font-size:clamp(49px,5.25vw,101px);line-height:1.13;letter-spacing:-.062em;margin:.27em 0 .34em -.04em}
+.hero .subtitle{color:#992e1c;font-size:.53em;letter-spacing:.012em}
+html:lang(ko) .hero h1{font-size:clamp(65px,6.65vw,132px);gap:.07em;margin:.15em 0 .24em -.035em}
+html:lang(ko) .subtitle{font-size:.55em;letter-spacing:.12em}
 .eyebrow{display:flex;gap:15px;color:#902e1f;width:max-content;max-width:100%;font-family:var(--serif);font-size:clamp(16px,1.35vw,28px);margin-left:.18em;letter-spacing:.14em}
 .eyebrow strong{font-weight:850;text-align:center}
 .eyebrow span,.ornament:before,.ornament:after{width:clamp(33px,3.2vw,62px);height:1px;background:currentColor;position:relative}
 .eyebrow span:after{content:"";width:6px;height:6px;position:absolute;background:currentColor;transform:translateY(-44%) rotate(45deg)}
 .eyebrow span:first-child:after{right:0}
-.hero h1{display:flex;align-items:center;gap:.13em;line-height:1.25;font-size:clamp(69px,7.07vw,150px);font-weight:900;color:#112824;letter-spacing:-.084em;margin:.1em 0 .18em -.05em;text-shadow:1px 2px #91633724}
-.stamp{margin:.32em 0 0 .5em;flex:none;white-space:pre-line;line-height:1.04;font-family:var(--serif);font-weight:850;background:#ac301e;color:#ffecbc;border-radius:4px;box-shadow:0 0 0 2px #a33220;outline:1px solid #ffdea4;outline-offset:-2px;padding:.24em .16em;letter-spacing:0;font-size:24%;text-align:center;transform:rotate(4deg)}
-.hero p{white-space:pre-line;font-family:var(--serif);font-weight:720;font-size:clamp(21px,1.77vw,37px);line-height:1.64;letter-spacing:-.048em;color:#342b1e;max-width:89%;text-wrap:balance}
+.hero p{white-space:pre-line;font-family:var(--serif);font-weight:720;font-size:clamp(21px,1.77vw,37px);line-height:1.64;letter-spacing:-.048em;color:#342b1e;max-width:86%;text-wrap:balance}
 .actions{margin-top:clamp(30px,2.65vw,58px);gap:15px}
 .actions>*{position:relative;justify-content:center;gap:.65em;font-size:clamp(16px,1.23vw,24px);font-weight:700;min-height:clamp(57px,4.44vw,84px);padding:0 1.7em;letter-spacing:-.03em;transition:background .18s,transform .18s,color .18s}
 .watch{background:#a62b19;color:#fff1d4;box-shadow:0 4px 9px #6b300e2e;clip-path:polygon(5px 0,calc(100% - 5px) 0,100% 5px,100% calc(100% - 5px),calc(100% - 5px) 100%,5px 100%,0 calc(100% - 5px),0 5px)}
@@ -216,18 +218,13 @@ body:has(dialog[open]){overflow:hidden}
 #notice:not(:empty){position:fixed;bottom:2em;left:50%;transform:translateX(-50%);color:var(--ivory);background:#102624;box-shadow:0 3px 10px #0003;padding:10px 24px;z-index:14}
 html:not(:lang(ko)) body{word-break:normal}
 html:not(:lang(ko)) :is(.lineup,#dots,#parts,.track,.resists){overflow-wrap:anywhere}
-html:not(:lang(ko),:lang(ja),:lang(zh)) .hero h1{font-size:clamp(64px,6vw,128px);line-height:1.04;letter-spacing:-.06em;margin:.27em 0}
-html:not(:lang(ko),:lang(ja),:lang(zh)) h1 span:first-child{width:min-content}
 html:not(:lang(ko),:lang(ja),:lang(zh)) .hero p{font:540 clamp(18px,1.4vw,29px)/1.6 Village,sans-serif;letter-spacing:0}
 html:not(:lang(ko),:lang(ja),:lang(zh)) .brand{font-size:clamp(18px,1.45vw,26px);letter-spacing:-.05em}
-html:not(:lang(ko),:lang(ja),:lang(zh)) .stamp,html[lang=ja] .stamp{display:none}
-html[lang=ja] .hero h1{font-size:4.84vw}
 html:not(:lang(ko),:lang(ja),:lang(zh)) .eyebrow{letter-spacing:.055em}
 @media(min-width:761px) and (max-height:685px){
   .hero-text{padding-bottom:0;transform:translateY(-3vw)}
 }
 html[lang=ja] .hero p{font-size:clamp(17px,1.5vw,26px)}
-html:lang(zh) .hero h1{font-size:6.86vw}
 :lang(ja),:lang(zh){word-break:normal}
 @media(max-width:1150px){
   :root{--bar:70px}
@@ -273,7 +270,6 @@ html:lang(zh) .hero h1{font-size:6.86vw}
   #dots button{font-size:13px;padding:4px}
   .tools{gap:10px}
   .hero{height:clamp(450px,55vw,525px)}
-  .hero h1{font-size:7.2vw}
   .actions>*{white-space:nowrap}
   .hero p{max-width:84%}
   .hero p{font-size:19px}
@@ -297,10 +293,12 @@ html:lang(zh) .hero h1{font-size:6.86vw}
   .hero{height:auto;min-height:0;display:block;padding:48px 0 0;background:#fce6bd}
   html:not(:lang(ko),:lang(ja),:lang(zh)) .eyebrow{letter-spacing:.02em;font-size:13px;gap:9px}
   .hero-text{margin:0 auto;text-align:center;width:94%;padding:0}
+  .hero h1{font-size:clamp(39px,12.5vw,75px);justify-items:center;margin:.3em auto}
+  html:lang(ko) .hero h1{font-size:clamp(55px,15vw,89px);margin:.18em auto .28em}
+  .brand img{height:auto}
   .hero:before{background:radial-gradient(ellipse 80% 40% at 50% 20%,#fff3d7,transparent);z-index:-2}
   .eyebrow,.actions,.release{justify-content:center;margin-inline:auto}
   .eyebrow{font-size:14px}
-  .hero h1{justify-content:center;font-size:clamp(54px,13.8vw,89px);margin:.19em 0 .24em}
   .hero p{max-width:none;font-size:clamp(17px,4.1vw,22px);letter-spacing:-.055em}
   .actions{margin-top:23px}
   .release{margin-top:17px;font-size:13px}
@@ -367,11 +365,8 @@ html:lang(zh) .hero h1{font-size:6.86vw}
   footer .container{flex-wrap:wrap;gap:12px}
   footer .brand{font-size:17px}
   footer small{font-size:12px}
-  html:not(:lang(ko),:lang(ja),:lang(zh)) .hero h1{font-size:clamp(46px,12vw,71px);margin:.26em auto}
   html:not(:lang(ko),:lang(ja),:lang(zh)) .hero p{font-size:16px;max-width:380px;margin:auto}
   html:not(:lang(ko),:lang(ja),:lang(zh)) .brand{font-size:17px}
-  html:lang(zh) .hero h1{font-size:13vw}
-  html[lang=ja] .hero h1{font-size:9.5vw}
   html[lang=ja] .hero p{font-size:16px}
 }
 @media(max-width:520px){
@@ -379,7 +374,6 @@ html:lang(zh) .hero h1{font-size:6.86vw}
   #language span{display:none}
   #languages button{font-size:14px}
   html:not(:lang(ko),:lang(ja),:lang(zh)) .actions>*{white-space:normal;line-height:1.25;padding-inline:10px}
-  html:not(:lang(ko),:lang(ja),:lang(zh)) .brand b{max-width:6.5em;white-space:normal;line-height:1.04}
   .tools .divide{display:none}
   .tools{gap:2px}
   .nav-wrap{gap:4px}
@@ -392,7 +386,6 @@ html:lang(zh) .hero h1{font-size:6.86vw}
   .tools #music{width:38px}
   .actions>*{padding-inline:12px;font-size:13px}
   .hero p{font-size:16px}
-  .hero h1{font-size:14.5vw}
   #language span{display:none}
   .hero{padding-top:37px}
   .cover{height:85vw;margin-top:-4px}
