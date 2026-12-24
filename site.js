@@ -364,7 +364,8 @@ const addressLocale=localeIndex(new URLSearchParams(location.search).get('lang')
 if(addressLocale>=0)lang=addressLocale;
 function mediaPath(filename){
   const prefix=lang===0 && !['pick.webp','equip.webp','coop.webp'].includes(filename)?'':mediaCodes[lang]+'-';
-  return 'assets/'+prefix+filename+'?v=0.20.20';
+  const version=filename.endsWith('.webp')?'lantern-1':'0.20.20';
+  return 'assets/'+prefix+filename+'?v='+version;
 }
 const tr = key => strings[key][lang];
 const icon = id => '<svg aria-hidden="true" class="icon"><use href="#'+id+'"/></svg>';

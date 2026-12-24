@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>한지문: 백귀막이 | 한국 설화 타워 디펜스</title>
   <meta name="description" content="한지문: 백귀막이 무료 데모 0.20.20에서 마을을 지킬 수호령 47종과 조합식 64개를 만나세요. 전장 9곳의 플레이 영상과 2인 LAN 협동을 소개합니다.">
-  <meta name="theme-color" content="#102d2b">
+  <meta name="theme-color" content="#081622">
   <link rel="canonical" href="https://woofygameplay.github.io/hanji-moon-page/">
   <meta property="og:type" content="website">
   <meta property="og:title" content="한지문: 백귀막이 | Hanji Moon: A Hundred Ghosts">
@@ -16,9 +16,9 @@
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="assets/mark.svg?v=night-seal-1">
   <link rel="preload" as="font" type="font/woff2" href="assets/serif.woff2?v=ink-1" crossorigin>
-  <link rel="stylesheet" href="style.css?v=ink-1">
+  <link rel="stylesheet" href="style.css?v=lantern-1">
   <script src="night.js?v=mist-1" defer></script>
-  <script src="site.js?v=ink-1" defer></script>
+  <script src="site.js?v=lantern-1" defer></script>
 </head>
 <body>
 <svg class="symbols" aria-hidden="true" width="0" height="0" xmlns="http://www.w3.org/2000/svg">
@@ -31,7 +31,10 @@
   <symbol id="close" viewBox="0 0 24 24"><path d="m5 5 14 14M5 19 19 5"/></symbol>
   <symbol id="play" viewBox="0 0 24 24"><path d="M6 3v18l15-9Z" stroke="none" fill="currentColor"/></symbol>
   <symbol id="pause" viewBox="0 0 24 24"><path d="M8 4v16M16 4v16" stroke-width="5"/></symbol>
-  <symbol id="bud" viewBox="0 0 40 40"><g fill="currentColor" stroke="none"><path id="petal" d="M20 17C7 6 17-1 20 4c3-5 13 2 0 13"/><use href="#petal" transform="rotate(72 20 20)"/><use href="#petal" transform="rotate(144 20 20)"/><use href="#petal" transform="rotate(216 20 20)"/><use href="#petal" transform="rotate(288 20 20)"/><circle cx="20" cy="20" r="2.5"/></g></symbol>
+  <symbol id="moon-cloud" viewBox="0 0 64 40">
+    <path stroke="none" fill="currentColor" d="M17 22a15 15 0 1 1 29-1h-5a11.5 11.5 0 0 0-8-9 12 12 0 0 1 11 6A13 13 0 0 0 25 9a14 14 0 0 1 5 22h-7q5-3 5-6h-9Zm18 9a16 16 0 0 0 2-6h5a17 17 0 0 1-7 6" opacity=".85"/>
+    <path d="M1 26h15c-8 0-5-9 1-7 2-7 11-6 11 0 6-2 8 7 1 7H18m10 4H8m28-4h15c5 0 5-6 1-6-1-6-9-6-10 0h-6m5 10h21M22 34h20" />
+  </symbol>
   <symbol id="steam" viewBox="0 0 32 32"><path fill="currentColor" stroke="none" fill-rule="evenodd" d="M16 0a16 16 0 1 1-15 21l5 2a5.3 5.3 0 0 0 10.3-1.7l5.4-3.7a6.7 6.7 0 1 0-7.4-6.7l-3.7 5A5.4 5.4 0 0 0 8 17l-8-3.5A16 16 0 0 1 16 0Zm5 6.2a4.6 4.6 0 1 1 0 9.2 4.6 4.6 0 1 1 0-9.2Zm0 1.1a3.5 3.5 0 1 1 0 7 3.5 3.5 0 1 1 0-7ZM8.3 17.9a4.1 4.1 0 1 1-1.2 4.5l2.5 1.1c3.1 1.2 5.2-3.3 2-4.5Z"/></symbol>
 </svg>
 <a href="#main" class="skip" data-k="skip">본문 바로가기</a>
@@ -95,10 +98,11 @@
     <span><b>12</b><span data-k="blessings">신령의 가호</span></span>
     <a href="#faq"><b>2</b><span data-k="players">LAN 협동</span></a>
   </div>
-  <section class="dark spirits" id="guardians" aria-labelledby="spirits-title">
+  <section class="spirits" id="guardians" aria-labelledby="spirits-title">
+    <img class="scenery" loading="lazy" decoding="async" alt="" src="assets/bamboo-gate.webp" width="1440" height="810">
     <div class="container">
       <div class="heading">
-        <div class="ornament"><svg class="icon"><use href="#bud"/></svg></div>
+        <div class="ornament" aria-hidden="true"><svg class="icon"><use href="#moon-cloud"/></svg></div>
         <h2 id="spirits-title" data-k="spirits">마을을 지키는 수호령</h2>
         <p data-k="spiritLead">기본 수호령 16종에서 시작해 2단계 24종과 3단계 7종을 만나세요. 재료를 누르면 그 수호령의 조합을 볼 수 있습니다.</p>
       </div>
@@ -117,10 +121,10 @@
       </div>
     </div>
   </section>
-  <section class="paper defense" id="defense" aria-labelledby="feature-title">
+  <section class="defense" id="defense" aria-labelledby="feature-title">
     <div class="container">
       <div class="heading">
-        <div class="ornament"><svg class="icon"><use href="#bud"/></svg></div>
+        <div class="ornament" aria-hidden="true"><svg class="icon"><use href="#moon-cloud"/></svg></div>
         <h2 id="feature-title" data-k="features">매번 달라지는 수호의 길</h2>
       </div>
       <div class="feature-grid">
@@ -133,10 +137,11 @@
       </div>
     </div>
   </section>
-  <section class="dark procession" id="monsters" aria-labelledby="enemies-title">
+  <section class="procession" id="monsters" aria-labelledby="enemies-title">
+    <img class="scenery" loading="lazy" decoding="async" alt="" src="assets/mountain-pass.webp" width="1200" height="675">
     <div class="container">
       <div class="heading">
-        <div class="ornament"><svg class="icon"><use href="#bud"/></svg></div>
+        <div class="ornament" aria-hidden="true"><svg class="icon"><use href="#moon-cloud"/></svg></div>
         <h2 id="enemies-title" data-k="foes">밤길을 뒤덮는 귀신들</h2>
         <p data-k="foeLead">어둠 속에서 다가오는 여덟 귀신의 습성과 약점을 살펴보세요.</p>
       </div>
@@ -155,10 +160,10 @@
       <div class="lineup" id="enemies" role="group" aria-labelledby="enemies-title"></div>
     </div>
   </section>
-  <section class="paper relics" id="items" aria-labelledby="relics-title">
+  <section class="relics" id="items" aria-labelledby="relics-title">
     <div class="container">
       <div class="heading">
-        <div class="ornament"><svg class="icon"><use href="#bud"/></svg></div>
+        <div class="ornament" aria-hidden="true"><svg class="icon"><use href="#moon-cloud"/></svg></div>
         <h2 id="relics-title" data-k="gear">수호령의 장비</h2>
         <p data-k="gearLead">수호령 하나에 장비 두 개를 착용할 수 있습니다. 가방 속 0강 장비를 둘씩 조합해 전설 장비를 완성해 보세요.</p>
       </div>
@@ -177,10 +182,11 @@
       </div>
     </div>
   </section>
-  <section class="dark gallery" id="scenes" aria-labelledby="scene-title">
+  <section class="gallery" id="scenes" aria-labelledby="scene-title">
+    <img class="scenery" loading="lazy" decoding="async" alt="" src="assets/river-night.webp" width="1440" height="810">
     <div class="container">
       <div class="heading">
-        <div class="ornament"><svg class="icon"><use href="#bud"/></svg></div>
+        <div class="ornament" aria-hidden="true"><svg class="icon"><use href="#moon-cloud"/></svg></div>
         <h2 id="scene-title" data-k="scenes">전장의 풍경과 소리</h2>
         <p data-k="sceneLead">구간마다 세 전장 중 한 곳이 펼쳐집니다. 아홉 전장의 길과 저마다 다른 우리 악기의 선율을 만나 보세요.</p>
       </div>
@@ -198,10 +204,11 @@
       <p id="terrain"></p>
     </div>
   </section>
-  <section id="faq" class="paper faq" aria-labelledby="faq-title">
+  <section id="faq" class="faq" aria-labelledby="faq-title">
+    <img class="scenery" loading="lazy" decoding="async" alt="" src="assets/valley.webp" width="1440" height="811">
     <div class="container">
       <div class="heading">
-        <div class="ornament"><svg class="icon"><use href="#bud"/></svg></div>
+        <div class="ornament" aria-hidden="true"><svg class="icon"><use href="#moon-cloud"/></svg></div>
         <h2 id="faq-title" data-k="navFaq">자주 묻는 질문</h2>
       </div>
       <div id="questions"></div>
