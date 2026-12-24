@@ -362,10 +362,11 @@ try {
 } catch {}
 const addressLocale=localeIndex(new URLSearchParams(location.search).get('lang'));
 if(addressLocale>=0)lang=addressLocale;
-const mediaVersion='night-film-1';
+const musicVersion='night-film-1';
+const videoVersion='moonlight-1';
 function mediaPath(filename){
   const prefix=lang===0 && !['pick.webp','equip.webp','coop.webp'].includes(filename)?'':mediaCodes[lang]+'-';
-  const version=filename.endsWith('.webp')?'lantern-1':mediaVersion;
+  const version=filename.endsWith('.webp')?'lantern-1':videoVersion;
   return 'assets/'+prefix+filename+'?v='+version;
 }
 const tr = key => strings[key][lang];
@@ -597,7 +598,7 @@ function stopSong(){
 }
 async function playSong(){
   const request=++audioVersion;
-  player.src='assets/'+scenes[scene].track+'.mp3?v='+mediaVersion;
+  player.src='assets/'+scenes[scene].track+'.mp3?v='+musicVersion;
   player.volume=0.55;
   playing=true;
   displaySound();
