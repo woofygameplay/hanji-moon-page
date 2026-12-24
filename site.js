@@ -695,7 +695,16 @@ function translate(i){
   document.documentElement.lang=codes[i];
   const [series,subtitle]=tr('title').split(': ');
   for(const el of all('.series'))write(el,series);
-  for(const anchor of all('.brand'))anchor.setAttribute('aria-label',tr('title'));
+  const ink='assets/hanji-ink-'+(codes[i]==='ko'?'ko':'en')+'.webp';
+  for(const anchor of all('.brand')){
+    anchor.setAttribute('aria-label',tr('title'));
+    const mark=anchor.querySelector('.wordmark');
+    if(mark.getAttribute('src')===ink)continue;
+    mark.hidden=true;
+    mark.onload=()=>{mark.hidden=false};
+    mark.onerror=()=>{mark.hidden=true};
+    mark.src=ink;
+  }
   titleHeading.setAttribute('aria-label',tr('title'));
   const logo='assets/hanji-title-'+(codes[i]==='ko'?'ko':'en')+'.webp?v=ghost-1';
   if(titleArt.getAttribute('src')!==logo){

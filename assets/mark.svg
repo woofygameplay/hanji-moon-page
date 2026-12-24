@@ -1,14 +1,13 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="256" height="256" viewBox="0 0 256 256">
-  <circle cx="128" cy="128" r="127" fill="#041f2a"/>
-  <circle cx="128" cy="128" r="116" fill="#f8b956"/>
-  <circle cx="128" cy="128" r="107" fill="#041f2a"/>
-  <circle cx="128" cy="128" r="99" fill="#bf341d"/>
-  <circle cx="128" cy="111" r="72" fill="#ffedb3"/>
-  <circle cx="126" cy="108" r="63" fill="#fff9d9"/>
-  <g stroke="#041f2a" stroke-width="8" stroke-linejoin="round">
-    <path d="M27 138Q77 136 105 95Q126 124 151 130L219 151A96 96 0 0 1 27 138Z" fill="#0d555c"/>
-    <path d="M39 178Q110 186 164 118Q188 143 224 151A99 99 0 0 1 39 178Z" fill="#139888"/>
-  </g>
-  <path d="M37 146Q82 141 105 106L125 128L103 119Q76 145 37 146M75 193Q129 188 165 139Q153 185 92 201Z" fill="#ffdb83"/>
-  <path d="M175 83h45a33 33 0 0 0-21-12q-4-16-17-11c-9 3-7 15-1 15q6 0 3-7q10 4 1 10h-32Z" fill="#f5b34e"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" width="64" height="64">
+  <defs>
+    <radialGradient id="moon" cx=".53" cy=".48" r=".55">
+      <stop stop-color="#fff5ad"/><stop offset=".7" stop-color="#ffce5e"/><stop offset="1" stop-color="#dd8019"/>
+    </radialGradient>
+  </defs>
+  <circle cx="32" cy="32" r="30.5" fill="#041a1a" stroke="#ecad4b" stroke-width="2"/>
+  <circle cx="32" cy="31" r="26" fill="url(#moon)"/>
+  <path fill="#031819" d="M4 37C8 18 26 26 21 18Q18 14 12 20C18 10 34 18 22 25Q15 30 32 35C42 31 43 24 52 28Q48 25 42 27C48 21 54 27 58 27L61 25Q62 36 53 38Q57 38 59 36L55 47L42 58H19L9 48Z"/>
+  <path fill="#f33a15" d="M13 35Q21 41 29 45Q18 46 13 35M51 35Q43 41 35 45Q46 46 51 35"/>
+  <path fill="#24857d" d="M6 41Q12 36 16 46C9 40 12 50 21 49Q34 49 36 55C46 42 50 54 51 48Q51 43 46 46Q49 40 58 42A28 28 0 0 1 6 41Z"/>
+  <path fill="#f9c560" d="M11 49C18 54 22 48 32 53C40 57 46 54 44 51C50 56 42 59 32 55C18 50 20 57 11 49Z"/>
 </svg>
